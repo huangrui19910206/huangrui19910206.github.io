@@ -19,16 +19,63 @@ F        C        G7       C
 好像许多小眼睛` },
 
 { id:"sunshine", lang:"en", level:1, title:"You Are My Sunshine", artist:"Traditional（传统民谣）",
-  key:"C", chords:["C","F","G"], strum:"D  D  D  D", strumNote:"全程向下扫，稳住拍子；熟练后换 D-DU。",
+  key:"C", chords:["C","F","G"], strum:"D  D  U  U  D  U", strumNote:"视频原版扫弦：小岛扫弦 D-DU-UDU（口头数作 down down up up down up），重音落在第一个下扫和第一个上扫；90 BPM。跟不上时先全程下扫 D D D D 练熟再换。",
   yt:"https://www.youtube.com/watch?v=rCfIjlUN_jo", ytTitle:"You Are My Sunshine Ukulele Tutorial | Beginner Ukulele Series Episode 1", ytChannel:"Cory Teaches Music",
-  sheet:`C
+  sheet:`【Verse 1】
+C
+The other night dear, as I lay sleeping
+F                          C
+I dreamed I held you in my arms
+F                          C
+But when I woke dear, I was mistaken
+C                 G                C
+And I hung my head and I cried
+【Chorus】
+C
 You are my sunshine, my only sunshine
 F                          C
 You make me happy when skies are gray
 F                          C
 You'll never know dear, how much I love you
 C                 G                C
-Please don't take my sunshine away` },
+Please don't take my sunshine away
+【Verse 2】
+C
+I'll always love you and make you happy
+F                          C
+If you will only say the same
+F                          C
+But if you leave me and love another
+C                 G                C
+You'll regret it all someday
+【Chorus】
+C
+You are my sunshine, my only sunshine
+F                          C
+You make me happy when skies are gray
+F                          C
+You'll never know dear, how much I love you
+C                 G                C
+Please don't take my sunshine away
+【Verse 3】
+C
+You told me once dear, you really loved me
+F                          C
+And no one else could come between
+F                          C
+But now you've left me and love another
+C                 G                C
+You have shattered all of my dreams
+【Chorus】
+C
+You are my sunshine, my only sunshine
+F                          C
+You make me happy when skies are gray
+F                          C
+You'll never know dear, how much I love you
+C                 G                C
+Please don't take my sunshine away
+（全曲完 — 与视频一致：Verse→Chorus 共三轮；视频 9:05 起是完整跟弹）` },
 
 { id:"three-little-birds", lang:"en", level:1, title:"Three Little Birds", artist:"Bob Marley",
   key:"C", chords:["C","F","G"], strum:"D  D  D  D", strumNote:"雷鬼味：先全下扫，熟练后在反拍轻扫。原曲是 A 调，这里移成 C 调更好按。",
