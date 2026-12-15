@@ -8,7 +8,7 @@ const CHORDS = {
 
 const SONGS = [
 { id:"xiaoxingxing", lang:"zh", level:1, title:"小星星", artist:"传统儿歌（Twinkle Twinkle Little Star）",
-  key:"C", chords:["C","F","G7"], strum:"D  D  D  D", strumNote:"每小节 4 下向下扫，先慢后快；这是最适合练的第一首。",
+  key:"C", chords:["C","F","G7"], strum:"D  D  D  D", strumNote:"每小节 4 下向下扫，先慢后快；这是最适合练的第一首。视频教的是英文版 Twinkle Twinkle（与 ABC song 同旋律），谱面用的是同旋律的中文歌词。",
   yt:"https://www.youtube.com/watch?v=_0Llo_UltUE", ytTitle:"EASY Twinkle Twinkle Little Star for Ukulele (Tutorial)", ytChannel:"Bernadette Teaches Music",
   sheet:`C        F        C
 一闪一闪亮晶晶
@@ -103,7 +103,7 @@ C                G
 Singing sweet songs of melodies pure and true
 F                                         C
 Sayin' "this is my message to you"
-【Chorus】（再唱一遍）` },
+【Chorus】（原曲结尾回唱一遍；视频两次跟弹都以 Verse 结尾、未回 Chorus）` },
 
 { id:"love-me-do", lang:"en", level:1, title:"Love Me Do", artist:"The Beatles",
   key:"G", chords:["G","C","D7"], strum:"D  D  U  D  D", strumNote:"视频原版扫弦：down-down-up-down-down（数 1、2-&、3、4）。只用 G、C、D7 三个和弦；D7 用视频教的夏威夷 D7 按法（2020；站内和弦图 D7=2223 为标准 D7，可替代）。视频是合集，Love Me Do 在 00:45，桥段在该段后半，弹完桥段回到主歌。",
@@ -136,6 +136,8 @@ Am             G                C
 Oh, all my friends are turning green
 Am             G                C
 You're the magician's assistant in their dreams
+Am             G                C
+Oh, oh, and they come unstuck
 【Chorus】
 Am             G                C
 Lady, running down to the riptide
@@ -151,8 +153,8 @@ Am             G                C
 You're gonna sing the words incorrectly` },
 
 { id:"gaobai-qiqiu", lang:"zh", level:1, title:"告白气球", artist:"周杰伦",
-  key:"C", chords:["C","Am","F","G"], strum:"D  D  U  U  D  U", strumNote:"原曲调很难，这里是移调到 C 调的入门版（和视频课一致）：C-Am-F-G 循环。",
-  yt:"https://www.youtube.com/watch?v=ZOPKyOHtWC8", ytTitle:"Love Confession (告白氣球) - Jay Chou | Easy Ukulele Tabs Lesson - Strumming Uke", ytChannel:"YouTube（经 Chordify 课程页核对标题与视频 ID）",
+  key:"C", chords:["C","Am","F","G"], strum:"D  D  U  U  D  U", strumNote:"【未核实】所链视频（ZOPKyOHtWC8）字幕已关闭（subtitles disabled），无法用字幕核对，本站这份谱没有对照该视频核实过。下面是移调到 C 调的入门节选版：只收副歌一段，C-Am-F-G 循环，歌词按正式发表版本填；扫弦 D-DU-UDU（谱面写作 D D U U D U）是通用练习建议，不是视频教的。找到带字幕的教程后再逐项核对。",
+  yt:"https://www.youtube.com/watch?v=ZOPKyOHtWC8", ytTitle:"Love Confession (告白氣球) - Jay Chou | Easy Ukulele Tabs Lesson - Strumming Uke", ytChannel:"",
   sheet:`C                  Am
 亲爱的 爱上你 从那天起
 F               G
@@ -163,7 +165,7 @@ F            G
 在说我愿意` },
 
 { id:"yueliang", lang:"zh", level:2, title:"月亮代表我的心", artist:"邓丽君",
-  key:"F", chords:["C","Em","F","G7"], strum:"D  D  D  D", strumNote:"视频是 F 大调指弹 TAB 独奏版（Ken Phang 编曲，Rainy Day Studio），全程无演唱、不教扫弦；TAB 谱在 Musicnotes（视频简介有链接）。下面这份 C 调弹唱谱是另配的简化弹唱版，不是视频里的编配，慢速下扫即可。",
+  key:"C", chords:["C","Em","F","G7"], strum:"D  D  D  D", strumNote:"【改编说明】视频是 Ken Phang（Rainy Day Studio）编曲的指弹 TAB 独奏版：全程纯器乐、无演唱、不教和弦与扫弦，TAB 谱在 Musicnotes（视频简介有链接），视频编配为 F 调（调号为听辨所得，视频简介与字幕未标注）。下面这份是另行改编的 C 调弹唱简化版（C/Em/F/G7、慢速下扫即可）——调不同、弹法也不同（指弹独奏 vs 扫弦弹唱），不是视频里的编配。",
   yt:"https://www.youtube.com/watch?v=PTImU6ucLN0", ytTitle:"月亮代表我的心 / 鄧麗君 The Moon Represents My Heart (Ukulele) [TAB]", ytChannel:"Rainy Day Studio",
   sheet:`C               Em
 你问我爱你有多深
@@ -175,15 +177,15 @@ F          G7         C
 月亮代表我的心` },
 
 { id:"tianmimi", lang:"zh", level:2, title:"甜蜜蜜", artist:"邓丽君",
-  key:"F", chords:["F","Gm","C7","Dm"], strum:"D  D  U  D  U", strumNote:"视频是尤克里里课程片段（演奏示范 + 课堂片段，非分步教程）：老师在片段里明确说的和弦是 Dm、Gm、C7（F 调一带），不是 D 调的 D/Em/A；视频没有教扫弦，下面的扫弦只是伴唱练习建议，轻轻扫、别赶拍。字幕全程是音乐/哼唱，唱词无法从视频核实，谱面歌词按正式发表的第一段填。",
-  yt:"https://www.youtube.com/watch?v=fYHqgpWDfbc", ytTitle:"Tian Mi Mi 甜蜜蜜 – Daniel Purnomo, Online Ukulele Course Snippets", ytChannel:"Daniel Purnomo",
-  sheet:`F
+  key:"D", chords:["D","Em","A"], strum:"D  D  U  D  U", strumNote:"【改编说明，与所链视频不一致】所链视频是 Daniel Purnomo 的课程片段合集（含一段双吉他演奏），不是《甜蜜蜜》的分步教程：全片唯一能听清的教学片段只提到 Dm、Gm、C7 三个和弦，但没有说明那就是在教这首歌、也没提到调号，无法据此确认视频教的是 F 调版本。下面这份是通行的 D 调弹唱版（D/Em/A），歌词按正式发表的第一段填；扫弦 D-DU-DU 是伴唱练习建议，视频没有教扫弦。",
+  yt:"https://www.youtube.com/watch?v=fYHqgpWDfbc", ytTitle:"Tian Mi Mi 甜蜜蜜 (Dayung Sampan) - Solo Duo Guitar Daniel Purnomo, Online Ukulele Course Snippets", ytChannel:"Daniel Purnomo",
+  sheet:`D
 甜蜜蜜 你笑得甜蜜蜜
-Gm                     C7
+Em                     A
 好像花儿开在春风里 开在春风里
-F
+D
 在哪里 在哪里见过你
-Gm                    C7          F
+Em                    A          D
 你的笑容这样熟悉 我一时想不起` },
 
 { id:"xiaoxingyun", lang:"zh", level:2, title:"小幸运", artist:"田馥甄（Hebe）",
@@ -240,12 +242,12 @@ C                          G
 I fell right through the cracks
 Am                         F
 Now I'm trying to get back
-【Chorus】
+【Pre-Chorus】
 C                          G
 But I won't hesitate no more, no more
 Am                         F
 It cannot wait, I'm yours
-【Verse 2】
+【Chorus】
 C                          G
 Well, open up your mind and see like me
 Am                         F
@@ -299,10 +301,13 @@ I see skies of blue and clouds of white
 Am                    F
 The colors of the rainbow so pretty in the sky
 C                G6              Am       F
-And I think to myself, what a wonderful world` },
+Are also on the faces of people going by
+C                G6              Am       F
+And I think to myself, what a wonderful world
+（注：视频跟弹在这一段之后还有续段，谱面只收到这里，是节选）` },
 
 { id:"stand-by-me", lang:"en", level:2, title:"Stand By Me", artist:"Ben E. King",
-  key:"C", chords:["C","Am","F","G"], strum:"D  D  D  D", strumNote:"视频教的不是小岛扫弦：每个和弦扫两下下扫，第一下在正拍、第二下在反拍，就这么重复到底。全曲只有一个进行：C（2 小节）→ Am（2 小节）→ F（1 小节）→ G（1 小节）→ C（2 小节），循环。视频后半还教了和弦之间的小拨弦（picking）过门，熟练后再加。",
+  key:"C", chords:["C","Am","F","G"], strum:"D  D", strumNote:"视频教的不是小岛扫弦：每个和弦扫两下下扫，第一下在正拍、第二下在反拍，就这么重复到底。全曲只有一个进行：C（2 小节）→ Am（2 小节）→ F（1 小节）→ G（1 小节）→ C（2 小节），循环。视频后半还教了和弦之间的小拨弦（picking）过门，熟练后再加。",
   yt:"https://www.youtube.com/watch?v=prkKoD0tR8A", ytTitle:"Ben E. King - Stand By Me - Ukulele Tutorial - Easy Chords And Picking Pattern", ytChannel:"Ukulele Cheats",
   sheet:`【Verse 1】
 C
@@ -346,7 +351,7 @@ F                 G               C
 Oh stand, stand by me, stand by me` },
 
 { id:"let-it-be", lang:"en", level:2, title:"Let It Be", artist:"The Beatles",
-  key:"C", chords:["C","G","Am","F"], strum:"D  D  D  D", strumNote:"慢速民谣：每小节一个和弦，先全下扫，熟练后 D-DU-D-DU。",
+  key:"C", chords:["C","G","Am","F"], strum:"D  D  D  D", strumNote:"视频字幕已关闭、简介未写扫弦，只确认四个和弦 C/G/Am/F 和 2:58 起的完整跟弹段。先全下扫慢练；跟弹段的实际扫法与歌词逐行未核实。",
   yt:"https://www.youtube.com/watch?v=3AwjHl18FYM", ytTitle:"Let it Be by The Beatles - easy Ukulele tutorial with CHORDS", ytChannel:"Kathryn Claire",
   sheet:`【Verse 1】
 C                     G
@@ -428,7 +433,7 @@ F           C
 Let it be` },
 
 { id:"perfect", lang:"en", level:2, title:"Perfect", artist:"Ed Sheeran",
-  key:"C", chords:["C","Am","F","G"], strum:"D  DU  DU  DU", strumNote:"慢歌，先单下扫找准换和弦位置，再加上下扫。视频用的是 C-Am-F-G 版本。",
+  key:"C", chords:["C","Am","F","G"], strum:"D  DU  DU  DU", strumNote:"慢歌，先单下扫找准换和弦位置，再加上下扫。视频用的是 C-Am-F-G 版本；视频口头示范的扫弦字幕较乱（约 2:18 起只听清 down-up 反复和放慢的 down-down-up…），站内 D DU DU DU 是通用慢歌扫法、未逐拍核实。",
   yt:"https://www.youtube.com/watch?v=aro5Iw4vxQM", ytTitle:"[Ed Sheeran] \"Perfect\" Ukulele Tutorial", ytChannel:"Rin Melo with Uke",
   sheet:`【Verse】
 C
@@ -450,7 +455,7 @@ Not knowing what it was
 C                     Am          F          G
 I will not give you up this time
 C                     Am
-Oh darling, just kiss me slow
+But darling, just kiss me slow
 F                     G
 Your heart is all I own
 C                     Am          F          G
@@ -491,7 +496,7 @@ C           F        G
 Yo no soy marinero, soy capitán, soy capitán, soy capitán` },
 
 { id:"count-on-me", lang:"en", level:3, title:"Count On Me", artist:"Bruno Mars",
-  key:"C", chords:["C","Em","Am","G","F","Dm"], strum:"D  D  DUDU", strumNote:"和弦多一点（6 个），但都是简单和弦；视频是带和弦歌词的跟弹版。",
+  key:"C", chords:["C","Em","Am","G","F","Dm"], strum:"D  D  DUDU", strumNote:"和弦多一点（6 个），但都是简单和弦；视频是带和弦歌词的跟弹版，不教扫弦（简介里教程版还是 Coming Soon）——站内 D D DUDU 只是跟弹建议扫法，不是视频教的。",
   yt:"https://www.youtube.com/watch?v=ypMLrN_sBww", ytTitle:"COUNT ON ME - Bruno Mars (Ukulele Play Along with Chords and Lyrics)", ytChannel:"Ricky Somborn",
   sheet:`【Verse 1】
 C                      Em
@@ -518,6 +523,10 @@ Am                   G
 You'll be there
 F
 'Cause that's what friends are supposed to do, oh yeah
+C                      Em
+Ooh-ooh-ooh-ooh-ooh, ooh-ooh-ooh-ooh-ooh
+Am                   G                F          G
+Yeah, yeah
 【Verse 2】
 C                      Em
 If you're tossing and you're turning and you just can't fall asleep
@@ -543,7 +552,7 @@ C
 You can count on me 'cause I can count on you` },
 
 { id:"cant-help-falling", lang:"en", level:3, title:"Can't Help Falling In Love", artist:"Elvis Presley",
-  key:"C", chords:["C","Em","Am","F","G","G7","B7","Em7","A7","Dm7"], strum:"D  D  U  D  U", strumNote:"3 拍子感觉，轻轻摇摆着扫。视频教的是完整版，含 Bridge 的 B7——B7 是全曲唯一要横按的和弦（2 品横按），先单独练熟 Em→B7 的转换；想先上手可以只弹 Verse 段落，熟了再加 Bridge。",
+  key:"C", chords:["C","Em","Am","F","G","G7","B7","Em7","A7","Dm7"], strum:"D  D  U  D  U", strumNote:"3 拍子感觉，轻轻摇摆着扫。视频教的是完整版，含 Bridge 的 B7——B7 是全曲唯一要横按的和弦（2 品横按），先单独练熟 Em→B7 的转换；想先上手可以只弹 Verse 段落，熟了再加 Bridge。注意：视频简介列出的和弦共 11 个（含 E7），下面这份谱的 Bridge 用 Em7–A7–Dm7–G7、未用 E7，是略简化的版本。扫弦型视频字幕未口头说明，谱上的 D-DU-DU 是按 3 拍子给的练习建议，不是逐字核对视频得出的。",
   yt:"https://www.youtube.com/watch?v=qnbfYtYeHyI", ytTitle:"How to play CAN'T HELP FALLING IN LOVE by Elvis Presley on UKULELE?", ytChannel:"Consordini",
   sheet:`【Verse 1】
 C           Em          Am         F           C          G
@@ -637,7 +646,7 @@ F                  C          G        C
 Hallelujah, Hallelujah` },
 
 { id:"hey-soul-sister", lang:"en", level:3, title:"Hey, Soul Sister（加分曲）", artist:"Train",
-  key:"C", chords:["C","G","Am","F"], strum:"D  DU  DU  DU", strumNote:"夹变调夹 4 品按 C 调指法弹（视频同款，和原曲同调）。主歌扫弦 D-DU-DU-DU、每个和弦弹两遍，第 2、4 行最后一个 F 只弹一遍、再接一个 G（同样一遍）；副歌换小岛扫弦 DDU-UDU。原速快，先慢练换和弦。",
+  key:"C", chords:["C","G","Am","F"], strum:"D  DU  DU  DU", strumNote:"夹变调夹 4 品按 C 调指法弹（视频同款，和原曲同调）。主歌扫弦 D-DU-DU-DU、每个和弦弹两遍，第 2、4 行最后一个 F 只弹一遍、再接一个 G（同样一遍）；副歌换小岛扫弦 DDU-UDU。原速快，先慢练换和弦。本站谱只是节选：只收 Verse 1 的前半段 + Chorus；视频还教了 Verse 2、Verse 3 和 Outro（和弦进行同 Verse），想弹全曲照同一进行往下唱即可。",
   capo:"4 品", yt:"https://www.youtube.com/watch?v=vhE10Z0D2lU", ytTitle:"Hey, Soul Sister - Train | EASY UKULELE TUTORIAL", ytChannel:"Elise Ecklund",
   sheet:`【Verse】
 C                  G
