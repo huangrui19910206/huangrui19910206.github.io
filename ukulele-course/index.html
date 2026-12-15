@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>尤克里里入门弹唱 · Ukulele Songs</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  :root{--bg:#fff8ef;--card:#ffffff;--ink:#2b2118;--muted:#8a7a68;--accent:#e07b39;--accent2:#2e8b74;--line:#f0e2cf;--chip:#fdeeda}
+  @media (prefers-color-scheme:dark){:root{--bg:#1d1712;--card:#2a211a;--ink:#f3e9dc;--muted:#b8a58f;--line:#453729;--chip:#3a2c1e}}
+  body{font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+  header{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:1px solid var(--line);padding:14px 16px 10px}
+  h1{font-size:22px}
+  h1 .en{color:var(--accent);font-size:15px;font-weight:600}
+  .sub{color:var(--muted);font-size:13px;margin-top:2px}
+  .search{margin-top:10px;display:flex;gap:8px}
+  .search input{flex:1;padding:10px 12px;border:1px solid var(--line);border-radius:10px;font-size:16px;background:var(--card);color:var(--ink)}
+  .filters{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+  .filters button{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:5px 12px;font-size:13px;cursor:pointer}
+  .filters button.on{background:var(--accent);border-color:var(--accent);color:#fff}
+  main{max-width:860px;margin:0 auto;padding:14px 16px 48px}
+  h2.group{font-size:16px;margin:20px 0 8px;color:var(--accent2)}
+  .song{display:flex;align-items:center;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-bottom:8px;cursor:pointer;text-decoration:none;color:var(--ink)}
+  .song:active{transform:scale(.99)}
+  .song .t{font-size:16px;font-weight:600}
+  .song .a{color:var(--muted);font-size:13px}
+  .song .stars{color:var(--accent);font-size:13px;white-space:nowrap}
+  .song .chords{margin-left:auto;text-align:right;color:var(--muted);font-size:12px;white-space:nowrap}
+  .chordchip{display:inline-block;background:var(--chip);border-radius:6px;padding:1px 7px;margin:1px;font-size:12px;color:var(--ink)}
+  /* detail */
+  .back{color:var(--accent);cursor:pointer;font-size:15px;background:none;border:none;padding:6px 0}
+  .detail h2{font-size:24px;margin:4px 0 2px}
+  .detail .artist{color:var(--muted);margin-bottom:10px}
+  .meta{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px}
+  .meta span{background:var(--chip);border-radius:999px;padding:3px 10px;font-size:12px}
+  .diagrams{display:flex;gap:10px;flex-wrap:wrap;margin:10px 0 18px}
+  .diag{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 6px 4px;text-align:center}
+  .diag .name{font-weight:700;font-size:15px}
+  .diag .num{color:var(--muted);font-size:11px;letter-spacing:2px}
+  h3.sec{font-size:16px;margin:18px 0 8px;color:var(--accent2)}
+  .strum{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 14px;font-size:15px}
+  .strum code{font-size:17px;letter-spacing:1px;color:var(--accent);font-weight:700}
+  .sheet{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;overflow-x:auto}
+  .sheet pre{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14px;line-height:1.9;white-space:pre}
+  .sheet .ch{color:var(--accent);font-weight:700}
+  .video{margin-top:16px}
+  .video iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:12px}
+  .video a.btn{display:inline-block;background:#c4302b;color:#fff;padding:10px 18px;border-radius:10px;text-decoration:none;font-weight:600}
+  .note{color:var(--muted);font-size:12px;margin-top:14px}
+  footer{color:var(--muted);font-size:12px;text-align:center;padding:20px}
+</style>
+</head>
+<body>
+<header id="listHead">
+  <h1>🎵 尤克里里入门弹唱 <span class="en">Ukulele for Beginners</span></h1>
+  <div class="sub">简单和弦 · 好上手 · 每首歌配视频教程 — 共 <span id="count"></span> 首</div>
+  <div class="search"><input id="q" type="search" placeholder="搜索歌名 / 歌手 / 和弦…"></div>
+  <div class="filters" id="filters">
+    <button data-f="all" class="on">全部</button>
+    <button data-f="1">★ 最简单</button>
+    <button data-f="2">★★ 简单</button>
+    <button data-f="3">★★★ 进阶一点</button>
+    <button data-f="zh">中文歌</button>
+    <button data-f="en">英文歌</button>
+  </div>
+</header>
+<main>
+  <div id="listView"></div>
+  <div id="detailView" style="display:none"></div>
+</main>
+<footer>谱面为入门简化版（节选歌词）；完整歌词请看视频教程。和弦指法数字顺序：G-C-E-A 四根弦。</footer>
+<script src="data.js"></script>
+<script>
+const CHORD_NUM = {}; SONGS.forEach(s=>s.chords.forEach(c=>{ if(CHORDS[c]) CHORD_NUM[c]=CHORDS[c]; }));
+function diagSVG(name){
+  const num = CHORDS[name]; if(!num) return '';
+  const digits = num.split('').map(Number);
+  const maxFret = Math.max(...digits);
+  const rows = Math.max(4, maxFret);
+  let dots='';
+  digits.forEach((f,i)=>{ if(f>0){ const x=14+i*16, y=18+(f-0.5)*(56/rows); dots+=`<circle cx="${x}" cy="${y}" r="5.5" fill="#e07b39"/>`; } else { dots+=`<text x="${14+i*16}" y="10" font-size="9" text-anchor="middle" fill="currentColor">○</text>`; } });
+  let lines='';
+  for(let r=0;r<=rows;r++){ const y=18+r*(56/rows); lines+=`<line x1="14" y1="${y}" x2="62" y2="${y}" stroke="currentColor" stroke-width="${r===0?2.5:1}" opacity="${r===0?1:.4}"/>`; }
+  for(let i=0;i<4;i++){ const x=14+i*16; lines+=`<line x1="${x}" y1="18" x2="${x}" y2="${18+56}" stroke="currentColor" stroke-width="1" opacity=".55"/>`; }
+  return `<div class="diag"><div class="name">${name}</div><svg width="76" height="86" viewBox="0 0 76 86">${lines}${dots}</svg><div class="num">${num}</div></div>`;
+}
+function stars(n){ return '★'.repeat(n)+'☆'.repeat(3-n); }
+let filter='all';
+function renderList(){
+  const q=document.getElementById('q').value.trim().toLowerCase();
+  const list=document.getElementById('listView'); list.innerHTML='';
+  const groups={1:'★ 最简单 — 2~3 个和弦',2:'★★ 简单 — 3~4 个和弦',3:'★★★ 进阶一点 — 多一个和弦或节奏'};
+  let shown=0;
+  [1,2,3].forEach(d=>{
+    const songs=SONGS.filter(s=>s.level===d)
+      .filter(s=> filter==='all'||filter===String(s.level)||(filter==='zh'&&s.lang==='zh')||(filter==='en'&&s.lang==='en'))
+      .filter(s=> !q || (s.title+' '+s.artist+' '+s.chords.join(' ')).toLowerCase().includes(q));
+    if(!songs.length) return;
+    const h=document.createElement('h2'); h.className='group'; h.textContent=groups[d]; list.appendChild(h);
+    songs.forEach(s=>{
+      shown++;
+      const a=document.createElement('a'); a.className='song'; a.href='#'+s.id;
+      a.innerHTML=`<div><div class="t">${s.title}</div><div class="a">${s.artist}</div></div><div class="chords"><span class="stars">${stars(s.level)}</span><br>${s.chords.map(c=>`<span class="chordchip">${c}</span>`).join('')}</div>`;
+      list.appendChild(a);
+    });
+  });
+  if(!shown) list.innerHTML='<p style="color:var(--muted);padding:20px 0">没找到，换个关键词试试。</p>';
+}
+function esc(t){ return t.replace(/&/g,'&amp;').replace(/</g,'&lt;'); }
+function renderSheet(text){
+  // lines starting with spaces+chord tokens are chord lines -> highlight
+  return text.split('\n').map(line=>{
+    const isChord=/^\s*(?:[A-G][#b]?(?:m|maj|dim|aug|sus|add)?[0-9]?\s+)*[A-G][#b]?(?:m|maj|dim|aug|sus|add)?[0-9]?\s*$/.test(line) && /[A-G]/.test(line);
+    return isChord? `<span class="ch">${esc(line)}</span>` : esc(line);
+  }).join('\n');
+}
+function showDetail(id){
+  const s=SONGS.find(x=>x.id===id); if(!s) return showList();
+  document.getElementById('listHead').style.display='none';
+  document.getElementById('listView').style.display='none';
+  const dv=document.getElementById('detailView'); dv.style.display='block';
+  let video='';
+  if(s.yt){
+    const vid=s.yt.split('v=')[1]?.split('&')[0];
+    video = vid ? `<div class="video"><iframe src="https://www.youtube.com/embed/${vid}" allowfullscreen loading="lazy" title="视频教程"></iframe><p class="note">视频：${esc(s.ytTitle||'YouTube 尤克里里教程')}（${esc(s.ytChannel||'YouTube')}）· <a href="${s.yt}" target="_blank" rel="noopener">在 YouTube 打开</a></p></div>`
+                : `<div class="video"><a class="btn" href="${s.yt}" target="_blank" rel="noopener">▶ 看视频教程</a></div>`;
+  } else {
+    video='<p class="note">这首暂时没有核实过的视频教程，先照谱练。</p>';
+  }
+  dv.innerHTML=`<div class="detail">
+    <button class="back" onclick="location.hash=''">← 返回歌单</button>
+    <h2>${s.title}</h2><div class="artist">${s.artist}</div>
+    <div class="meta"><span>难度 ${stars(s.level)}</span><span>${s.chords.length} 个和弦</span><span>调：${s.key||'C'}</span>${s.capo?`<span>变调夹 ${s.capo}</span>`:''}</div>
+    <h3 class="sec">和弦指法（数字 = 品格，顺序 G-C-E-A）</h3>
+    <div class="diagrams">${s.chords.map(diagSVG).join('')}</div>
+    <h3 class="sec">扫弦节奏</h3>
+    <div class="strum"><code>${esc(s.strum)}</code><br><span style="color:var(--muted);font-size:13px">${esc(s.strumNote||'')}</span></div>
+    <h3 class="sec">弹唱谱（歌词节选）</h3>
+    <div class="sheet"><pre>${renderSheet(s.sheet)}</pre></div>
+    ${video}
+    <p class="note">简化版谱面供入门练习，歌词只取主歌/副歌节选。</p>
+  </div>`;
+  window.scrollTo(0,0);
+}
+function showList(){
+  document.getElementById('listHead').style.display='';
+  document.getElementById('listView').style.display='';
+  document.getElementById('detailView').style.display='none';
+  renderList();
+}
+function route(){ const id=location.hash.replace('#',''); id? showDetail(id): showList(); }
+document.getElementById('q').addEventListener('input',renderList);
+document.getElementById('filters').addEventListener('click',e=>{
+  if(e.target.tagName!=='BUTTON') return;
+  document.querySelectorAll('#filters button').forEach(b=>b.classList.remove('on'));
+  e.target.classList.add('on'); filter=e.target.dataset.f; renderList();
+});
+document.getElementById('count').textContent=SONGS.length;
+window.addEventListener('hashchange',route); route();
+</script>
+</body>
+</html>
