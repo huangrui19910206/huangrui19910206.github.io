@@ -669,88 +669,80 @@ F                  G
 Tonight` },
 
 { id:"lava", lang:"en", level:1, tag:"hawaii", rank:1, note:"本组第 1 首：3 个和弦的火山情歌，唱到 'I lava you' 就是告白 — 日落海边唱给她听", title:"Lava（I Lava You）", artist:"Kuana Torres Kahele · 皮克斯短片《Lava》主题曲",
-  key:"C", chords:["C","G7","F"], strum:"D D U U D U", strumNote:"视频原版：小岛扫弦，每和弦弹 2 遍小岛扫弦，谱里 [] 括起来的和弦只弹 1 遍。歌词与和弦已按 Cynthia Lin 这支教学视频逐行核对：视频字幕 + 视频说明里她自己贴的完整歌词和弦表，两边一致（全曲核实）。",
+  key:"C", chords:["C","G7","F"], strum:"D D U U D U", strumNote:"视频原版：小岛扫弦，每和弦弹 2 遍小岛扫弦，谱里换和弦的位置已对齐到歌词正上方，看和弦落在哪个词上就在那里换。歌词与和弦已按 Cynthia Lin 这支教学视频逐行核对：视频字幕 + 视频说明里她自己贴的完整歌词和弦表，两边一致（全曲核实）。",
   yt:"https://www.youtube.com/watch?v=GoblMNlyffs", ytTitle:"Lava Ukulele Play-along // Cynthia Lin (Chords + Lyrics)", ytChannel:"Cynthia Lin Music",
   sheet:`
-C G7 F [C] G7
-
-C G7
+C                     G7
 A long long time ago, there was a volcano
-F [C] G7
+F                       C             G7
 Living all alone in the middle of the sea
-C G7
+C                          G7
 He sat high above his bay, watching all the couples play
-F [C] G7
+F                   C           G7
 And wishing that he had someone too
-C G7
+C                           G7
 And from his lava came this song of hope that he sang
-F [C] G7
+F                 C             G7
 Out loud everyday for years and years
 
-F C
+F               C
 I have a dream, I hope will come true
-G7 C
+G7                        C
 That you're here with me, and I'm here with you
-F C
+F                                  C
 I wish that the earth, sea and the sky up above-a
-[F] [G7] C
+F    G7                 C
 Will send me someone to lava
 
-C G7
+C                          G7
 Years of singing all alone turned his lava into stone
-F [C] G7
+F                   C          G7
 Until he was on the brink of extinction
-C G7
+C                           G7
 But little did he know that living in the sea below
-F [C] G7
+F                   C                G7
 Another volcano was listening to his song
-C G7
+C                            G7
 Everyday she heard his tune, her lava grew and grew
-F [C] G7
+F                        C                  G7
 Because she believed his song was meant for her
-C G7
+C                       G7
 Now she was so ready to meet him above the sea
-F [C] G7
+F                      C                 G7
 As he sang his song of hope for the last time
-（重复）
+（Chorus 重复）
 
-C G7
+C                         G7
 Rising from the sea below stood a lovely volcano
-F [C] G7
+F                      C             G7
 Looking all around but she could not see him
-C G7
+C                                G7
 He tried to sing to let her know that she was not there alone
-F [C] G7
+F                    C            G7
 But with no lava his song was all gone
-C G7
+C                                G7
 He filled the sea with his tears and watched his dreams disappear
-F [C] G7
+F                 C                      G7
 As she remembered what his song meant to her
-（重复）
+（Chorus 重复）
 
-C G7
+C                        G7
 Oh they were so happy to finally meet above the sea
-F [C] G7
+F                      C             G7
 All together now their lava grew and grew
-C G7
+C                             G7
 No longer are they all alone, with aloha as their new home
-F [C] G7
+F                       C                 G7
 And when you visit them this is what they sing
 
-F C
+F               C
 I have a dream, I hope will come true
-G7 C
+G7                            C
 That you'll grow old with me, and I'll grow old with you
-F C
+F                                  C
 I wish that the earth, sea and the sky up above-a
-F C
-We thank the earth, sea and the sky we thank too
-[F] [G7] C
-I lava you
-[F] [G7] C
-I lava you
-[F] [G7] C
-I lava you`},
+F    G7                 C
+Will send me someone to lava`},
 
 { id:"pearly-shells", lang:"en", level:1, tag:"hawaii", rank:2, note:"歌词直白又甜 — 'my heart tells me that I love you'；和弦是本组最简单的之一，海边散步时唱", title:"Pearly Shells（Pupu Aʻo ʻEwa）", artist:"夏威夷标准曲（Don Ho / Burl Ives）",
   key:"G", chords:["G6","C","D7","A7"], strum:"D DU UDU（建议，见说明）", strumNote:"和弦与结构按 Jason 的 G 调教学视频（只用 G6、C、D7、A7，G6 也可按普通 G）。视频没有报扫弦型，上面的小岛扫弦是本站建议、不是视频教的。歌词未核实：视频里唱段的字幕损坏严重，英文歌词用公开发行的标准版本；夏威夷语段落来自公开 club 谱，这支视频里没有教这一段 — 想唱夏威夷语段落时请注意这一点。",
