@@ -62,6 +62,7 @@
     <button data-f="3">★★★ 进阶一点</button>
     <button data-f="zh">中文歌</button>
     <button data-f="en">英文歌</button>
+    <button data-f="hawaii">🌺 夏威夷</button>
   </div>
 </header>
 <main>
@@ -91,18 +92,29 @@ function renderList(){
   const list=document.getElementById('listView'); list.innerHTML='';
   const groups={1:'★ 最简单 — 2~3 个和弦',2:'★★ 简单 — 3~4 个和弦',3:'★★★ 进阶一点 — 多一个和弦或节奏'};
   let shown=0;
+  const matchQ=s=> !q || (s.title+' '+s.artist+' '+s.chords.join(' ')).toLowerCase().includes(q);
+  const songCard=s=>{
+    shown++;
+    const a=document.createElement('a'); a.className='song'; a.href='#'+s.id;
+    a.innerHTML=`<div><div class="t">${s.title}</div><div class="a">${s.artist}</div>${s.note?`<div class="a" style="color:var(--accent2)">${s.note}</div>`:''}</div><div class="chords"><span class="stars">${stars(s.level)}</span><br>${s.chords.map(c=>`<span class="chordchip">${c}</span>`).join('')}</div>`;
+    list.appendChild(a);
+  };
+  if(filter==='hawaii'){
+    const songs=SONGS.filter(s=>s.tag==='hawaii').filter(matchQ).sort((a,b)=>(a.rank||99)-(b.rank||99));
+    if(songs.length){
+      const h=document.createElement('h2'); h.className='group'; h.textContent='🌺 夏威夷 · Maui 之行 — 按好上手 + 浪漫排序'; list.appendChild(h);
+      songs.forEach(songCard);
+    }
+    if(!shown) list.innerHTML='<p style="color:var(--muted);padding:20px 0">没找到，换个关键词试试。</p>';
+    return;
+  }
   [1,2,3].forEach(d=>{
     const songs=SONGS.filter(s=>s.level===d)
       .filter(s=> filter==='all'||filter===String(s.level)||(filter==='zh'&&s.lang==='zh')||(filter==='en'&&s.lang==='en'))
-      .filter(s=> !q || (s.title+' '+s.artist+' '+s.chords.join(' ')).toLowerCase().includes(q));
+      .filter(matchQ);
     if(!songs.length) return;
     const h=document.createElement('h2'); h.className='group'; h.textContent=groups[d]; list.appendChild(h);
-    songs.forEach(s=>{
-      shown++;
-      const a=document.createElement('a'); a.className='song'; a.href='#'+s.id;
-      a.innerHTML=`<div><div class="t">${s.title}</div><div class="a">${s.artist}</div></div><div class="chords"><span class="stars">${stars(s.level)}</span><br>${s.chords.map(c=>`<span class="chordchip">${c}</span>`).join('')}</div>`;
-      list.appendChild(a);
-    });
+    songs.forEach(songCard);
   });
   if(!shown) list.innerHTML='<p style="color:var(--muted);padding:20px 0">没找到，换个关键词试试。</p>';
 }
@@ -129,7 +141,7 @@ function showDetail(id){
   }
   dv.innerHTML=`<div class="detail">
     <button class="back" onclick="location.hash=''">← 返回歌单</button>
-    <h2>${s.title}</h2><div class="artist">${s.artist}</div>
+    <h2>${s.title}</h2><div class="artist">${s.artist}</div>${s.note?`<div class="artist" style="color:var(--accent2)">${s.note}</div>`:''}
     <div class="meta"><span>难度 ${stars(s.level)}</span><span>${s.chords.length} 个和弦</span><span>调：${s.key||'C'}</span>${s.capo?`<span>变调夹 ${s.capo}</span>`:''}</div>
     <h3 class="sec">和弦指法（数字 = 品格，顺序 G-C-E-A）</h3>
     <div class="diagrams">${s.chords.map(diagSVG).join('')}</div>

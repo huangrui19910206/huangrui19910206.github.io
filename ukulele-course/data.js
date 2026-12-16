@@ -3,7 +3,8 @@
 const CHORDS = {
   "C":"0003","Am":"2000","F":"2010","G":"0232","G7":"0212","Em":"0432",
   "Dm":"2210","C7":"0001","A":"2100","A7":"0100","D":"2220","D7":"2223","G6":"0202",
-  "Gm":"0231","Edim":"0101","B7":"2322","Em7":"0202","Dm7":"2213"
+  "Gm":"0231","Edim":"0101","B7":"2322","Em7":"0202","Dm7":"2213",
+ "Cm":"0333","Bb":"3211","Bbm":"3111","F7":"2310","E7":"1402","D+":"3211","Gm7":"0211"
 };
 
 const SONGS = [
@@ -665,5 +666,422 @@ The way you move ain't fair, you know
 F                  G                C              G
 Hey, soul sister, I don't want to miss a single thing you do
 F                  G
-Tonight` }
+Tonight` },
+
+{ id:"lava", lang:"en", level:1, tag:"hawaii", rank:1, note:"本组第 1 首：3 个和弦的火山情歌，唱到 'I lava you' 就是告白 — 日落海边唱给她听", title:"Lava（I Lava You）", artist:"Kuana Torres Kahele · 皮克斯短片《Lava》主题曲",
+  key:"C", chords:["C","G7","F"], strum:"D D U U D U", strumNote:"视频原版：小岛扫弦，每和弦弹 2 遍小岛扫弦，谱里 [] 括起来的和弦只弹 1 遍。歌词与和弦已按 Cynthia Lin 这支教学视频逐行核对：视频字幕 + 视频说明里她自己贴的完整歌词和弦表，两边一致（全曲核实）。",
+  yt:"https://www.youtube.com/watch?v=GoblMNlyffs", ytTitle:"Lava Ukulele Play-along // Cynthia Lin (Chords + Lyrics)", ytChannel:"Cynthia Lin Music",
+  sheet:`
+C G7 F [C] G7
+
+C G7
+A long long time ago, there was a volcano
+F [C] G7
+Living all alone in the middle of the sea
+C G7
+He sat high above his bay, watching all the couples play
+F [C] G7
+And wishing that he had someone too
+C G7
+And from his lava came this song of hope that he sang
+F [C] G7
+Out loud everyday for years and years
+
+F C
+I have a dream, I hope will come true
+G7 C
+That you're here with me, and I'm here with you
+F C
+I wish that the earth, sea and the sky up above-a
+[F] [G7] C
+Will send me someone to lava
+
+C G7
+Years of singing all alone turned his lava into stone
+F [C] G7
+Until he was on the brink of extinction
+C G7
+But little did he know that living in the sea below
+F [C] G7
+Another volcano was listening to his song
+C G7
+Everyday she heard his tune, her lava grew and grew
+F [C] G7
+Because she believed his song was meant for her
+C G7
+Now she was so ready to meet him above the sea
+F [C] G7
+As he sang his song of hope for the last time
+（重复）
+
+C G7
+Rising from the sea below stood a lovely volcano
+F [C] G7
+Looking all around but she could not see him
+C G7
+He tried to sing to let her know that she was not there alone
+F [C] G7
+But with no lava his song was all gone
+C G7
+He filled the sea with his tears and watched his dreams disappear
+F [C] G7
+As she remembered what his song meant to her
+（重复）
+
+C G7
+Oh they were so happy to finally meet above the sea
+F [C] G7
+All together now their lava grew and grew
+C G7
+No longer are they all alone, with aloha as their new home
+F [C] G7
+And when you visit them this is what they sing
+
+F C
+I have a dream, I hope will come true
+G7 C
+That you'll grow old with me, and I'll grow old with you
+F C
+I wish that the earth, sea and the sky up above-a
+F C
+We thank the earth, sea and the sky we thank too
+[F] [G7] C
+I lava you
+[F] [G7] C
+I lava you
+[F] [G7] C
+I lava you`},
+
+{ id:"pearly-shells", lang:"en", level:1, tag:"hawaii", rank:2, note:"歌词直白又甜 — 'my heart tells me that I love you'；和弦是本组最简单的之一，海边散步时唱", title:"Pearly Shells（Pupu Aʻo ʻEwa）", artist:"夏威夷标准曲（Don Ho / Burl Ives）",
+  key:"G", chords:["G6","C","D7","A7"], strum:"D DU UDU（建议，见说明）", strumNote:"和弦与结构按 Jason 的 G 调教学视频（只用 G6、C、D7、A7，G6 也可按普通 G）。视频没有报扫弦型，上面的小岛扫弦是本站建议、不是视频教的。歌词未核实：视频里唱段的字幕损坏严重，英文歌词用公开发行的标准版本；夏威夷语段落来自公开 club 谱，这支视频里没有教这一段 — 想唱夏威夷语段落时请注意这一点。",
+  yt:"https://www.youtube.com/watch?v=dkFIMPAFt1A", ytTitle:"Pearly Shells — Monte Vista Songbook Level 1 Play-Along",
+  sheet:`
+A7 D7 G6
+
+G6
+Pearly shells, from the ocean
+C D7
+Shining in the sun, covering the shore
+G6 C
+When I see them, my heart tells me that I love you
+G6 D7 G6
+More than all those little pearly shells
+
+D7
+For every grain of sand upon the beach
+G6
+I've got a kiss for you
+D7
+And I've got more left over for each star
+A7 D7
+That twinkles in the blue
+（重复）
+
+G6
+Pupu aʻo ʻEwa
+C D7
+I ka nuku na kanaka
+G6 C
+E lawe mai a e ʻike
+G6 D7 G6
+I ka mea hou o ka ʻāina
+G6
+He ʻāina ua kaulana
+C D7
+Mai nā kupuna mai
+G6 C
+ʻĀlahele Pūʻuloa
+G6 D7 G6
+He ala hele no Kaʻahupāhau
+
+G6 D7 G6
+More than all those little pearly shells`},
+
+{ id:"island-style", lang:"en", level:1, tag:"hawaii", rank:3, note:"本组最容易上手 — 只有 3 个和弦；傍晚在沙滩边 jam 的松弛感，不是情歌但气氛满分", title:"Island Style", artist:"John Cruz",
+  key:"C", chords:["C","F","G7"], strum:"D DU UDU（小岛扫弦）", strumNote:"视频原版（Cynthia Lin 课堂跟弹）：小岛扫弦每和弦 1 遍，半小节换和弦时弹 [d du – d du]。歌词按她官方和弦谱核对（视频说明里有免费谱链接，歌词全印在谱上）；视频字幕对唱段只对到片段，所以歌词的依据是老师自己的谱，不是逐句字幕。这首全英文（带一点夏威夷 pidgin），唯一的夏威夷词是 Kanikapila（即兴弹唱聚会）。",
+  yt:"https://www.youtube.com/watch?v=6qsSi0RkxF8", ytTitle:"Island Style // Cynthia Lin Ukulele Class Play-Along", ytChannel:"Cynthia Lin Music",
+  sheet:`
+C G7 C C
+
+F C
+On the island, we do it island style
+C G7 C
+From the mountain to the ocean, from the windward to the leeward side
+
+C F C
+Mama's in the kitchen cooking dinner real nice
+C G7 C
+Beef stew on the stove, lomi salmon with the ice
+C F C
+We eat and drink and we sing all day
+C G7 C
+Kanikapila in the old Hawaiian way
+
+
+C F C
+We go grandma's house on the weekend clean yard
+C G7 C
+If we no go, grandma gotta work hard
+C F C
+You know my grandma, she like the poi real sour
+C G7 C
+I love my grandma every minute, every hour
+
+F C
+On the island, we do it island style
+C G7 C
+From the mountain to the ocean, from the windward to the leeward side
+C G7 C
+From the mountain to the ocean, from the windward to the leeward side
+（结尾 Tag：C/ G7/ C/）`},
+
+{ id:"white-sandy-beach", lang:"en", level:2, tag:"hawaii", rank:4, note:"IZ 的梦境情歌 — '梦里牵手走在白色沙滩上'，就是为 Maui 的海边写的；指弹弹好了非常动人", title:"White Sandy Beach of Hawai'i", artist:"Israel Kamakawiwo'ole (IZ)",
+  key:"G", chords:["G","C","Cm","D7"], strum:"指弹 1-2-3-4 ×2（每和弦）", strumNote:"视频原版是不是扫弦（Cynthia Lin 跟弹版）：每个和弦按 [1-2-3-4]×2 的指弹型走，慢速抒情。她这个 G 调版是给初学者移调过的（IZ 原唱是 F 调、有 Bb/Bbm 横按，这版避开了）。跟不上指弹时用小岛扫弦 D DU UDU 扫全曲也可以 — 那是本站的简化替代，不是视频教的。歌词全英文、已按视频跟弹逐行核对（这首歌本身没有夏威夷语段落）。新和弦只有 Cm（0333）。",
+  yt:"https://www.youtube.com/watch?v=1xF4hMu8dEA", ytTitle:"White Sandy Beach of Hawai'i (Bruddah Iz) Ukulele Fingerpicking // Cynthia Lin Play-Along", ytChannel:"Cynthia Lin Music",
+  sheet:`
+G
+
+G
+I saw you in my dream, we were walking hand in hand
+C Cm G D7
+On a white sandy beach of Hawai'i
+G
+We were playing in the sun, we were having so much fun
+C Cm G
+On a white sandy beach of Hawai'i
+
+D7
+The sound of the ocean soothes my restless soul
+D7
+The sound of the ocean rocks me all night long
+
+G
+Those hot long summer days, lying there in the sun
+C Cm G
+On a white sandy beach of Hawai'i
+（重复）
+
+G
+Last night in my dream, I saw your face again
+C Cm G
+We were there in the sun, on a white sandy beach of Hawai'i
+
+G
+On a white sandy beach of Hawai'i（反复，渐弱）
+（最后再唱一次收尾）`},
+
+{ id:"mele-kalikimaka", lang:"en", level:2, tag:"hawaii", rank:5, note:"圣诞正好在 Maui — 全组的气氛担当，欢快应景，适合两个人一起摇头晃脑地唱", title:"Mele Kalikimaka", artist:"Bing Crosby（夏威夷圣诞歌）",
+  key:"C", chords:["C","G7","C7","F","A7","D"], strum:"d D d D（后拍扫弦）", strumNote:"视频原版（Cynthia Lin & Ben Ahn 跟弹）：后拍扫弦 d-D-d-D，每和弦 2 下、半小节换和弦时 1 下；也可以用 shuffle 小岛扫弦 ddu-udu。歌词已核对：视频说明里印了完整歌词 + 她免费《Beginner Holiday Songbook》里的同款带和弦歌词，两处一致。另一个教学版（One Music School）把谱里的 D 换成 Dm，其余相同。",
+  yt:"https://www.youtube.com/watch?v=IR4PPfmHu3c", ytTitle:"Mele Kalikimaka - Fun, Easy Ukulele Play-Along! Cynthia Lin & Ben Ahn", ytChannel:"Cynthia Lin Music",
+  sheet:`
+C
+
+C G7
+Mele Kalikimaka is the thing to say
+G7 C
+On a bright Hawaiian Christmas day
+C G7
+That's the island greeting that we send to you
+G7 C
+From the land where palm trees sway
+
+C7 F
+Here we know that Christmas will be green and bright
+A7 D G7
+The sun will shine by day and all the stars at night
+
+C A7 D G7 C
+Mele Kalikimaka is Hawaii's way to say Merry Christmas to you
+
+C A7 D G7
+Mele Kalikimaka is Hawaii's way
+D G7 D G7 C G7 C
+...to say merry, very merry, merry Christmas to you`},
+
+{ id:"hawaiian-roller-coaster", lang:"en", level:2, tag:"hawaii", rank:6, note:"《星际宝贝》的冲浪歌 — 一起玩一起嗨；难点只有 Bb 横按和夏威夷语的语速", title:"Hawaiian Roller Coaster Ride", artist:"Lilo & Stitch《星际宝贝》",
+  key:"F", chords:["F","Bb","C"], strum:"D DU D（每小节，见说明）", strumNote:"视频原版（One Music School）：初学者先全程下扫；完整型是每小节 Down, down-up, down 重复，唱到 'Hawaiian roller coaster ride' 时停住按满 4 拍。约 96 BPM。全曲只有 F、Bb、C 三个和弦，Bb 是小横按（3211），是这首唯一的坎。歌词（夏威夷语 + 英语）已按跟弹字幕逐行核对，夏威夷语拼写用公开发行版校正了字幕的乱码。注意：视频教的是这个版本 — 电影里另有一段 Verse 2，视频没有唱。",
+  yt:"https://www.youtube.com/watch?v=eU1jwBIWa1g", ytTitle:"Hawaiian Rollercoaster Ride - EASY Ukulele Tutorial with Play Along Chords", ytChannel:"One Music School",
+  sheet:`
+F
+Aloha e, aloha e, 'ano 'ai ke aloha e
+F
+Aloha e, aloha e, a nu ay ki aloha e
+
+F Bb
+There's no place I'd rather be than on my surfboard out at sea
+F Bb
+Lingering in the ocean blue, and if I had one wish come true
+C Bb F
+I'd surf till the sun sets beyond the horizon
+
+F
+A wiki wiki mai lohi lohi, lawe mai i ko papa he'e nalu
+C Bb F
+Flyin' by on the Hawaiian roller coaster ride
+F
+A wiki wiki mai lohi lohi, lawe mai i ko papa he'e nalu
+F
+Pi'i na nalu la lahalaha, o ka moana hanupanupa
+C
+Lalala i kala hanahana, me ke kai ho'ene i ka pu'e one
+Bb F
+Helehele mai kakou e, Hawaiian roller coaster ride（按住 4 拍）
+（重复）
+（重复）
+
+F Bb
+Hang loose, hang ten, howzit, shake a shaka
+F
+No worry, no fear, ain't no biggie braddah
+F Bb
+Cuttin' in, cuttin' up, cuttin' back, cuttin' out
+F
+Frontside, backside, goofy footed, wipe out
+C
+Let's get jumpin', surf's up and pumpin'
+Bb F
+Coastin' with the motion of the ocean
+F
+Whirlpools swirling, twisting and turning
+F
+Hawaiian roller coaster ride
+（重复）
+（重复 ×2，F 收尾）`},
+
+{ id:"blue-hawaii", lang:"en", level:3, tag:"hawaii", rank:7, note:"歌词最浪漫的一首 — 'dreams come true in blue Hawaii… with you'；9 个和弦，值得为她专门练", title:"Blue Hawai'i", artist:"Elvis Presley",
+  key:"G", chords:["G","C","D","E7","A7","D7","Am","G7","F7","D+"], strum:"D D D D（慢扫，建议）", strumNote:"和弦与结构按 Uke Mullum（Stukulele）的教学：G 调、慢速抒情。视频没有教固定扫弦型，上面的慢速下扫是本站建议（未核实）。歌词按他自己网站上这支教学配套的 songsheet 核对（唱段字幕不完整，没法逐句对字幕）。难点：E7-A7-D7 的连续转位和弦、结尾 D+ 增和弦（3211），还有老师开场用的高把位 G — 谱面用的是他 songsheet 的开放把位版本，初学者照谱弹即可。",
+  yt:"https://www.youtube.com/watch?v=QA58XJ4-Wcc", ytTitle:"Blue Hawaii // Ukulele Tutorial", ytChannel:"Uke Mullum",
+  sheet:`
+G
+
+G C G
+Night and you and blue Hawaii
+E7 A7 D7
+The night is heavenly, and you are heaven to me
+G Am D7
+
+G C G
+Lovely you and blue Hawaii
+E7 A7 D7
+With all this loveliness, there should be love
+G C G G7
+
+C G
+Come with me while the moon is on the sea
+A7 D D7 D+
+The night is young and so are we, so are we
+
+G C G
+Dreams come true in blue Hawaii
+E7 A7 D7
+And mine could all come true, this magic night of nights with you
+G C G`},
+
+{ id:"tiny-bubbles", lang:"en", level:3, tag:"hawaii", rank:8, note:"举杯小酌的 toast 歌 — 'here's a toast to you and me'，晚餐后小酌时唱最对味；F 调有横按", title:"Tiny Bubbles", artist:"Don Ho",
+  key:"F", chords:["F","C7","F7","Bb","Bbm","G7"], strum:"只扫第 2、4 拍（见说明）", strumNote:"歌词已按主视频（Rex 的 Tulsa Ukulele Club 跟弹）逐行核对 — 这是本组少数唱段字幕完整的视频，全曲 Verse→Bridge 1→Verse→Bridge 2→Verse 都对上了。和弦：视频原版用 F、C、Bb、G、Bbm，本站谱面用 club 常用版把部分和弦换成 C7 / F7 / G7（更好唱、进行等价），Bb 和 Bbm 仍是横按。扫弦：主视频没报节奏型；'只扫第 2、4 拍'来自同曲简化版教学（Jeffrey Thomas，C 调），与原唱律动一致。原唱里那句夏威夷语 tag（Hua liʻi…）教学视频里没有唱，谱面未收。",
+  yt:"https://www.youtube.com/watch?v=7uOBO4-qnsQ", ytTitle:"Tiny Bubbles, Play along, Tutorial, Lesson, Hawaiian, Ukulele",
+  sheet:`
+F C7
+Tiny bubbles (tiny bubbles), in the wine (in the wine)
+F
+Make me happy (make me happy), make me feel fine (make me feel fine)
+F F7 Bb Bbm
+Tiny bubbles make me warm all over
+F C7 F
+With a feeling that I'm gonna love you till the end of time
+
+Bb F
+So here's to the golden moon, and here's to the silver sea
+Bbm G7 C7
+And mostly here's a toast to you and me
+（重复）
+
+Bb F
+So here's to the ginger lei, I give to you today
+Bbm G7 C7
+And here's a kiss that will not fade away
+（重复，F 收尾）`},
+
+{ id:"ke-kali-nei-au", lang:"en", level:3, tag:"hawaii", rank:9, note:"真正的婚礼誓言歌 — 全组最浪漫的一首（'I will love you longer than forever'），也最难，留作压轴挑战", title:"Hawaiian Wedding Song（Ke Kali Nei Au）", artist:"Charles E. King 作曲 · Elvis Presley 唱红",
+  key:"F", chords:["F","C7","F7","Bb","Am","Dm","G7","Gm7","C","G"], strum:"上下扫（视频开头示范）", strumNote:"这支跟弹视频字幕是关闭的，没法逐行对字幕 — 谱面的歌词与和弦来自视频说明里自带的章节索引（每一句歌词都标了时间和和弦），拼写照抄章节原文。它是本组最难的一首：F 调、10 个和弦，含 Bb、Gm7。原曲完整的夏威夷语全文（Ke Kali Nei Au）这支视频只唱了桥段的 3 句，想听全夏威夷语版可以找公开 club 谱，但本站没有核实过的版本，就不冒充了。",
+  yt:"https://www.youtube.com/watch?v=hjq0ssCj5Gw", ytTitle:"Hawaiian Wedding Song duet in F with ukulele chords",
+  sheet:`
+G7 C F
+
+F C7 F F7
+This is the moment I've waited for
+Bb F
+I can hear my heart singing
+F Am Dm G7 C7
+Soon bells will be ringing
+F G C7 F
+This is the moment of sweet aloha
+F Gm7
+I will love you longer than forever
+C7 F
+Promise me that you will leave me never
+F7 Bb
+Here and now, dear
+C F
+All my love I vow, dear
+F Gm7
+Promise me that you will leave me never
+C7 F
+I will love you longer than forever
+
+F7 Bb C F
+Ua sila pa'a 'ia me 'oe
+F Bb
+Ko aloha makamae e ipo
+C F
+Ka'u ia e lei a'e nei la
+
+F7 Bb
+Now that we are one (my darling)
+Gm7 C
+Clouds won't hide the sun
+F7 Bb
+Blue skies of Hawai'i smile
+C7 F
+On this, our wedding day
+F G
+I do love you
+C C7 F
+With all my heart
+F G
+I do love you
+C C7 F
+With all my heart`},
+
+{ id:"aloha-oe", lang:"haw", level:1, tag:"hawaii", rank:10, note:"夏威夷最经典的告别歌 — 它是送别不是情歌，留给旅程的最后一晚唱，刚刚好", title:"Aloha 'Oe", artist:"Queen Liliʻuokalani（夏威夷末代女王作曲）",
+  key:"C", chords:["C","F","G7","C7"], strum:"D U D（down-up-down）", strumNote:"和弦（C、F、G7）、扫弦型（down-up-down，老师数 '1, 2-and, 3, 4-and'）和结构（主歌 1→副歌→主歌 2→副歌）都按主教学视频里老师逐句报的和弦核对过；Ukulele Underground 的版本副歌多一个 C7，可选。歌词未逐行核实：老师是唱夏威夷语的，但字幕只录到了他报和弦的声音、没录到唱词 — 谱面用的是这首歌公开发行的公共领域标准歌词（Liliʻuokalani 原词），拼写按官方版本。",
+  yt:"https://www.youtube.com/watch?v=u_Cy6a3wEG0", ytTitle:"Aloha 'Oe - Ukulele Tutorial",
+  sheet:`
+C F C
+Haʻaheo ka ua i nā pali
+G7 C
+Ke nihi aʻela i ka nahele
+C F C
+E hahai ana paha i ka liko
+G7 C
+Pua ʻāhihi lehua o uka
+
+C F C
+Aloha ʻoe, aloha ʻoe
+G7 C
+E ke onaona noho i ka lipo
+C F C
+One fond embrace, a hoʻi aʻe au
+G7 C
+Until we meet again
+
+C F C
+ʻO ka haliʻa aloha i hiki mai
+G7 C
+Ke hone aʻe nei i kuʻu manawa
+C F C
+ʻO ʻoe nō kaʻu ipo aloha
+G7 C
+A loko e hana nei
+（重复）`}
 ];
