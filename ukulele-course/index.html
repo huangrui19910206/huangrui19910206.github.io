@@ -122,7 +122,7 @@ function esc(t){ return t.replace(/&/g,'&amp;').replace(/</g,'&lt;'); }
 function renderSheet(text){
   // lines starting with spaces+chord tokens are chord lines -> highlight
   return text.split('\n').map(line=>{
-    const isChord=/^\s*(?:[A-G][#b]?(?:m|maj|dim|aug|sus|add)?[0-9]?\s+)*[A-G][#b]?(?:m|maj|dim|aug|sus|add)?[0-9]?\s*$/.test(line) && /[A-G]/.test(line);
+    const isChord=/^\s*(?:[A-G][#b]?(?:m|maj|dim|aug|sus|add|\+)?[0-9]?\s+)*[A-G][#b]?(?:m|maj|dim|aug|sus|add|\+)?[0-9]?\s*$/.test(line) && /[A-G]/.test(line);
     return isChord? `<span class="ch">${esc(line)}</span>` : esc(line);
   }).join('\n');
 }
@@ -146,7 +146,7 @@ function showDetail(id){
     <h3 class="sec">和弦指法（数字 = 品格，顺序 G-C-E-A）</h3>
     <div class="diagrams">${s.chords.map(diagSVG).join('')}</div>
     <h3 class="sec">扫弦节奏</h3>
-    <div class="strum"><code>${esc(s.strum)}</code><br><span style="color:var(--muted);font-size:13px">${esc(s.strumNote||'')}</span></div>
+    <div class="strum"><code>${esc(s.strum)}</code><br><span style="color:var(--muted);font-size:13px">读法：D = 食指向下扫弦，U = 拇指/食指向上扫，- = 空拍（手继续摆动但不碰弦），x = 切音（扫下去立刻用手掌闷住）。一串符号 = 一小节，从左往右按顺序扫；先慢速把顺序练顺，再跟着节拍唱。${s.strumNote?'<br>'+esc(s.strumNote):''}</span></div>
     <h3 class="sec">弹唱谱（歌词节选）</h3>
     <div class="sheet"><pre>${renderSheet(s.sheet)}</pre></div>
     ${video}
