@@ -4,7 +4,8 @@ const CHORDS = {
   "C":"0003","Am":"2000","F":"2010","G":"0232","G7":"0212","Em":"0432",
   "Dm":"2210","C7":"0001","A":"2100","A7":"0100","D":"2220","D7":"2223","G6":"0202",
   "Gm":"0231","Edim":"0101","B7":"2322","Em7":"0202","Dm7":"2213",
- "Cm":"0333","Bb":"3211","Bbm":"3111","F7":"2310","E7":"1402","D+":"3211","Gm7":"0211"
+ "Cm":"0333","Bb":"3211","Bbm":"3111","F7":"2310","E7":"1402","D+":"3211","Gm7":"0211",
+ "Eb":"3331","Bm":"4222","B":"4322","Cmaj7":"0002","Fm":"1013","Am7":"0000","Dsus4":"0230","Gmaj7":"0222","D6":"2222"
 };
 
 const SONGS = [
@@ -1087,5 +1088,917 @@ C              F   C
 ʻO ʻoe nō kaʻu ipo aloha
 G7            C
 A loko e hana nei
-（重复）`}
+（重复）`},
+{ id:"lion-sleeps-tonight", lang:"en", level:1, title:"The Lion Sleeps Tonight", artist:"The Tokens",
+  key:"C", meter:"4/4", rhythm:"4/4 拍。每个和弦弹 1 小节：主歌每行 C、F、C、G7 各 1 小节，副歌每行两个和弦各 1 小节。和弦时长与换弦点按 Cynthia Lin 官方谱（Crowd Favorites Songbook）+ 教学视频讲解核对。", chords:["C", "F", "G7"], strum:"D U X U - D U X U", strumNote:"视频里 Cynthia Lin 教的切音扫弦（chucking strum）：一小节 8 下，数 1& 2& 3& 4&，第 3 下和第 7 下是 X（切音：扫下去立刻用手掌侧闷住弦，发出“咔”的打击声）。每个和弦扫 1 遍。她的数拍是 [d u X u - d u X u]，重音在切音上。练法：先把弦闷住只练右手 down-up 连续摆动，再把 X 的位置换成闷音，最后加和弦。歌词、和弦、结构按她的 Crowd Favorites 官方谱，并与教学视频讲解（C–F–C–G7 全程循环、副歌加切音）核对一致（全曲核实）。",
+  yt:"https://www.youtube.com/watch?v=d6iPnBZJR1E", ytTitle:"The Lion Sleeps Tonight Ukulele Tutorial // Cynthia Lin", ytChannel:"Cynthia Lin Music",
+  sheet:`
+C                  F                  C              G7
+In the jungle, the mighty jungle, the lion sleeps to-night
+C                  F                 C              G7
+In the jungle, the quiet jungle, the lion sleeps to-night
+
+C                         F
+A-wim-o-weh A-wim-o-weh A-wim-o-weh A-wim-o-weh
+C                         G7
+A-wim-o-weh A-wim-o-weh A-wim-o-weh A-wim-o-weh
+（副歌 ×2）
+
+C                     F                     C              G7
+Near the village, the peaceful village, the lion sleeps to-night
+C                     F                  C              G7
+Near the village, the quiet village, the lion sleeps to-night
+（副歌 ×2）
+
+C                      F                    C              G7
+Hush my darling, don't fear my darling, the lion sleeps to-night
+C                      F                   C              G7
+Hush my darling, don't cry my darling, the lion sleeps to-night
+
+C     F      C       G7
+A-weee-e-e-e-ee-um-o-weh
+（副歌 ×2，第二声部叠 A-wim-o-weh）
+
+C                   F                       C              G7
+Dee-dee-dee-dee-dee Dee-dee-dee-dee-dee the lion sleeps to-night`},
+{ id:"brown-eyed-girl", lang:"en", level:1, title:"Brown Eyed Girl", artist:"Van Morrison",
+  key:"C", meter:"4/4", rhythm:"4/4 拍。主歌每行四个和弦 C、F、C、G7 各 1 小节；副歌 F、G7、C 各 1 小节，Am 是句尾一小节过门；Bridge 的 G7 每句 1 小节、最后一句 G7 只扫两下停住。和弦时长按 Cynthia Lin 官方谱（Crowd Favorites Songbook）的段落结构（时长按谱面结构，视频未逐拍核实）。", chords:["C", "F", "G7", "Am"], strum:"D - DU - UDU", strumNote:"跟弹视频里没有口头讲解扫弦，谱面与结构按 Cynthia Lin 的 Crowd Favorites 官方谱。本站给的扫法是小岛扫弦 D - DU - UDU（她大多数 C 调跟弹歌的默认型，标注为本站建议，不是视频原教）。每个和弦扫 1 遍；前奏她谱上有 TAB 旋律（C–F–C–G7 各一小节），先练弹唱版即可。歌词与和弦按官方谱核对（与原曲一致）。",
+  yt:"https://www.youtube.com/watch?v=nuMiguF7gdw", ytTitle:"Brown Eyed Girl Ukulele Play-along // Cynthia Lin", ytChannel:"Cynthia Lin Music",
+  sheet:`
+（前奏：C F C G7 各 1 小节 ×2）
+
+C                    F
+Hey, where did we go days when the rain came
+C                  G7
+Down in the hollow playing a new game
+C                                 F
+Laughing, and a-running, hey, hey skipping and a-jumping
+C                             G7
+In the misty morning fog with our hearts a-thumpin'
+F        G7            C   Am
+and you, my brown eyed girl
+F    G7            C   G7
+You, my brown eyed girl
+
+C                 F
+Whatever happened to Tuesday and so slow
+C                                 G7
+Going down to the old mine with a transistor radio
+C                                 F
+Standing in the sunlight laughing hide behind a rainbow's wall
+C                      G7
+Slipping and a-sliding all along the waterfall
+F         G7            C   Am
+with you, my brown eyed girl
+F    G7            C
+You, my brown eyed girl
+
+G7                   G7
+Do you remember when we used to sing
+C                     F
+Sha la la la la la la la la la la te da
+C                     G7
+Sha la la la la la la la la la la te da
+C                     F
+Sha la la la la la la la la la la te da
+C                     G7
+Sha la la la la la la la la la la te da, la te da
+
+C                      F
+So hard to find my way now that I'm all on my own
+C                             G7
+I saw you just the other day, my, how you have grown
+C                               F
+Cast my memory back there, Lord sometimes I'm overcome thinking about it
+C                              G7
+Playing uke in the green grass behind the stadium
+F         G7            C   Am
+with you, my brown eyed girl
+F    G7            C
+You, my brown eyed girl
+（重复 Bridge + Break ×2，结束停在 C）`},
+{ id:"whats-up", lang:"en", level:1, title:"What's Up?", artist:"4 Non Blondes",
+  key:"G", meter:"4/4", rhythm:"4/4 拍。全曲 G、Am、C、G 循环，每个和弦 1 小节：主歌每行两个和弦各 1 小节，副歌每行 G、Am、C、G 各 1 小节。和弦时长与换弦点按 Cynthia Lin 官方谱，并与视频内嵌和弦字幕逐行核对一致。", chords:["G", "Am", "C"], strum:"D d D du - D d D du", strumNote:"Cynthia Lin 官方谱给的基础摇滚扫弦（basic rock strum）：数 1 & 2 & 3 & 4 &，落法是 D（重）d D du - D d D du，一小节一遍、每个和弦扫 1 遍；大写 D 是重音下扫，小写是轻扫，手腕保持八分音符摆动。进阶版 extended rock strum 和雷鬼版谱上也有，先练基础版。歌词与和弦按她的 Crowd Favorites 官方谱，并与视频手动字幕里内嵌的和弦标记逐行核对（两边一致，全曲核实）。",
+  yt:"https://www.youtube.com/watch?v=iDvVQ28YmF8", ytTitle:"What's Up? Ukulele Play-along // Cynthia Lin", ytChannel:"Cynthia Lin Music",
+  sheet:`
+（前奏：G Am C G）
+
+G                             Am
+25 years and my life is still tryin' to get up that great big hill of
+C    G
+hope for a desti-nation
+G                                       Am
+I realized quickly when I knew I should that the world was made up of this brotherhood of
+C    G
+man, or whatever that means
+
+G                                                                    Am
+And so I cry sometimes when I'm lying in bed, just to get it all out what's in my head
+C                   G
+and I, I am feeling a little pe-culiar
+G                                                                     Am
+So I wake in the morning and I step outside, and I take a deep breath and I get real high
+C                                     G
+And I scream from the top of my lungs "What's going on?"
+
+G                    Am        C           G
+And I say, hey-ey-ey Hey-ey-ey I say "Hey, what's going on?"
+（副歌 ×2）
+
+G                              Am                 C
+And I try, oh my God, do I try I try all the time in this insti-tution
+G                                Am                      C
+And I pray, oh my God, do I pray I pray every single day for a revo-lution
+
+（重复 Pre-Chorus + 副歌 ×2）
+
+G                             Am
+25 years and my life is still tryin' to get up that great big hill of
+C    G
+hope for a desti-nation`},
+{ id:"dancing-in-the-moonlight", lang:"en", level:2, title:"Dancing in the Moonlight", artist:"King Harvest",
+  key:"G", meter:"4/4", rhythm:"4/4 拍。每段 4 小节：Am 1 小节、D 1 小节、第三小节是分小节（G 半小节 + D 半小节）、Em7 1 小节。和弦时长与分小节按 Cynthia Lin 官方谱（Crowd Favorites Songbook）（时长按谱面结构，视频未逐拍核实）。", chords:["Am", "D", "G", "Em7"], strum:"D - DU - UDU", strumNote:"Cynthia Lin 官方谱给的是小岛扫弦 island strum：d du -udu，每和弦 1 遍；分小节（G–D 各半小节）用压缩版 [d d - u udu]。她谱上还给了切音版 chucking island strum（d Xu -uXu）作为进阶，先练普通小岛扫弦。重音在每小节第一下。歌词、和弦与结构（主歌 1→Break→主歌 2→副歌→Break→主歌 3→副歌 ×2→主歌 1 单扫版→副歌 ×2）按官方谱，并与跟弹视频唱段顺序核对一致。",
+  yt:"https://www.youtube.com/watch?v=oWTF6hH5JA8", ytTitle:"Dancing in the Moonlight Ukulele Tutorial // Cynthia Lin", ytChannel:"Cynthia Lin Music",
+  sheet:`
+（前奏：Am D G D Em7 ×2，第三小节 G、D 各半小节）
+
+Am
+We get it on most every night
+D
+when that moon gets big and bright
+G                   D
+It's a supernatural delight
+Em7
+everybody was dancing in the moonlight
+
+Am
+Everybody here is out of sight, they don't bark and they don't bite
+D
+They keep things loose, they keep things light
+G             D
+everybody was dancing
+Em7
+in the moonlight
+
+Am
+Dancing in the moonlight
+D
+everybody's feeling warm and bright
+G                            D
+It's such a fine and natural sight,
+Em7
+everybody's dancing in the moonlight
+
+Am
+We like our fun and we never fight, you can't dance and stay uptight
+D
+It's a supernatural delight
+G             D
+everybody was dancing
+Em7
+in the moonlight
+
+（副歌 ×2 → Break → 主歌 1（单下扫版）→ 副歌 ×2，最后一句重复收尾）`},
+{ id:"free-fallin", lang:"en", level:2, title:"Free Fallin'", artist:"Tom Petty",
+  key:"F", meter:"4/4", rhythm:"4/4 拍。每句歌词是一个两小节的 riff 循环：F 数 1-2-3、Bb 数 1-2-3、最后 2 拍 Bb→F 快速一换（她称作 three-beat pattern，8 拍分成 3+3+2），C 落在每组结尾持续到下一句。初学版：在 F、Bb、Bb、F、C 五个落点各扫一下即可。计数按视频讲解整理（时长按视频讲解结构，非逐拍核对谱面）。", chords:["F", "Bb", "C"], strum:"D - - D - - D D（初学：落点单扫）", strumNote:"视频里 Cynthia Lin 给了三档：①初学版——在 riff 的五个落点（F、Bb、Bb、F、C）各下扫一下；②进阶版——把每个落点之间的小拍用轻扫（小写的 d）填满；③切音版——副歌加 chuck，重音落在按 4/4 数时的 2 和 4 拍。难点是 Bb→F 的快速回换：她教的方法是中指上移、食指只抬离 A 弦（保持按 E 弦），多练这个‘Bb TV exercise’。本站谱面先用初学版落点标和弦。歌词与三和弦（F、Bb、C，与原曲同调）按视频讲解核对；和弦落点按她免费谱的 riff 结构对齐到歌词短语。",
+  yt:"https://www.youtube.com/watch?v=tpIJJVPXUsM", ytTitle:"Free Fallin' Ukulele Tutorial // Cynthia Lin", ytChannel:"Cynthia Lin Music",
+  sheet:`
+（每句 = F Bb Bb F C 的 riff 循环，下面按短语标和弦）
+
+F                  Bb        F
+She's a good girl, loves her mama
+F               Bb      C
+Loves Jesus and America too
+F                  Bb          F
+She's a good girl, crazy 'bout Elvis
+F                Bb            C
+Loves horses and her boyfriend too
+
+F               Bb          F
+It's a long day livin' in Reseda
+F                 Bb                  C
+There's a freeway runnin' through the yard
+F                Bb                  F
+All the vampires walkin' through the valley
+F              Bb           C
+Move west down Ventura Boulevard
+
+F       Bb    C
+And I'm free, free fallin'
+F        Bb    C
+Yeah I'm free, free fallin'
+
+F              Bb                  F
+I'm a bad boy, 'cause I don't even miss her
+F             Bb               C
+I'm a bad boy for breakin' her heart
+（副歌重复）
+
+F                  Bb      F
+I wanna glide down over Mulholland
+F                 Bb          C
+I wanna write her name in the sky
+F                   Bb       F
+I'm gonna free fall out into nothin'
+F                Bb          C
+Gonna leave this world for a while
+（副歌 ×2 收尾）`},
+{ id:"hold-your-hand", lang:"en", level:2, title:"I Want to Hold Your Hand", artist:"The Beatles",
+  key:"G", meter:"4/4", rhythm:"4/4 拍。主歌每行 G、D、Em、B7 各 1 小节；副歌 C、D、G、Em 与 C、D、G 各 1 小节；Bridge Dm、G、C、Am 各 1 小节。（时长按标准版结构，视频未逐拍核实）", chords:["G", "D", "Em", "B7", "C", "Dm", "Am"], strum:"D - DU - UDU", strumNote:"这是跟弹版视频：全程跟唱 + 中段有一段 riff 讲解——riff 在 C 弦 1、2、3 品上用食指逐个滑过，数 1 2 3 and 4 落到 Em（视频里可确认的信息）。扫弦视频未讲解，本站给小岛扫弦 D - DU - UDU 作为通用建议。和弦按原曲 G 调结构编配（主歌 G–D–Em–B7 是这首歌的标准进行），未与她的免费谱（Gumroad）逐行核对——标注为改编/未核实，歌词按跟弹视频唱段核对。",
+  yt:"https://www.youtube.com/watch?v=RrehKQUhvhw", ytTitle:"I Want to Hold Your Hand Ukulele Play-along // Cynthia Lin", ytChannel:"Cynthia Lin Music",
+  sheet:`
+G                      D         Em             B7
+Oh yeah, I'll tell you something I think you'll understand
+G               D         Em                  B7
+When I say that something I want to hold your hand
+C         D         G   Em
+I want to hold your hand
+C         D         G
+I want to hold your hand
+
+G                    D
+Oh please, say to me you'll let me be your man
+G                    D
+And please say to me you'll let me hold your hand
+C          D         G   Em
+Now let me hold your hand
+C         D         G
+I want to hold your hand
+
+Dm         G                C       Am
+And when I touch you I feel happy inside
+Dm          G               C
+It's such a feeling that my love
+C       G     C       G     C       D
+I can't hide, I can't hide, I can't hide
+
+G                  D         Em             B7
+Yeah, you got that something I think you'll understand
+G                D         Em                  B7
+When I feel that something I want to hold your hand
+C         D         G   Em
+I want to hold your hand
+C         D         G
+I want to hold your hand`},
+{ id:"last-christmas", lang:"en", level:1, tag:"holiday", title:"Last Christmas", artist:"Wham!",
+  key:"C", meter:"4/4", rhythm:"4/4 拍。全曲 C、Am、Dm、G7 四和弦循环，每个和弦弹 2 遍小岛扫弦（= 2 小节）。和弦时长按 Cynthia Lin 官方谱（Holiday Songbook，谱上注 TIMING: 2 strums per chord），视频开头也亲口确认四和弦 + 小岛扫弦。", chords:["C", "Am", "Dm", "G7"], strum:"D - DU - UDU", strumNote:"视频里 Cynthia Lin 亲口讲：只有 C、Am、Dm、G7 四个和弦，全曲循环，用小岛扫弦（她示范的口头版是 down, down-up, up-down-up）。她官方 Holiday Songbook 注明每个和弦扫 2 遍。练法：先把四和弦循环扫顺，唱的时候注意她谱上的小贴士——重读音节落在下扫上，唱弹会稳很多。歌词与结构（副歌 ×2 → 主歌 1 → 副歌 → 主歌 2 → 副歌 → 尾段副歌）按官方谱，并与视频内嵌歌词和弦字幕核对一致。",
+  yt:"https://www.youtube.com/watch?v=8qO__6rD3x4", ytTitle:"Last Christmas Ukulele Play-along // Cynthia Lin", ytChannel:"Cynthia Lin Music",
+  sheet:`
+（前奏：C Am Dm G7）
+
+C                                  Am
+Last Christmas I gave you my heart but the very next day you gave it away
+Dm                              G7
+This year to save me from tears I'll give it to someone special
+（副歌 ×2）
+
+C                         Am
+Once bitten and twice shy I keep my distance, but you still catch my eye
+Dm                                 G7
+Tell me baby, do you recognize me? Well, it's been a year, it doesn't surprise me
+C                                            Am
+Happy Christmas, I wrapped it up and sent it with a note saying "I love you", I meant it
+Dm                                                         G7
+Now I know what a fool I've been, but if you kissed me now I know you'd fool me again
+（副歌 ×2）
+
+C                                     Am
+Crowded room, friends with tired eyes I'm hiding from you and your soul of ice
+Dm                                            G7
+My god, I thought you were someone to rely on Me? I guess I was a shoulder to cry on
+C                                          Am
+A face on a lover with a fire in his heart a man under cover but you tore me apart
+Dm                                G7
+Oh oh, now I've found a real love you'll never fool me again
+（副歌 ×2）
+
+C                                          Am
+A face on a lover with a fire in his heart a man under cover but you tore me apart
+Dm     G7                                          C
+Oh oh, I'll give it to someone, give it to someone special`},
+{ id:"feliz-navidad", lang:"en", level:1, tag:"holiday", title:"Feliz Navidad", artist:"José Feliciano",
+  key:"C", meter:"4/4", rhythm:"4/4 拍。只有 F、G7、C 三个和弦，每个和弦弹 1 遍小岛扫弦（= 1 小节）：西班牙段每行 F、G7、C、C 各 1 小节，英文段同样。结尾最后一句 C 扫一下停住、再补三下 ///（cha-cha-cha 收尾）。时长按 Cynthia Lin 官方谱（Holiday Songbook，谱上注 TIMING: 1 strum per chord），视频里她也确认三和弦 + 小岛扫弦。", chords:["F", "G7", "C"], strum:"D - DU - UDU", strumNote:"视频里 Cynthia Lin 亲口确认：只有 F、G7、C 三个和弦，用小岛扫弦（island strum，d-du-udu），每个和弦扫 1 遍。她的 Holiday Songbook 同样注明 TIMING: 1 strum per chord，前奏是 C 弹一小节 + 一下停顿。结尾按她谱上的玩法：最后一句唱完 C 扫一下、再快速补三下（cha-cha-cha）。歌词与结构（西班牙段 ×2 轮 → 英文段 ×2 轮 → 结尾段）按官方谱核对。",
+  yt:"https://www.youtube.com/watch?v=oH6X4cfqk2s", ytTitle:"Feliz Navidad Ukulele Tutorial // Cynthia Lin", ytChannel:"Cynthia Lin Music",
+  sheet:`
+（前奏：C 弹 1 小节，停一下）
+
+F              G7
+Feliz Navidad, Feliz Navidad
+C              C
+Feliz Navidad, Prospero año y felicidad
+F              G7
+Feliz Navidad, Feliz Navidad
+C              C
+Feliz Navidad, Prospero año y felicidad
+
+F                  G7               C                  C
+I wanna wish you a Merry Christmas, I wanna wish you a Merry Christmas
+F                  G7              C                     C
+I wanna wish you a Merry Christmas from the bottom of my heart
+F                  G7               C                  C
+I wanna wish you a Merry Christmas, I wanna wish you a Merry Christmas
+F                  G7              C                     C
+I wanna wish you a Merry Christmas from the bottom of my heart
+
+F                  G7              C
+I wanna wish you a Merry Christmas from the bottom of my heart（结尾 C 一下 + 三下快扫）`},
+{ id:"jingle-bells", lang:"en", level:1, tag:"holiday", title:"Jingle Bells", artist:"传统圣诞歌 · J.S. Pierpont 作曲",
+  key:"C", meter:"4/4", rhythm:"4/4 拍。反拍扫弦每小节一遍、每个和弦 1 小节：主歌每行约两个和弦轮换（C 占大半行、F 在行尾），副歌第三句的 D 只占 1 小节、G7 是两下收尾重扫。时长按 Cynthia Lin 官方谱（Holiday Songbook，谱上注 TIMING: 1 strum per chord）。", chords:["C", "F", "G7", "D"], strum:"d D d D（反拍）", strumNote:"Cynthia Lin 官方 Holiday Songbook 给的是反拍扫弦（backbeat strum）：一小节四下 d D d D，第 2、4 下是重音下扫（像拍手打反拍），每个和弦扫 1 遍。核实说明：这支视频（Cynthia Lin × Ukulenny）只有西班牙语自动字幕、内容基本是现场杂音不可用，所以本站谱面按她官方 Holiday Songbook 的和弦与段落 + 视频画面歌词核对，扫弦与时长都以官方谱为准。歌词是 Pierpont 公共领域原词。",
+  yt:"https://www.youtube.com/watch?v=sFD-CqfPrDo", ytTitle:"Jingle Bells Ukulele Play-along // Cynthia Lin x Ukulenny", ytChannel:"Cynthia Lin Music",
+  sheet:`
+（前奏：C 1 小节）
+
+C                                            F
+Dashing through the snow in a one-horse open sleigh
+F                      G7               C
+O'er the fields we go, laughing all the way
+C                       F
+Bells on bob-tail ring, making spirits bright
+F                                 G7                C
+What fun it is to ride and sing a sleighing song to-night
+
+C
+Jingle bells, jingle bells, jingle all the way
+F                     C                        D       G7
+Oh, what fun it is to ride in a one-horse open sleigh, hey!
+C
+Jingle bells, jingle bells, jingle all the way
+F                     C                        G7
+Oh, what fun it is to ride in a one-horse open sleigh
+
+C                        F
+Now the ground is white, go it while you're young
+F                      G7                      C
+Take the girls tonight and sing this sleighing song
+C                          F
+Just get a bob-tailed bay, two forty as his speed
+F                               G7                     C
+Hitch him to an open sleigh and crack! you'll take the lead
+（副歌重复，结尾：F C G7 C 收）`},
+{ id:"dont-stop-believin", lang:"en", level:2, title:"Don't Stop Believin'", artist:"Journey",
+  key:"C", meter:"4/4", rhythm:"4/4 拍。主歌每行 C、G、Am、F 各 1 小节；Pre-Chorus 是 F、F、C、C 的两小节一句（每和弦 1 小节，最后一句有 G/ C/ 的一下停顿扫）；副歌每行四个和弦各 1 小节，第二、四行的第三个和弦换成 Em。和弦时长按 Cynthia Lin 官方谱（Crowd Favorites Songbook）的扫弦版结构（时长按谱面结构，视频未逐拍核实）。", chords:["C", "G", "Am", "F", "Em"], strum:"D Xu - U Xu（切音小岛）", strumNote:"Cynthia Lin 官方谱给两个右手版本：指弹版 [ (134)-2-(34)-2… ] 每和弦一组，和切音小岛扫弦 chucking island strum [D- Xu -u Xu] 每和弦 1 遍。本站用扫弦版（跟弹视频也是以扫弦合唱为主）。注意：本站链接的视频是 Ukulenny 频道的户外合弹版（Cynthia Lin 合弹），不是她个人频道的教学版；本站谱面按她 Crowd Favorites 官方谱的扫弦版，与视频唱段顺序（主歌→Pre-Chorus→主歌 2→Pre-Chorus→副歌）核对一致。Em 句（'share the night' / 'movie never ends'）她谱上标 hits：轻扫起、渐强收。",
+  yt:"https://www.youtube.com/watch?v=D_ZcX4xTc_A", ytTitle:"Don't Stop Believin' Ukulele Play-along // Cynthia Lin x Ukulenny", ytChannel:"Ukulenny",
+  sheet:`
+C                      G
+Just a small town girl living in a lonely world
+C                           G        Am   F
+She took the midnight train going anywhere
+C               G
+Just a city boy born and raised in south Detroit
+C                          G        Am   F
+He took the midnight train going anywhere
+
+C                        G
+A singer in a smoky room the smell of wine and cheap perfume
+C                                             G                    Em F
+For a smile they can share the night, it goes on and on and on and on
+
+F         F       C
+Strangers waiting up and down the boulevard
+F             F         C
+Their shadows searching in the night
+F             F      C
+Streetlights, people living just to find emotion
+F      F                C
+Hiding somewhere in the night
+
+C                           G
+Working hard to get my fill everybody wants a thrill
+C                                G
+Paying anything to roll the dice just one more time
+C                             G
+Some will win, some will lose some were born to sing the blues
+C                                 G                    Em F
+Oh, the movie never ends, it goes on and on and on and on
+（Pre-Chorus 重复）
+
+C             G       Am             F
+Don't stop be-lievin' hold on to the feeling
+C            G     Em F
+Streetlights people   
+C             G       Am             F
+Don't stop be-lievin' hold on to the feeling
+C            G
+Streetlights people
+（结尾：C 两下重扫，唱 Don't stop）`},
+{ id:"proud-mary", lang:"en", level:2, title:"Proud Mary", artist:"Creedence Clearwater Revival",
+  key:"D", meter:"4/4", rhythm:"4/4 拍。主歌全程 D：每句歌词 4 小节、每个短语 1 小节。副歌 A、A、Bm、G 各 1 小节，接 D 每句 1 小节。前奏/间奏的 riff 是 [C 两下 A 一下] ×2 + [C 两下 A 一下 G 一下] + F 连扫 + D 两小节。和弦时长按 Cynthia Lin 官方谱（Crowd Favorites Songbook）。", chords:["C", "A", "G", "F", "D", "Bm"], strum:"DU XU - DU XU", strumNote:"Cynthia Lin 官方谱给的切音扫弦 chucking strum：[du Xu du Xu] 每和弦一遍，X 是切音重音；前奏和间奏改用下扫 + 在尤克里里琴身上敲一下（谱上标 *knock）。核实说明：这支视频只有荷兰语自动字幕且基本是杂音，无法用字幕核对——本站歌词、和弦与结构全部按她 Crowd Favorites 官方谱核对（谱上有完整歌词与和弦），视频只用于确认曲目与演奏形式。",
+  yt:"https://www.youtube.com/watch?v=flKtJkBBsFc", ytTitle:"Proud Mary Ukulele Play-along // Cynthia Lin", ytChannel:"Cynthia Lin Music",
+  sheet:`
+（前奏 riff：C C A | C C A | C C A G | F F F F | D D）
+
+D
+Left a good job in the city
+D
+Workin' for the man every night and day
+D
+And I never lost one minute of sleepin'
+D
+Worryin' 'bout the way things might have been
+A                 A
+Big wheel keep on turnin' 
+Bm                 G
+Proud Mary keep on burnin'
+D       D       D
+Rollin' rollin' rollin' on the river
+
+D
+Cleaned a lot of plates in Memphis
+D
+Pumped a lot of pain down in New Orleans
+D
+But I never saw the good side of the city
+D
+Till I hitched a ride on a river boat queen
+（副歌重复）
+（间奏 riff 同前奏）
+
+D
+If you come down to the river
+D
+Bet you're gonna find some people who live
+D
+You don't have to worry if you got no money
+D
+People on the river are happy to give
+（副歌重复，最后 'Rollin' 段 ×2，riff 收尾停在 D）`},
+{ id:"yellow", lang:"en", level:2, title:"Yellow", artist:"Coldplay",
+  key:"C", meter:"4/4", rhythm:"4/4 拍。主歌每行：C 占 2 小节、G 1 小节、F 1 小节、回到 C 1 小节收尾；桥段 F、Am、G 每和弦 1 小节循环。和弦位置按视频内嵌和弦字幕（手动字幕带 [C] [G] 等标记）逐行核对；时长按字幕位置推定（时长按标准版结构，视频未逐拍核实）。", chords:["C", "G", "F", "Am", "Gm7"], strum:"D - DU - UDU", strumNote:"这支跟弹视频的手动字幕里内嵌了和弦标记（[C]、[G]、[F]…），本站和弦与换弦点按字幕逐行核对——这是视频本身给的谱面信息。扫弦字幕未讲解，本站给小岛扫弦 D - DU - UDU 作为通用建议（标注：非视频原教）。桥段 'Your skin and bones' 的 F–Am–G 循环和结尾 'look how they shine' 的反复都按字幕核对，结尾有一处 Gm7（字幕标在最后一个 shine 句）。",
+  yt:"https://www.youtube.com/watch?v=DCV6M-E481s", ytTitle:"Yellow Ukulele Play-along // Cynthia Lin", ytChannel:"Cynthia Lin Music",
+  sheet:`
+C                                          G
+Look at the stars, look how they shine for you
+F                                       C
+And everything you do, yeah, it was all yellow
+C                                G
+I came along, I wrote a song for you
+F                                            C
+And all the things you do, and it was called Yellow
+C                 G
+So then I took my turn
+F                                             C
+Oh, what a thing to have done, and it was all yellow
+
+F          Am            G
+Your skin, oh yeah, your skin and bones
+F      Am           G
+Turn into something beautiful
+F         Am         G
+You know, you know I love you so
+F                   C
+You know I love you so
+
+C                                  G
+I swam across, I jumped across for you
+F                                           C
+Oh, what a thing to do, 'cause you were all yellow
+C                                G
+I drew a line, I drew a line for you
+F                                      C
+Oh, what a thing to do, and it was all yellow
+
+F          Am            G
+Your skin, oh yeah, your skin and bones
+F      Am           G
+Turn into something beautiful
+F         Am          G
+You know, for you I'd bleed myself dry
+F                        C
+For you I'd bleed myself dry
+
+C                                  G
+It's true, look how they shine for you
+C                       F                            C
+Look how they shine for you, look how they shine for you
+F
+Look how they shine for you, look how they shine
+Gm7                                                 F
+Look how they shine for you, and all the things you do`},
+{ id:"your-song", lang:"en", level:2, title:"Your Song", artist:"Elton John",
+  key:"C", meter:"4/4", rhythm:"4/4 拍。主歌每行两个和弦各 1 小节；副歌 Am、Em、Am、Em、Am、Dm、G 依次各 1 小节，最后两行 C、G、F、C 各 1 小节。（时长按标准版结构，视频未逐拍核实）", chords:["C", "F", "G", "Em", "Am", "Dm"], strum:"D - DU - UDU", strumNote:"跟弹视频里 Cynthia Lin 的安排是：主歌用指弹（从简单指弹起步、逐渐加花），副歌转扫弦——视频唱段顺序（主歌 1→副歌→主歌 2→副歌）本站按字幕核对。扫弦段本站给小岛扫弦 D - DU - UDU 作为通用建议。和弦说明：她的免费谱（Gumroad）未能取得逐行内容，本站和弦是把原曲和声（Eb 调）整体移调到 C 调的通行编配（C–F–G–Em–Am–Dm），标注为改编/未核实；想弹她的原版谱可从视频说明的 Gumroad 链接下载。",
+  yt:"https://www.youtube.com/watch?v=l3e4xZRysZ4", ytTitle:"Your Song Ukulele Play-along // Cynthia Lin", ytChannel:"Cynthia Lin Music",
+  sheet:`
+C                       F
+It's a little bit funny this feeling inside
+Em                           G
+I'm not one of those who can easily hide
+C                       G
+I don't have much money but boy if I did
+C                         F             C
+I'd buy a big house where we both could live
+C                    F
+If I was a sculptor, but then again, no
+Em                              G
+Or a man who makes potions in a traveling show
+C                                 G
+I know it's not much but it's the best I can do
+C                      F              C
+My gift is my song and this one's for you
+
+Am               Em        Am           Em
+And you can tell everybody this is your song
+Am              Em         Dm            G
+It may be quite simple but now that it's done
+C                      G
+I hope you don't mind, I hope you don't mind 
+F                  C
+that I put down in words
+C             G             F             C
+How wonderful life is while you're in the world
+
+C                 F
+I sat on the roof and kicked off the moss
+Em                        G
+Well, a few of the verses well, they've got me quite cross
+C                             G
+But the sun's been quite kind while I wrote this song
+C                             F              C
+It's for people like you that keep it turned on
+C                       F
+So excuse me forgetting but these things I do
+Em                                G
+You see I've forgotten if they're green or they're blue
+C                   G
+Anyway the thing is what I really mean
+C                           F         C
+Yours are the sweetest eyes I've ever seen
+（副歌重复）`},
+{ id:"dont-dream-its-over", lang:"en", level:2, title:"Don't Dream It's Over", artist:"Crowded House",
+  key:"C", meter:"4/4", rhythm:"4/4 拍。主歌每行两个和弦各 1 小节（C 与 Am 交替）；副歌 F、C 各 1 小节，最后 'they won't win' 前 Dm、G 各 1 小节。（时长按标准版结构，视频未逐拍核实）", chords:["C", "Am", "F", "G", "Dm"], strum:"D - DU - UDU", strumNote:"跟弹视频的字幕只有歌词、没有和弦信息，她的和弦谱是视频说明里链接的外部文件，未能逐行取得。本站和弦按通行 C 调编配（原曲 Eb 调移调：C–Am 主歌、F–C 副歌），标注为改编/未核实；歌词与段落顺序（主歌 1→副歌→主歌 2→副歌）按视频字幕核对。扫弦给小岛扫弦 D - DU - UDU 作为通用建议。",
+  yt:"https://www.youtube.com/watch?v=b1LlkFY6WBE", ytTitle:"Don't Dream It's Over Ukulele Play-along // Cynthia Lin", ytChannel:"Cynthia Lin Music",
+  sheet:`
+C                        Am
+There is freedom within, there is freedom without
+C                       Am
+Try to catch the deluge in a paper cup
+C                       Am
+There's a battle ahead, many battles are lost
+F                                                     G
+But you'll never see the end of the road while you're traveling with me
+
+F                 C
+Hey now, hey now, don't dream it's over
+F                 C
+Hey now, hey now, when the world comes in
+F                    C
+They come, they come to build a wall between us
+Dm      G          C
+We know they won't win
+
+C                      Am
+Now I'm towing my car, there's a hole in the roof
+C                             Am
+My possessions are causing me suspicion but there's no proof
+C                  Am
+In the paper today tales of war and of waste
+F                              G
+But you turn right over to the T.V. page
+（副歌重复）
+
+C                     Am
+Now I'm walking again to the beat of a drum
+C                          Am
+And I'm counting the steps to the door of your heart
+C                  Am
+Only shadows ahead barely clearing the roof
+F                          G
+Get to know the feeling of liberation and release
+（副歌重复 ×2）`},
+{ id:"both-sides-now", lang:"en", level:3, title:"Both Sides Now", artist:"Joni Mitchell",
+  key:"G", meter:"4/4", rhythm:"4/4 拍。基本型是分小节：G 半小节 + Am 半小节凑一小节，接着 C 一小节——每句歌词就是 [G–Am] + C 两小节。副歌转接处 D 占 1 小节；'illusions I recall' 句是 C 半 + Bm 半、Am 半 + G 半。和弦位置按视频手动字幕内嵌的和弦标记逐行核对（字幕直接给出了她的谱面进行）。", chords:["G", "Am", "C", "D", "Bm", "Am7", "Dsus4"], strum:"D - DU - UDU", strumNote:"这支视频的手动字幕内嵌了她和弦谱的全部标记（[G - Am] 表示一小节里 G、Am 各半小节），本站和弦与换弦点按字幕逐行核对，是视频本身给的谱面。她的谱上副歌结尾标的是 D7sus4，本站用指法相近的 Dsus4（0230）替代并在此注明。扫弦字幕未讲解，给小岛扫弦 D - DU - UDU 作为通用建议；分小节处半小节只扫前半型 [d du]。三段歌词（clouds / love / life）+ 每段副歌都按字幕完整收录。",
+  yt:"https://www.youtube.com/watch?v=JP7_MRlnyUM", ytTitle:"Both Sides Now Ukulele Play-along // Cynthia Lin", ytChannel:"Cynthia Lin Music",
+  sheet:`
+（前奏：G Am C）
+
+G                 Am             C
+Rows and flows of angel hair and ice cream castles in the air
+G                   Am          C
+And feather canyons everywhere, I've looked at clouds that way
+G                 Am                  C
+But now they only block the sun, they rain and snow on everyone
+G                Am              C                    D
+So many things I would have done but clouds got in my way
+G                          Am         C    D
+I've looked at clouds from both sides now, 
+G           Am       C         D
+From up and down and still somehow
+C           Bm        Am  G
+It's clouds illusions I recall
+Am                  Am7    Dsus4
+I really don't know clouds at all
+
+G                   Am                 C
+Moons and Junes and Ferris wheels, the dizzy dancing way you feel
+G              Am               C
+As every fairy tale comes real, I've looked at love that way
+G                  Am               C
+But now it's just another show, you leave 'em laughing when you go
+G                      Am             C                    D
+And if you care, don't let them know, don't give yourself away
+G                        Am         C    D
+I've looked at love from both sides now, 
+G             Am       C         D
+From give and take and still somehow
+C           Bm        Am  G
+It's love's illusions I recall
+Am                  Am7  Dsus4
+I really don't know love at all
+
+G                   Am                C
+Tears and fears and feeling proud, to say "I love you" right out loud
+G                      Am             C
+Dreams and schemes and circus crowds, I've looked at life that way
+G                       Am                   C
+But now old friends are acting strange, they shake their heads, they say I've changed
+G                    Am                 C               D
+Something's lost but something's gained in living every day
+G                        Am         C    D
+I've looked at life from both sides now, 
+G            Am       C         D
+From win and lose and still somehow
+C           Bm        Am  G
+It's life's illusions I recall
+Am                  Am7  Dsus4
+I really don't know life at all
+C           Bm        Am  G
+It's life's illusions I recall
+Am                  Am7  Dsus4
+I really don't know life at all`},
+{ id:"build-me-up-buttercup", lang:"en", level:2, title:"Build Me Up Buttercup", artist:"The Foundations",
+  key:"C", meter:"4/4", rhythm:"4/4 拍。副歌每行两个和弦各 1 小节（C 与 G 交替，'say you will' 句 F、G 各 1 小节）；主歌每行 C、F、G 轮换各 1 小节。（时长按标准版结构，视频未逐拍核实）", chords:["C", "G", "F", "Em", "G7"], strum:"D - DU - UDU", strumNote:"本站链接的是她的跟弹版（不是那支中级切音教学版）。跟弹视频的唱段顺序（副歌→主歌→副歌→副歌）按字幕核对；和弦她的免费谱（Gumroad）未能逐行取得，本站按通行 C 调编配（原曲 C 调：C–G 主副歌骨架、F 在 'say you will' 句），标注为改编/未核实。扫弦给小岛扫弦 D - DU - UDU 作为通用建议，这首速度快、保持手腕放松。",
+  yt:"https://www.youtube.com/watch?v=AI6X1Onu5v4", ytTitle:"Build Me Up Buttercup Ukulele Play-along // Cynthia Lin", ytChannel:"Cynthia Lin Music",
+  sheet:`
+C                       G
+Why do you build me up, build me up, buttercup baby
+C                    G
+Just to let me down, let me down, and mess me around
+C                      G
+And then worst of all, worst of all, you never call baby
+F                      G
+When you say you will, say you will, but I love you still
+C           Em
+I need you, I need you, more than anyone, darling
+F                             G
+You know that I have from the start
+C               G7                                     C
+So build me up, build me up, buttercup, don't break my heart
+
+C                                F                          G
+I'll be over at ten, you told me time and again, but you're late
+C                                     F                     G
+I wait around and then, I went to the door, I can't take anymore
+C                        F                     G
+It's not you, you let me down again (hey, hey, hey!)
+C                       F                               G
+Baby, baby, try to find a little time and I'll make you happy
+C                                F                 G
+I'll be home, I'll be beside the phone waiting for you
+C
+Ooh, ooh, ooh
+（副歌 ×2 收尾）`},
+{ id:"happy-birthday", lang:"en", level:2, title:"Happy Birthday", artist:"传统生日歌",
+  key:"F", meter:"3/4", rhythm:"3/4 拍（三拍子）。指弹版：一小节 3 拍，按 TAB 一音一音弹。下面弹唱版和弦：每行 F、C7 各占一小节（3 拍），第三行 F、Bb 各一小节，最后一行 Bb、F、C7、F 收尾。", chords:["F", "C7", "Bb"], strum:"指弹 TAB（弹唱版：D - D - 每小节）", strumNote:"这支视频是 Cynthia Lin 的 TAB 入门课：用 Happy Birthday 教读指弹谱（TAB 四条线从上到下是 A、E、C、G 弦，数字 = 品格，0 = 空弦）。本站把她课上逐音讲的旋律完整记下来了（F 调旋律：第一句在 C 弦 0-0-2-0 起）。她视频只教旋律指弹、不教和弦伴奏；下面的弹唱版和弦是同调（F 调）的标准编配，标注为本站补充。弹唱版扫弦：3/4 每小节 D - D -（第一拍重）。",
+  yt:"https://www.youtube.com/watch?v=duLO5qUvpQc", ytTitle:"Happy Birthday Ukulele TAB Lesson // Cynthia Lin", ytChannel:"Cynthia Lin Music",
+  sheet:`
+（指弹 TAB — 线从上到下：A / E / C / G 弦，数字 = 品格）
+
+Happy birthday to you（第一句）
+A | - - - - - -
+E | - - - - 1 0
+C | 0 0 2 0 - -
+G | - - - - - -
+
+Happy birthday to you（第二句）
+A | - - - - - -
+E | - - - - 3 1
+C | 0 0 2 0 - -
+G | - - - - - -
+
+Happy birthday dear ___（第三句）
+A | - - 3 0 - -
+E | - - - - 1 0
+C | 0 0 - - - 2
+G | - - - - - -
+
+Happy birthday to you（第四句）
+A | 1 0 - - - -
+E | - - 1 - 3 1
+C | - - - - - -
+G | - - - - - -
+
+（弹唱版和弦 — F 调标准编配，非视频内容）
+F                 C7
+Happy birthday to you
+C7                F
+Happy birthday to you
+F                   Bb
+Happy birthday dear ___
+F              C7 F
+Happy birthday to you`},
+{ id:"creep", lang:"en", level:2, title:"Creep", artist:"Radiohead",
+  key:"G", meter:"4/4", rhythm:"4/4 拍。全曲 G、B、C、Cm 循环，每个和弦 1 小节；副歌 Cm 在 'here' 处多停半拍（她谱上标 hold on 3：Cm 按到第 3 拍再收）。和弦时长按 Cynthia Lin 官方谱（Crowd Favorites Songbook）。", chords:["G", "B", "C", "Cm"], strum:"D d D d（每和弦 4 下）", strumNote:"按 Cynthia Lin 的初学者弹唱版：她谱上给的下扫型 [d d D d]，每个和弦扫 4 下（一小节），第三下重。她的教学视频主推指弹版（指弹型 [1 - 2 - (34) - 2]，1=拇指、2=食指、(34)=中指无名指同拨），主歌指弹、第二段主歌起转扫弦——本站谱面用她的初学者扫弦版全曲统一，指弹版请看视频。B 是半横按和弦（食指同时压下面两弦 2 品），她视频里专门教了 G→B 的‘swivel’换法：手腕下转、食指躺平、再阶梯式放中指无名指。歌词与结构按官方谱 + 视频讲解核对。",
+  yt:"https://www.youtube.com/watch?v=PycQDrIRLSU", ytTitle:"Creep Ukulele Tutorial // Cynthia Lin", ytChannel:"Cynthia Lin Music",
+  sheet:`
+G                         B
+When you were here before couldn't look you in the eye
+C                         Cm
+You're just like an angel your skin makes me cry
+G                        B
+You float like a feather in a beautiful world
+C                    Cm
+I wish I was special you're so very special
+
+G                B
+But I'm a creep, I'm a weirdo 
+C                              Cm
+What the hell am I doing here? I don't belong here
+
+G                        B
+I don't care if it hurts I wanna have control
+C                    Cm
+I wanna perfect body I want a perfect soul
+G                    B
+I want you to notice when I'm not around
+C                      Cm
+You're so very special I wish I was special
+（副歌重复）
+
+G             B          C             Cm
+She's running out again, she's running out
+G         B     C     Cm
+She runs, runs, runs, runs
+
+G                        B
+Whatever makes you happy whatever you want
+C                      Cm
+You're so very special I wish I was special
+（副歌重复，结尾 G 一下：I don't belong here）`},
+{ id:"shallow", lang:"en", level:2, title:"Shallow", artist:"Lady Gaga & Bradley Cooper",
+  key:"G", meter:"4/4", rhythm:"4/4 拍。主歌每行两个和弦各 1 小节（Em–D 起句、G–C 收句）；副歌 Em、D、G、D 轮换各 1 小节；'In the shallow' 段 Am、D 各 1 小节、Em 收尾。（时长按标准版结构，视频未逐拍核实）", chords:["Em", "D", "G", "C", "Am"], strum:"D - DU - UDU", strumNote:"本站用的是课堂跟弹版（classroom play-along，非那支 5 分钟指弹短视频）。跟弹字幕只有歌词、没有和弦信息，本站和弦按通行 G 调编配（Em–D–G–C 主歌骨架，与原曲和声一致），标注为改编/未核实；歌词与段落（男声主歌→I'm falling→女声主歌→I'm falling→副歌→shallow 段）按视频字幕核对。扫弦给小岛扫弦 D - DU - UDU 作为通用建议。",
+  yt:"https://www.youtube.com/watch?v=BUIjKH7cq5c", ytTitle:"Shallow Ukulele Classroom Play-along // Cynthia Lin", ytChannel:"Cynthia Lin Music",
+  sheet:`
+Em                 D
+Tell me something, girl
+G                     C
+Are you happy in this modern world?
+Em             D
+Or do you need more?
+G                              C
+Is there something else you're searching for?
+Em  D
+I'm falling
+G                                   C
+In all the good times I find myself longing for change
+G                      D
+And in the bad times I fear myself
+
+Em                 D
+Tell me something, boy
+G                             C
+Aren't you tired of trying to fill that void?
+Em             D
+Or do you need more?
+G                        C
+Ain't it hard keeping it so hardcore?
+Em  D
+I'm falling
+G                                   C
+In all the good times I find myself longing for change
+G                      D
+And in the bad times I fear myself
+
+Em                    D
+I'm off the deep end, watch as I dive in
+G                   D
+I'll never meet the ground
+Em                         D
+Crash through the surface, where they can't hurt us
+G                  D
+We're far from the shallow now
+
+Am                    D
+In the sha-ha, sha-ha-low
+Am                    D
+In the sha-ha, sha-ha-low
+Em                         D
+We're far from the shallow now`},
+{ id:"havana", lang:"en", level:2, title:"Havana", artist:"Camila Cabello",
+  key:"Gm", meter:"4/4", rhythm:"4/4 拍。两小节一个循环：第一小节 Gm、Eb 各半小节，第二小节 D7 一整小节。和弦时长与切音型按 Cynthia Lin 官方谱（Crowd Favorites Songbook）的 counts 表（两小节的切音型完整写在谱上），视频里她也确认全曲只有这三个和弦循环。", chords:["Gm", "Eb", "D7"], strum:"d X U d U X U | U X U U X U（两小节型）", strumNote:"Cynthia Lin 官方谱给的切音型（两小节一循环）：第 1 小节 d X u d u X u（Gm 半小节 + Eb 半小节），第 2 小节 u X u u X u（D7 一整小节），X 是切音。视频里她先教单下扫版过副歌，再教这个切音型，并专门教了三个和弦的省力换法：Gm→Eb 只动中指过一品 + 无名指下移，Eb→D7 换全横按（食指压满 2 品、中指叠在上面加力）。新手先用每小节 D - D - 的下扫版练熟换和弦，再上切音型。歌词与结构按官方谱 + 视频讲解核对（她的谱到第二遍副歌结束，无原曲的说唱段）。",
+  yt:"https://www.youtube.com/watch?v=cpBhDpQRuq4", ytTitle:"Havana Ukulele Tutorial // Cynthia Lin", ytChannel:"Cynthia Lin Music",
+  sheet:`
+（前奏：Gm Eb | D7 两小节循环）
+
+Gm Eb       D7
+Ha-vana ooh na-na, half of my heart is in
+Gm Eb       D7
+Ha-vana ooh na-na, he took me back to East
+Gm Eb       D7
+At-lanta na-na-na, all of my heart is in
+Gm Eb                                D7
+Ha-vana, there's somethin' 'bout his manners, Havana
+
+Gm                Eb                        D7
+He didn't walk up with that "how you doin'" (when he came in the room)
+Gm                             Eb            D7
+He said there's a lot of girls I can do with (but I can't without you)
+Gm                Eb          D7
+I'm doin' forever in a minute (that summer night in June)
+Gm               Eb              D7
+And Papa says he got malo in him he got me feelin' like
+
+Gm   Eb               D7
+Ooh, ooh-ooh-ooh-ooh, ooh, I knew it when I met him
+Gm          Eb               D7
+I loved him when I left him, got me feelin' like
+Gm   Eb               D7
+Ooh, ooh-ooh-ooh-ooh, ooh, and then I had to tell him
+Gm    Eb     D7
+I had to go, oh na-na-na-na-na
+（副歌重复，结尾停在 Gm）`},
+{ id:"cant-take-my-eyes", lang:"en", level:3, title:"Can't Take My Eyes Off You", artist:"Frankie Valli",
+  key:"C", meter:"4/4", rhythm:"4/4 拍。主歌每行两个和弦各 1 小节（最后一行 D7、Fm 各半小节凑一小节 + C 一小节）；副歌 Dm、G7、Cmaj7、Am 各 1 小节。和弦时长按 Cynthia Lin 官方谱（Crowd Favorites Songbook）。", chords:["C", "Cmaj7", "C7", "F", "Fm", "D7", "Dm", "G7", "Am"], strum:"D d D du - D d D du", strumNote:"Cynthia Lin 官方谱给三档右手：初学者 basic rock strum [D d D du - D d D du] 每和弦一遍（本站用这档）；进阶 extended rock strum；高级在第 2 拍加 pump-mute。9 个和弦但进行很顺：主歌是 C→Cmaj7→C7→F 的下行‘自豪’进行，Fm 是唯一的横按难点（食指压 G 弦 1 品）。歌词与结构（主歌 1→主歌 2→副歌→主歌 1→副歌尾段）按官方谱核对，跟弹视频唱段与谱一致（视频唱段字幕为节选）。",
+  yt:"https://www.youtube.com/watch?v=fH4ZvU97NLE", ytTitle:"Can't Take My Eyes Off You Ukulele Play-along // Cynthia Lin", ytChannel:"Cynthia Lin Music",
+  sheet:`
+C                                Cmaj7
+You're just too good to be true, can't take my eyes off of you
+C7                             F
+You'd be like heaven to touch, I wanna hold you so much
+Fm                            C
+At long last love has arrived and I thank God I'm alive
+D7              Fm               C
+You're just too good to be true, can't take my eyes off of you
+
+C                            Cmaj7
+Pardon the way that I stare, there's nothin' else to compare
+C7                               F
+The sight of you leaves me weak, there are no words left to speak
+Fm                           C
+But if you feel like I feel, please let me know that it's real
+D7              Fm               C
+You're just too good to be true, can't take my eyes off of you
+
+Dm                    G7
+I love you, baby, and if it's quite alright
+Cmaj7                Am
+I need you, baby, to warm the lonely night
+Dm                G7                 Cmaj7
+I love you, baby, trust in me when I say
+Dm                    G7
+Oh pretty baby, don't bring me down, I pray
+Cmaj7                         Am
+Oh pretty baby, now that I've found you, stay
+Dm                   G7           Cmaj7
+And let me love you, baby, let me love you
+（重复主歌 1 → 副歌，尾段 Dm 连扫接 G7 两下，停在 Cmaj7）`},
+{ id:"hey-jude", lang:"en", level:3, title:"Hey Jude", artist:"The Beatles",
+  key:"G", meter:"4/4", rhythm:"4/4 拍。摇滚扫弦每和弦扫 2 遍（= 每和弦 1 小节）。主歌每行 G、D、D7、G 各 1 小节，转接行 C、G、D 各 1 小节 + G 收尾；Bridge 是分小节：[C–G]、[Am–Am7] 各凑一小节。和弦时长按 Cynthia Lin 官方谱（Crowd Favorites Songbook，谱上注 rock strum, 2 per chord）。", chords:["G", "D", "D7", "C", "Gmaj7", "G7", "Am", "Am7", "D6", "F"], strum:"D (d) D du | D (d) D du（每和弦 2 遍）", strumNote:"Cynthia Lin 官方谱给的 rock strum：每小节 D (d) D du 两组、每个和弦扫 2 遍；进阶版 extended rock strum 是 D (d) D dU | ud dudu。本站谱面用她的完整版和弦（10 个，含 Bridge 的 Gmaj7、Am7 和 riff 里的 D6）；只想先弹主歌+副歌的话，主歌四和弦 G、D、D7、C 就能唱全。歌词与结构（四段主歌各带不同转接：V1→V2、V2→Bridge 1、V3→Bridge 2、V4→Coda→Outro）按官方谱完整收录。",
+  yt:"https://www.youtube.com/watch?v=hKpLOiqu2sc", ytTitle:"Hey Jude Ukulele Play-along // Cynthia Lin", ytChannel:"Cynthia Lin Music",
+  sheet:`
+G               D            D7                  G
+Hey Jude, don't make it bad, take a sad song and make it better
+C                     G              D            G
+Remember to let her into your heart, then you can start to make it better
+
+G               D          D7               G
+Hey Jude, don't be afraid, you were made to go out and get her
+C                      G                D          G
+The minute you let her under your skin, then you begin to make it better
+
+G7                       C     G           Am     Am7
+And anytime you feel the pain, hey Jude, refrain, 
+D               G
+don't carry the world upon your shoulders
+G7                            C    G            Am   Am7
+For well you know that it's a fool who plays it cool 
+D             G
+by making his world a little colder
+G        D         D
+Da da da da da da, da da da
+
+G               D            D7                  G
+Hey Jude, don't let me down, you have found her, now go and get her
+C                     G              D            G
+Remember to let her into your heart, then you can start to make it better
+
+G7                       C   G           Am   Am7
+So let it out and let it in, hey Jude, begin, 
+D                  G
+you're waiting for someone to perform with
+G7                                C    G                Am  Am7
+And don't you know that it's just you, hey Jude, you'll do, 
+D                G
+the movement you need is on your shoulders
+G        D         D
+Da da da da da da, da da da
+
+G               D            D7                  G
+Hey Jude, don't make it bad, take a sad song and make it better
+C                   G                D          G
+Remember to let her under your skin, then you begin to make it better
+G
+Better, better, better, better, better, better, ow!
+
+G         F            C            G
+Na na na, na-na-na-na, na na na na, hey Jude
+（Outro ×4）`}
 ];
