@@ -669,7 +669,7 @@ F                  G
 Tonight` },
 
 { id:"lava", lang:"en", level:1, tag:"hawaii", rank:1, note:"本组第 1 首：3 个和弦的火山情歌，唱到 'I lava you' 就是告白 — 日落海边唱给她听", title:"Lava（I Lava You）", artist:"Kuana Torres Kahele · 皮克斯短片《Lava》主题曲",
-  key:"C", meter:"4/4", rhythm:"4/4 拍。每个和弦弹 2 遍小岛扫弦（1 遍 = 1 小节 4 拍，所以一个和弦 = 2 小节）。例外只有三处短和弦，只弹 1 遍：主歌 'middle of the' 上的 C、'had someone' 上的 C，以及副歌最后一行 'Will send me someone to lava' 的 F 和 G7（最后一个 C 恢复 2 遍）。", chords:["C","G7","F"], strum:"D - DU - UDU", strumNote:"视频里老师（Cynthia Lin）用的是小岛扫弦（island strum），一小节 4 拍这样落：第 1 拍 D、第 2 拍 D、2 的后半拍 U、3 的后半拍 U、第 4 拍 D、4 的后半拍 U——口头就是 down, down-up, up-down-up，手腕全程不停摆动，空拍摆过去不碰弦。她原话：每个和弦弹 2 遍小岛扫弦，只有谱里带括号的和弦弹 1 遍（谱面已把换和弦的位置对齐到歌词正上方，看和弦落在哪个词上就在那里换）。练法：先不唱、只在一个和弦上把这个型扫顺，再加换和弦。歌词与和弦已按这支视频逐行核对（视频字幕 + 视频说明里她贴的完整歌词和弦表，两边一致，全曲核实）。",
+  key:"C", meter:"4/4", rhythm:"4/4 拍。每个和弦弹 2 遍小岛扫弦（1 遍 = 1 小节 4 拍，所以一个和弦 = 2 小节）。例外只有三处短和弦，只弹 1 遍：主歌 'middle of the' 上的 C、'had someone' 上的 C，以及副歌最后一行 'Will send me someone to lava' 的 F 和 G7（最后一个 C 恢复 2 遍）。结尾收尾：'We thank the earth…' 一行后，'I lava you' 连唱三遍，每遍的 F、G7、C 各只弹 1 遍小岛扫弦。", chords:["C","G7","F"], strum:"D - DU - UDU", strumNote:"视频里老师（Cynthia Lin）用的是小岛扫弦（island strum），一小节 4 拍这样落：第 1 拍 D、第 2 拍 D、2 的后半拍 U、3 的后半拍 U、第 4 拍 D、4 的后半拍 U——口头就是 down, down-up, up-down-up，手腕全程不停摆动，空拍摆过去不碰弦。她原话：每个和弦弹 2 遍小岛扫弦，只有谱里带括号的和弦弹 1 遍（谱面已把换和弦的位置对齐到歌词正上方，看和弦落在哪个词上就在那里换）。练法：先不唱、只在一个和弦上把这个型扫顺，再加换和弦。歌词与和弦已按这支视频逐行核对（视频字幕 + 视频说明里她贴的完整歌词和弦表，两边一致，全曲核实）。",
   yt:"https://www.youtube.com/watch?v=GoblMNlyffs", ytTitle:"Lava Ukulele Play-along // Cynthia Lin (Chords + Lyrics)", ytChannel:"Cynthia Lin Music",
   sheet:`
 C                     G7
@@ -742,7 +742,18 @@ That you'll grow old with me, and I'll grow old with you
 F                                  C
 I wish that the earth, sea and the sky up above-a
 F    G7                 C
-Will send me someone to lava`},
+Will send me someone to lava
+
+F                   C
+We thank the earth, sea and the sky we thank too
+
+F G7   C
+I lava you
+F G7   C
+I lava you
+F G7   C
+I lava you
+`},
 
 { id:"pearly-shells", lang:"en", level:1, tag:"hawaii", rank:2, note:"歌词直白又甜 — 'my heart tells me that I love you'；和弦是本组最简单的之一，海边散步时唱", title:"Pearly Shells（Pupu Aʻo ʻEwa）", artist:"夏威夷标准曲（Don Ho / Burl Ives）",
   key:"G", meter:"4/4", rhythm:"4/4 拍。每行 2 小节：整行一个和弦的行（'Pearly shells, from the ocean' 的 G6）占满 2 小节；两个和弦的行各占 1 小节；三个和弦的行（'More than all those little pearly shells'）G6 占 1 小节，D7、G6 各半小节（各 2 拍）。开头无歌词的 A7、D7、G6 过门各 1 小节，夏威夷语段落同理。（时长按标准版结构，视频未逐拍核实）", chords:["G6","C","D7","A7"], strum:"D - DU - UDU（本站建议，见说明）", strumNote:"视频（Jason 的 G 调教学）只教了和弦（G6、C、D7、A7，G6 也可按普通 G）和弹唱示范，没有报扫弦型。上面是本站建议的小岛扫弦 D-DU-UDU：第 1 拍 D、第 2 拍 D、2 的后半拍 U、3 的后半拍 U、第 4 拍 D、4 的后半拍 U，每个和弦弹 1 遍——这不是视频教的。另注意歌词未核实：视频唱段字幕损坏严重，英文歌词用公开发行的标准版本；夏威夷语段落来自公开 club 谱，这支视频里没有教这一段。",
