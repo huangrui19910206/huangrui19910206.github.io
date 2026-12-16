@@ -142,12 +142,14 @@ function showDetail(id){
   dv.innerHTML=`<div class="detail">
     <button class="back" onclick="location.hash=''">← 返回歌单</button>
     <h2>${s.title}</h2><div class="artist">${s.artist}</div>${s.note?`<div class="artist" style="color:var(--accent2)">${s.note}</div>`:''}
-    <div class="meta"><span>难度 ${stars(s.level)}</span><span>${s.chords.length} 个和弦</span><span>调：${s.key||'C'}</span>${s.capo?`<span>变调夹 ${s.capo}</span>`:''}</div>
+    <div class="meta"><span>难度 ${stars(s.level)}</span><span>${s.chords.length} 个和弦</span><span>调：${s.key||'C'}</span>${s.meter?`<span>拍号：${esc(s.meter)}</span>`:''}${s.capo?`<span>变调夹 ${s.capo}</span>`:''}</div>
+    ${s.rhythm?`<div class="strum" style="margin-top:10px"><b>🎵 每个和弦弹多久：</b>${esc(s.rhythm)}</div>`:''}
     <h3 class="sec">和弦指法（数字 = 品格，顺序 G-C-E-A）</h3>
     <div class="diagrams">${s.chords.map(diagSVG).join('')}</div>
     <h3 class="sec">扫弦节奏</h3>
     <div class="strum"><code>${esc(s.strum)}</code><br><span style="color:var(--muted);font-size:13px">读法：D = 食指向下扫弦，U = 拇指/食指向上扫，- = 空拍（手继续摆动但不碰弦），x = 切音（扫下去立刻用手掌闷住）。一串符号 = 一小节，从左往右按顺序扫；先慢速把顺序练顺，再跟着节拍唱。${s.strumNote?'<br>'+esc(s.strumNote):''}</span></div>
     <h3 class="sec">弹唱谱（歌词节选）</h3>
+    <p class="note" style="margin:0 0 8px">怎么看谱：和弦写在哪个词（字）的正上方，就在唱到那个词时换和弦；换了之后一直弹这个和弦，直到下一个和弦出现为止。每个和弦具体弹几拍、几小节，看上面「🎵 每个和弦弹多久」那一行；扫弦型就按「扫弦节奏」里的一小节一遍循环。</p>
     <div class="sheet"><pre>${renderSheet(s.sheet)}</pre></div>
     ${video}
     <p class="note">简化版谱面供入门练习，歌词只取主歌/副歌节选。</p>
