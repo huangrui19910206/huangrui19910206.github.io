@@ -90,12 +90,12 @@ Please don't take my sunshine away
   sheet:`【Chorus】
 C                C
 Don't worry about a thing
-F                                         C
-'Cause every little thing gonna be all right
+F                                            C
+'Cause every little thing is gonna be all right
 C                C
 Singin' don't worry about a thing
-F                                         C
-'Cause every little thing gonna be all right
+F                                            C
+'Cause every little thing is gonna be all right
 【Verse】
 C                    G
 Rise up this morning, smiled with the rising sun
@@ -152,7 +152,7 @@ I love you when you're singing that song and
 Am             G                C
 I got a lump in my throat 'cause
 Am             G                C
-You're gonna sing the words incorrectly` },
+You're gonna sing the words wrong` },
 
 { id:"gaobai-qiqiu", lang:"zh", level:1, title:"告白气球", artist:"周杰伦",
   key:"C", meter:"4/4", rhythm:"4/4 拍。副歌四行每行 2 小节：C、Am、F、G 每个和弦弹 1 小节（小岛扫弦 1 遍），四和弦循环进行。（时长按标准版结构，视频未逐拍核实）", chords:["C","Am","F","G"], strum:"D - DU - UDU（通用建议，见说明）", strumNote:"【未核实】所链视频字幕已关闭，视频里老师怎么扫没法核对，本站这份谱也没有对照该视频核实过。下面是通用建议：用小岛扫弦 D-DU-UDU（第 1 拍 D、第 2 拍 D、2 的后半拍 U、3 的后半拍 U、第 4 拍 D、4 的后半拍 U），每个和弦弹 1 遍、C-Am-F-G 循环，慢速先练换和弦。谱面是移调到 C 调的副歌节选版，歌词按正式发表版本填。",
@@ -554,27 +554,27 @@ C
 You can count on me 'cause I can count on you` },
 
 { id:"cant-help-falling", lang:"en", level:3, title:"Can't Help Falling In Love", artist:"Elvis Presley",
-  key:"C", meter:"3/4", rhythm:"3/4 拍。每个和弦占 1 小节（3 拍，D-DU-DU 扫 1 遍）：主歌每行 6 个和弦 = 6 小节，Bridge 的 Em、B7 以及后半的 Em7、A7、Dm7、G7 也都各 1 小节，全曲没有半小节的快速换和弦。（时长按标准版结构，视频未逐拍核实）", chords:["C","Em","Am","F","G","G7","B7","Em7","A7","Dm7"], strum:"D - DU - DU（3 拍子通用建议，见说明）", strumNote:"视频只教和弦与跟弹，没有口头讲解扫弦型。这首是 3 拍子，通用建议这样扫：每小节数 1、2、3——第 1 拍一下下扫（稍重），第 2、3 拍各一组轻的下+上（合起来是 D-DU-DU 一小节），身体跟着轻轻摇摆。视频教的是完整版，含 Bridge 的 B7——B7 是全曲唯一要横按的和弦（2 品横按），先单独练熟 Em→B7 的转换；想先上手可以只弹 Verse，熟了再加 Bridge。注意：本站谱的 Bridge 用 Em7–A7–Dm7–G7、未用视频简介所列的 E7，是略简化的版本。",
+  key:"C", meter:"6/8", rhythm:"6/8 拍（每小节 6 拍）。每个和弦占 1 小节：主歌每行 8 个和弦 = 8 小节；Bridge 的 Em、B7 以及后半的 Em、A7、Dm、G7 也各 1 小节，全曲没有半小节的快速换和弦。时长按 Cynthia Lin 官方歌本（Ukulele 101 Beginner Songbook，谱上注 timing: 6/8 time, 6 beats per measure）。", chords:["C","Em","Am","F","G","G7","B7","A7","Dm"], strum:"指弹 [1 - 2 - 3 - 4 - 3 - 2]（每和弦 1 遍）；扫弦 [D - d - d - D - d - d]", strumNote:"本站谱按 Cynthia Lin 官方歌本（Ukulele 101 Beginner Songbook）核对：这首是 6/8 拍，主歌用指弹 [1 - 2 - 3 - 4 - 3 - 2]（数字是拨弦次序，每和弦弹 1 遍 = 1 小节），Bridge 转扫弦 [D - d - d - D - d - d]（第 1、4 下重扫）。链接视频（Consordini）只作跟弹参考，拍子与扫弦以歌本为准。B7 是全曲唯一要横按的和弦（2 品横按），先单独练熟 Em→B7 的转换；想先上手可以只弹 Verse，熟了再加 Bridge。（旧版曾误作 3/4 拍、Bridge 误用 Em7/Dm7，已按歌本改正。）",
   yt:"https://www.youtube.com/watch?v=qnbfYtYeHyI", ytTitle:"How to play CAN'T HELP FALLING IN LOVE by Elvis Presley on UKULELE?", ytChannel:"Consordini",
   sheet:`【Verse 1】
-C           Em          Am         F           C          G
+C    Em  Am  Am   F     C    G   G
 Wise men say only fools rush in
-F           G           Am          F           C          G7         C
+F     G     Am   F          C    G7   C   C
 But I can't help falling in love with you
 【Verse 2】
-C           Em          Am         F           C          G
+C     Em Am   Am    F  C  G G
 Shall I stay? Would it be a sin
-F           G           Am          F           C          G7         C
+F     G     Am   F          C    G7   C   C
 If I can't help falling in love with you
 【Bridge】
 Em          B7          Em          B7
 Like a river flows surely to the sea
-Em          B7          Em7         A7          Dm7         G7
+Em       B7          Em   A7         Dm       G7
 Darling, so it goes, some things are meant to be
 【Verse 3】
-C           Em          Am         F           C          G
+C    Em Am    Am   F  C     G    G
 Take my hand, take my whole life too
-F           G           Am          F           C          G7         C
+F     G     Am   F          C    G7   C   C
 For I can't help falling in love with you
 【Bridge】（同上）
 【Verse 3】（同上）` },
@@ -670,7 +670,7 @@ F                  G
 Tonight` },
 
 { id:"lava", lang:"en", level:1, tag:"hawaii", rank:1, note:"本组第 1 首：3 个和弦的火山情歌，旋律简单、副歌抓耳，海边弹唱的经典入门曲", title:"Lava（I Lava You）", artist:"Kuana Torres Kahele · 皮克斯短片《Lava》主题曲",
-  key:"C", meter:"4/4", rhythm:"4/4 拍。每个和弦弹 2 遍小岛扫弦（1 遍 = 1 小节 4 拍，所以一个和弦 = 2 小节）。例外只有三处短和弦，只弹 1 遍：主歌 'middle of the' 上的 C、'had someone' 上的 C，以及副歌最后一行 'Will send me someone to lava' 的 F 和 G7（最后一个 C 恢复 2 遍）。结尾收尾：'We thank the earth…' 一行后，'I lava you' 连唱三遍，每遍的 F、G7、C 各只弹 1 遍小岛扫弦。", chords:["C","G7","F"], strum:"D - DU - UDU", strumNote:"视频里老师（Cynthia Lin）用的是小岛扫弦（island strum），一小节 4 拍这样落：第 1 拍 D、第 2 拍 D、2 的后半拍 U、3 的后半拍 U、第 4 拍 D、4 的后半拍 U——口头就是 down, down-up, up-down-up，手腕全程不停摆动，空拍摆过去不碰弦。她原话：每个和弦弹 2 遍小岛扫弦，只有谱里带括号的和弦弹 1 遍（谱面已把换和弦的位置对齐到歌词正上方，看和弦落在哪个词上就在那里换）。练法：先不唱、只在一个和弦上把这个型扫顺，再加换和弦。歌词与和弦已按这支视频逐行核对（视频字幕 + 视频说明里她贴的完整歌词和弦表，两边一致，全曲核实）。",
+  key:"C", meter:"4/4", rhythm:"4/4 拍。每个和弦弹 2 遍小岛扫弦（1 遍 = 1 小节 4 拍，所以一个和弦 = 2 小节）。短和弦（只弹 1 遍）不止三处：每段主歌 F 行上的那个 C 都是短和弦（'middle of the'、'had someone'、'brink of extinction' 前、'listening to his song' 前、'meant for her' 前、'for the last time' 前，每段都有），副歌最后一行 'Will send me someone to lava' 的 F 和 G7 也是（最后一个 C 恢复 2 遍）——她官方歌本里这些短和弦都标了 [ ]，本站谱面按位置对齐、未加括号。结尾收尾：'We thank the earth…' 一行后，'I lava you' 连唱三遍，每遍的 F、G7、C 各只弹 1 遍小岛扫弦。（已与她官方歌本 Ukulele 101 Beginner Songbook 对照：歌本同样收有第四段主歌与 “We thank the earth… I lava you ×3” 的完整结尾。）", chords:["C","G7","F"], strum:"D - DU - UDU", strumNote:"视频里老师（Cynthia Lin）用的是小岛扫弦（island strum），一小节 4 拍这样落：第 1 拍 D、第 2 拍 D、2 的后半拍 U、3 的后半拍 U、第 4 拍 D、4 的后半拍 U——口头就是 down, down-up, up-down-up，手腕全程不停摆动，空拍摆过去不碰弦。她原话：每个和弦弹 2 遍小岛扫弦，只有谱里带括号的和弦弹 1 遍（谱面已把换和弦的位置对齐到歌词正上方，看和弦落在哪个词上就在那里换）。练法：先不唱、只在一个和弦上把这个型扫顺，再加换和弦。歌词与和弦已按这支视频逐行核对（视频字幕 + 视频说明里她贴的完整歌词和弦表，两边一致，全曲核实）。",
   yt:"https://www.youtube.com/watch?v=GoblMNlyffs", ytTitle:"Lava Ukulele Play-along // Cynthia Lin (Chords + Lyrics)", ytChannel:"Cynthia Lin Music",
   sheet:`
 C                     G7
@@ -802,46 +802,47 @@ G6                  D7            G6
 More than all those little pearly shells`},
 
 { id:"island-style", lang:"en", level:1, tag:"hawaii", rank:3, note:"本组最容易上手 — 只有 3 个和弦；傍晚在沙滩边 jam 的松弛感，不是情歌但气氛满分", title:"Island Style", artist:"John Cruz",
-  key:"C", meter:"4/4", rhythm:"4/4 拍。全曲规整：每个和弦弹 1 小节（小岛扫弦 1 遍）——开头过门 C、G7、C、C 各 1 小节，主歌、副歌每行的 2–3 个和弦也各占 1 小节。例外：结尾 Tag（C/ G7/ C/）是半小节一换，那里扫法缩成半遍 [d du – d du]。", chords:["C","F","G7"], strum:"D - DU - UDU", strumNote:"视频（Cynthia Lin 课堂跟弹）用小岛扫弦：一小节 4 拍，第 1 拍 D、第 2 拍 D、2 的后半拍 U、3 的后半拍 U、第 4 拍 D、4 的后半拍 U，每个和弦弹 1 遍就换；遇到半小节就换和弦的地方，扫法缩成 [d du – d du]（轻下、下+上、空半拍、下+上）。关键是手腕保持摆动，空的地方摆过去不碰弦。歌词按她官方和弦谱核对（视频说明里有免费谱链接、歌词全印在谱上；唱段字幕只对到片段，所以歌词依据是老师自己的谱，不是逐句字幕）。这首全英文（带一点夏威夷 pidgin），唯一的夏威夷词是 Kanikapila（即兴弹唱聚会）。",
+  key:"C", meter:"4/4", rhythm:"4/4 拍。过门 C、G7、C、C 各 1 小节。副歌第 1 行 F、F、C、C 各 1 小节，第 2 行 C、G7、C、C 各 1 小节。主歌每行 = 1 个整小节 + 1 个分小节：先弹 1 小节 C，后一小节里 F（或 G7）占半小节、C 占半小节，分小节扫法缩成半遍 [d du – d du]；结尾 Tag（C/ G7/ C/）同样是分小节。时长与分小节位置按 Cynthia Lin 官方歌本（Ukulele 101 Beginner Songbook）核对。", chords:["C","F","G7"], strum:"D - DU - UDU", strumNote:"视频（Cynthia Lin 课堂跟弹）用小岛扫弦：一小节 4 拍，第 1 拍 D、第 2 拍 D、2 的后半拍 U、3 的后半拍 U、第 4 拍 D、4 的后半拍 U，每个和弦弹 1 遍就换；遇到半小节就换和弦的地方，扫法缩成 [d du – d du]（轻下、下+上、空半拍、下+上）。关键是手腕保持摆动，空的地方摆过去不碰弦。歌词与分小节位置按她官方歌本（Ukulele 101 Beginner Songbook）逐行核对：主歌每行后半都是分小节 [F–C] 或 [G7–C]，副歌每行 4 个和弦各 1 小节。这首全英文（带一点夏威夷 pidgin），唯一的夏威夷词是 Kanikapila（即兴弹唱聚会）。",
   yt:"https://www.youtube.com/watch?v=6qsSi0RkxF8", ytTitle:"Island Style // Cynthia Lin Ukulele Class Play-Along", ytChannel:"Cynthia Lin Music",
   sheet:`
 C G7 C C
 
-F             C
+F              F        C      C
 On the island, we do it island style
-C                              G7                      C
+C                             G7                        C             C
 From the mountain to the ocean, from the windward to the leeward side
+（副歌重复一次）
 
-C                    F              C
+C                             F           C
 Mama's in the kitchen cooking dinner real nice
-C                        G7                 C
+C                           G7               C
 Beef stew on the stove, lomi salmon with the ice
-C                     F       C
+C                        F       C
 We eat and drink and we sing all day
-C                  G7          C
+C                 G7           C
 Kanikapila in the old Hawaiian way
+（副歌）
 
-
-C                       F              C
+C                            F             C
 We go grandma's house on the weekend clean yard
-C            G7            C
+C                    G7         C
 If we no go, grandma gotta work hard
-C                    F                 C
+C                                  F       C
 You know my grandma, she like the poi real sour
-C                 G7            C
+C                       G7            C
 I love my grandma every minute, every hour
 
 
-F             C
+F              F        C      C
 On the island, we do it island style
-C                              G7                      C
+C                             G7                        C             C
 From the mountain to the ocean, from the windward to the leeward side
-C                              G7                      C
+C                             G7                        C             C
 From the mountain to the ocean, from the windward to the leeward side
 （结尾 Tag：C/ G7/ C/）`},
 
 { id:"white-sandy-beach", lang:"en", level:2, tag:"hawaii", rank:4, note:"IZ 的梦境情歌 — '梦里牵手走在白色沙滩上'，就是为夏威夷的海边写的；指弹弹好了非常动人", title:"White Sandy Beach of Hawai'i", artist:"Israel Kamakawiwo'ole (IZ)",
-  key:"G", meter:"4/4", rhythm:"4/4 拍。视频的指弹是每个和弦连拨两轮 1-2-3-4（一轮 = 1 小节），所以每个和弦占 2 小节；用小岛扫弦替代时同样每个和弦扫 2 遍。例外：一行里挤了 3–4 个和弦的行（'On a white sandy beach of Hawai'i' 的 C、Cm、G、D7）每个和弦只拨一轮（1 小节）。", chords:["G","C","Cm","D7"], strum:"指弹 1-2-3-4 ×2（每和弦）；扫弦替代 D - DU - UDU", strumNote:"视频（Cynthia Lin 跟弹版）教的不是扫弦、是指弹：每个和弦按 1-2-3-4 的次序逐根拨弦、连拨两轮（[1-2-3-4]×2），慢速抒情地弹。她这个 G 调版是给初学者移调过的（IZ 原唱是 F 调、有 Bb/Bbm 横按，这版避开了），新和弦只有 Cm（0333）。跟不上指弹时，可以用小岛扫弦 D-DU-UDU 扫全曲——那是本站的简化替代，不是视频教的。歌词全英文、已按视频跟弹逐行核对（这首歌本身没有夏威夷语段落）。",
+  key:"G", meter:"4/4", rhythm:"4/4 拍。她官方歌本（Ukulele 101 Beginner Songbook）注：指弹 [1-2-3-4] 每和弦连拨两轮（= 2 小节）；若用小岛扫弦替代，每和弦只扫 1 遍（= 1 小节）——视频教的是指弹版。Bridge 每行是 D7、D7、C、D7 四个和弦；结尾段最后一行是 C、Cm、Cm、Cm、G、G 逐个换。", chords:["G","C","Cm","D7"], strum:"指弹 1-2-3-4 ×2（每和弦）；扫弦替代 D - DU - UDU（每和弦 1 遍）", strumNote:"视频（Cynthia Lin 跟弹版）教的不是扫弦、是指弹：每个和弦按 1-2-3-4 的次序逐根拨弦、连拨两轮（[1-2-3-4]×2），慢速抒情地弹。她这个 G 调版是给初学者移调过的（IZ 原唱是 F 调、有 Bb/Bbm 横按，这版避开了），新和弦只有 Cm（0333）。跟不上指弹时，可以用小岛扫弦 D-DU-UDU 扫全曲——那是本站的简化替代，不是视频教的。歌词全英文、已按视频跟弹逐行核对，并与她官方歌本（Ukulele 101 Beginner Songbook）对照核对（Bridge 和弦与结尾段以歌本为准修正）。（这首歌本身没有夏威夷语段落）",
   yt:"https://www.youtube.com/watch?v=1xF4hMu8dEA", ytTitle:"White Sandy Beach of Hawai'i (Bruddah Iz) Ukulele Fingerpicking // Cynthia Lin Play-Along", ytChannel:"Cynthia Lin Music",
   sheet:`
 G
@@ -852,56 +853,53 @@ C          Cm    G       D7
 On a white sandy beach of Hawai'i
 G
 We were playing in the sun, we were having so much fun
-C          Cm    G
+C          Cm    G       G
 On a white sandy beach of Hawai'i
 
-D7
+D7               D7    C                   D7
 The sound of the ocean soothes my restless soul
-D7
+D7               D7    C                  D7
 The sound of the ocean rocks me all night long
 
 G
 Those hot long summer days, lying there in the sun
-C          Cm    G
+C          Cm    G       G
 On a white sandy beach of Hawai'i
 （重复）
 
 G
 Last night in my dream, I saw your face again
-                          C          Cm    G
+C          Cm    G       G
 We were there in the sun, on a white sandy beach of Hawai'i
-
-G
-On a white sandy beach of Hawai'i（反复，渐弱）
-（最后再唱一次收尾）`},
+C          Cm    G       G
+On a white sandy beach of Hawai'i
+C          Cm    Cm    Cm    G       G
+On a white sandy beach of Hawai'i（最后一遍渐弱收尾）`},
 
 { id:"mele-kalikimaka", lang:"en", level:2, tag:"hawaii", rank:5, note:"夏威夷圣诞的气氛担当 — 欢快应景，适合大家一起摇头晃脑地合唱", title:"Mele Kalikimaka", artist:"Bing Crosby（夏威夷圣诞歌）",
-  key:"C", meter:"4/4", rhythm:"4/4 拍。基本每个和弦弹 1 小节（后拍扫弦扫满 4 拍）：主歌 C、G7 各 1 小节，'Here we know…' 行 C7、F 各 1 小节，'The sun will shine…' 行 A7、D、G7 各 1 小节，开头单独的 C 先弹 1 小节再进歌。例外在最后一行：前半 C、A7、D、G7 各 1 小节，后半 '…to say merry, very merry, merry Christmas to you' 的 D、G7、D、G7、C、G7、C 每个只占半小节（2 拍，只扫 d-D 两下就换）。", chords:["C","G7","C7","F","A7","D"], strum:"d - D - d - D（后拍扫弦）", strumNote:"视频（Cynthia Lin & Ben Ahn 跟弹）用后拍扫弦：一小节 4 拍、每拍一下下扫，但轻重交替——第 1、3 拍轻轻带过（小写 d），第 2、4 拍重扫（大写 D），重音落在后拍上，听起来一晃一晃的。谱面半小节就换和弦时，只扫 d-D 两下就换。视频还给了另一个选择：shuffle 小岛扫弦 ddu-udu（带摇摆感的小岛扫弦）。歌词已核对：视频说明里印了完整歌词，加上她免费《Beginner Holiday Songbook》里的同款带和弦歌词，两处一致。另一个教学版（One Music School）把谱里的 D 换成 Dm，其余相同。",
+  key:"C", meter:"4/4", rhythm:"4/4 拍。她官方歌本（Beginner Holiday Songbook）：每个和弦弹 2 遍扫弦（= 2 小节），分小节里的每个和弦弹完整 1 遍：主歌第 1 行 C、C、C、G7，第 2 行 G7、G7、G7、C；“Here we know…” 行 C7、F；“The sun will shine…” 行 A7 后在行尾接分小节 [D–G7]。结尾段每个短句一个分小节 [D–G7]，最后一句以 C/ G7/ C/ 各单扫一下收尾。开头单独的 C 同样弹 2 遍再进歌。", chords:["C","G7","C7","F","A7","D"], strum:"d - D - d - D（后拍扫弦）", strumNote:"视频（Cynthia Lin & Ben Ahn 跟弹）用后拍扫弦：一小节 4 拍、每拍一下下扫，但轻重交替——第 1、3 拍轻轻带过（小写 d），第 2、4 拍重扫（大写 D），重音落在后拍上，听起来一晃一晃的。分小节里的每个和弦仍扫完整一遍（歌本原注 on split measure, play 1 per chord：[d D d D - d D d D]），不是半遍。视频还给了另一个选择：shuffle 小岛扫弦 d- du -udu（带摇摆感的小岛扫弦）。歌词已核对：视频说明里印了完整歌词，加上她免费《Beginner Holiday Songbook》里的同款带和弦歌词，两处一致。另一个教学版（One Music School）把谱里的 D 换成 Dm，其余相同。",
   yt:"https://www.youtube.com/watch?v=IR4PPfmHu3c", ytTitle:"Mele Kalikimaka - Fun, Easy Ukulele Play-Along! Cynthia Lin & Ben Ahn", ytChannel:"Cynthia Lin Music",
   sheet:`
 C
 
-C                              G7
-Mele Kalikimaka is the thing to say
-G7                            C
-On a bright Hawaiian Christmas day
-C                                           G7
-That's the island greeting that we send to you
-G7                            C
-From the land where palm trees sway
+C                      C        C                        G7
+Mele Kalikimaka is the thing to say on a bright Hawaiian Christmas day
+G7                                 G7                   G7                    C
+That's the island greeting that we send to you from the land where palm trees sway
 
-C7                         F
+C7                                    F
 Here we know that Christmas will be green and bright
-A7                 D                    G7
+    A7                                D     G7
 The sun will shine by day and all the stars at night
-
-C               A7              D             G7           C
+C                  A7              D   G7                 C   C
 Mele Kalikimaka is Hawaii's way to say Merry Christmas to you
 
-C               A7          D   G7
+C                  A7
 Mele Kalikimaka is Hawaii's way
-    D        G7     D    G7           C        G7  C
-...to say merry, very merry, merry Christmas to you`},
+D            G7        D            G7
+to say Merry Christmas, a very merry Christmas
+D                       G7        C  G7 C
+a very very merry merry Christmas to you`},
 
 { id:"hawaiian-roller-coaster", lang:"en", level:2, tag:"hawaii", rank:6, note:"《星际宝贝》的冲浪歌 — 一起玩一起嗨；难点只有 Bb 横按和夏威夷语的语速", title:"Hawaiian Roller Coaster Ride", artist:"Lilo & Stitch《星际宝贝》",
   key:"F", meter:"4/4", rhythm:"4/4 拍。老师全程数着 4 拍教：绝大多数和弦占满 4 拍（1 小节，进阶扫型 D-DU-D 弹 1 遍）。开头 'Aloha e' 两行 F 连弹，每行 2 小节；'There's no place I'd rather be…' 和 'Lingering in the ocean blue…' 两行是 F 弹 4 拍、Bb 弹 2 拍、F 弹 2 拍；'I'd surf till the sun sets…' 行 C、Bb、F 各 4 拍；唱到 'Hawaiian roller coaster ride' 那句，停在 F 上按满 4 拍再继续。后面的 wiki wiki 段和 rap 段沿用同一规则：整行一个和弦的弹满 2 小节，行里两个和弦各 1 小节。", chords:["F","Bb","C"], strum:"D - DU - D（每和弦一遍）", strumNote:"视频（One Music School）分两步教：初学者先全程下扫，每个和弦数满 4 拍（1、2、3、4）再换，老师强调扫弦不要停、手指慢慢会跟上。进阶扫型：每个和弦弹一遍 down, down-up, down——第 1 拍 D，第 2 拍 D+后半拍 U，第 3 拍 D，第 4 拍空着准备换和弦。唱到 'Hawaiian roller coaster ride' 时停住、按满 4 拍再继续。速度约 96 BPM。全曲只有 F、Bb、C 三个和弦，Bb 是小横按（3211），是这首唯一的坎。歌词（夏威夷语 + 英语）已按跟弹字幕逐行核对；电影里另有一段 Verse 2，视频没有唱。",
@@ -1090,7 +1088,7 @@ G7            C
 A loko e hana nei
 （重复）`},
 { id:"lion-sleeps-tonight", lang:"en", level:1, title:"The Lion Sleeps Tonight", artist:"The Tokens",
-  key:"C", meter:"4/4", rhythm:"4/4 拍。每个和弦弹 1 小节：主歌每行 C、F、C、G7 各 1 小节，副歌每行两个和弦各 1 小节。和弦时长与换弦点按 Cynthia Lin 官方谱（Crowd Favorites Songbook）+ 教学视频讲解核对。", chords:["C", "F", "G7"], strum:"D U X U - D U X U", strumNote:"视频里 Cynthia Lin 教的切音扫弦（chucking strum）：一小节 8 下，数 1& 2& 3& 4&，第 3 下和第 7 下是 X（切音：扫下去立刻用手掌侧闷住弦，发出“咔”的打击声）。每个和弦扫 1 遍。她的数拍是 [d u X u - d u X u]，重音在切音上。练法：先把弦闷住只练右手 down-up 连续摆动，再把 X 的位置换成闷音，最后加和弦。歌词、和弦、结构按她的 Crowd Favorites 官方谱，并与教学视频讲解（C–F–C–G7 全程循环、副歌加切音）核对一致（全曲核实）。",
+  key:"C", meter:"4/4", rhythm:"4/4 拍。每个和弦 1 小节。主歌每行 C、F、C、G7 各只单扫一下（single strum，官方谱标 C/ F/ C/ G7/）；副歌（A-wim-o-weh 与 A-weee 两型）才用切音扫弦、每和弦扫 1 遍。副歌顺序按官方谱：丛林主歌后唱 A-wim 型 ×2，村庄主歌后改唱 A-weee 型 ×2，安睡主歌后再唱 A-weee 型 ×2。和弦时长与换弦点按 Cynthia Lin 官方谱（Crowd Favorites Songbook）+ 教学视频讲解核对。", chords:["C", "F", "G7"], strum:"副歌 D U X U - D U X U；主歌每和弦单扫 1 下", strumNote:"Cynthia Lin 官方谱：主歌段每个和弦只单扫一下（C/ F/ C/ G7/）；副歌段用切音扫弦（chucking strum）：一小节 8 下，数 1& 2& 3& 4&，第 3 下和第 7 下是 X（切音：扫下去立刻用手掌侧闷住弦，发出“咔”的打击声），每个和弦扫 1 遍。她的数拍是 [d u X u - d u X u]，重音在切音上。练法：先把弦闷住只练右手 down-up 连续摆动，再把 X 的位置换成闷音，最后加和弦。歌词、和弦、结构按她的 Crowd Favorites 官方谱，并与教学视频讲解（C–F–C–G7 全程循环、副歌加切音）核对一致（全曲核实）。",
   yt:"https://www.youtube.com/watch?v=d6iPnBZJR1E", ytTitle:"The Lion Sleeps Tonight Ukulele Tutorial // Cynthia Lin", ytChannel:"Cynthia Lin Music",
   sheet:`
 C                  F                  C              G7
@@ -1108,7 +1106,10 @@ C                     F                     C              G7
 Near the village, the peaceful village, the lion sleeps to-night
 C                     F                  C              G7
 Near the village, the quiet village, the lion sleeps to-night
-（副歌 ×2）
+
+C     F      C       G7
+A-weee-e-e-e-ee-um-o-weh
+（A-weee 副歌 ×2，第二声部叠 A-wim-o-weh）
 
 C                      F                    C              G7
 Hush my darling, don't fear my darling, the lion sleeps to-night
@@ -1119,10 +1120,10 @@ C     F      C       G7
 A-weee-e-e-e-ee-um-o-weh
 （副歌 ×2，第二声部叠 A-wim-o-weh）
 
-C                   F                       C              G7
+C                   F                       C              G7          C
 Dee-dee-dee-dee-dee Dee-dee-dee-dee-dee the lion sleeps to-night`},
 { id:"brown-eyed-girl", lang:"en", level:1, title:"Brown Eyed Girl", artist:"Van Morrison",
-  key:"C", meter:"4/4", rhythm:"4/4 拍。主歌每行四个和弦 C、F、C、G7 各 1 小节；副歌 F、G7、C 各 1 小节，Am 是句尾一小节过门；Bridge 的 G7 每句 1 小节、最后一句 G7 只扫两下停住。和弦时长按 Cynthia Lin 官方谱（Crowd Favorites Songbook）的段落结构（时长按谱面结构，视频未逐拍核实）。", chords:["C", "F", "G7", "Am"], strum:"D - DU - UDU", strumNote:"跟弹视频里没有口头讲解扫弦，谱面与结构按 Cynthia Lin 的 Crowd Favorites 官方谱。本站给的扫法是小岛扫弦 D - DU - UDU（她大多数 C 调跟弹歌的默认型，标注为本站建议，不是视频原教）。每个和弦扫 1 遍；前奏她谱上有 TAB 旋律（C–F–C–G7 各一小节），先练弹唱版即可。歌词与和弦按官方谱核对（与原曲一致）。",
+  key:"C", meter:"4/4", rhythm:"4/4 拍。主歌每行四个和弦 C、F、C、G7 各 1 小节；副歌 F、G7、C 各 1 小节，Am 是句尾一小节过门；Bridge 只有一句，G7 连占 3 小节（最后一个 G7 只扫两下停住）；Break 是 2 行 Sha la la，第 2 行结尾的 C 按住（HOLD C）。和弦时长按 Cynthia Lin 官方谱（Crowd Favorites Songbook）的段落结构（时长按谱面结构，视频未逐拍核实）。", chords:["C", "F", "G7", "Am"], strum:"D - DU - UDU", strumNote:"跟弹视频里没有口头讲解扫弦，谱面与结构按 Cynthia Lin 的 Crowd Favorites 官方谱。本站给的扫法是小岛扫弦 D - DU - UDU（她大多数 C 调跟弹歌的默认型，标注为本站建议，不是视频原教）。每个和弦扫 1 遍；前奏她谱上有 TAB 旋律（C–F–C–G7 各一小节），先练弹唱版即可。歌词与和弦按官方谱核对（与原曲一致）。",
   yt:"https://www.youtube.com/watch?v=nuMiguF7gdw", ytTitle:"Brown Eyed Girl Ukulele Play-along // Cynthia Lin", ytChannel:"Cynthia Lin Music",
   sheet:`
 （前奏：C F C G7 各 1 小节 ×2）
@@ -1153,15 +1154,11 @@ with you, my brown eyed girl
 F    G7            C
 You, my brown eyed girl
 
-G7                   G7
+G7               G7               G7
 Do you remember when we used to sing
-C                     F
-Sha la la la la la la la la la la te da
-C                     G7
-Sha la la la la la la la la la la te da
-C                     F
-Sha la la la la la la la la la la te da
-C                     G7
+C                  F           C     G7
+Sha la la la la la la la la la la te da, just like that
+C                  F           C     G7       C
 Sha la la la la la la la la la la te da, la te da
 
 C                      F
@@ -1205,9 +1202,9 @@ G                    Am        C           G
 And I say, hey-ey-ey Hey-ey-ey I say "Hey, what's going on?"
 （副歌 ×2）
 
-G                              Am                 C
+G                              Am        C         G
 And I try, oh my God, do I try I try all the time in this insti-tution
-G                                Am                      C
+G                               Am            C          G
 And I pray, oh my God, do I pray I pray every single day for a revo-lution
 
 （重复 Pre-Chorus + 副歌 ×2）
@@ -1217,7 +1214,7 @@ G                             Am
 C    G
 hope for a desti-nation`},
 { id:"dancing-in-the-moonlight", lang:"en", level:2, title:"Dancing in the Moonlight", artist:"King Harvest",
-  key:"G", meter:"4/4", rhythm:"4/4 拍。每段 4 小节：Am 1 小节、D 1 小节、第三小节是分小节（G 半小节 + D 半小节）、Em7 1 小节。和弦时长与分小节按 Cynthia Lin 官方谱（Crowd Favorites Songbook）（时长按谱面结构，视频未逐拍核实）。", chords:["Am", "D", "G", "Em7"], strum:"D - DU - UDU", strumNote:"Cynthia Lin 官方谱给的是小岛扫弦 island strum：d du -udu，每和弦 1 遍；分小节（G–D 各半小节）用压缩版 [d d - u udu]。她谱上还给了切音版 chucking island strum（d Xu -uXu）作为进阶，先练普通小岛扫弦。重音在每小节第一下。歌词、和弦与结构（主歌 1→Break→主歌 2→副歌→Break→主歌 3→副歌 ×2→主歌 1 单扫版→副歌 ×2）按官方谱，并与跟弹视频唱段顺序核对一致。",
+  key:"G", meter:"4/4", rhythm:"4/4 拍。每段 4 小节：Am 1 小节、D 1 小节、第三小节是分小节（G 半小节 + D 半小节）、Em7 1 小节。和弦时长与分小节按 Cynthia Lin 官方谱（Crowd Favorites Songbook）（时长按谱面结构，视频未逐拍核实）。", chords:["Am", "D", "G", "Em7"], strum:"d du -udu（小岛扫弦）", strumNote:"Cynthia Lin 官方谱给的是小岛扫弦 island strum：d du -udu，每和弦 1 遍；分小节（G–D 各半小节）用压缩版 [d d - u udu]。她谱上还给了切音版 chucking island strum（d Xu -uXu）作为进阶，先练普通小岛扫弦。重音在每小节第一下。歌词、和弦与结构（主歌 1→Break→主歌 2→副歌→Break→主歌 3→副歌 ×2→主歌 1 单扫版→副歌 ×2）按官方谱，并与跟弹视频唱段顺序核对一致。",
   yt:"https://www.youtube.com/watch?v=oWTF6hH5JA8", ytTitle:"Dancing in the Moonlight Ukulele Tutorial // Cynthia Lin", ytChannel:"Cynthia Lin Music",
   sheet:`
 （前奏：Am D G D Em7 ×2，第三小节 G、D 各半小节）
@@ -1231,14 +1228,12 @@ It's a supernatural delight
 Em7
 everybody was dancing in the moonlight
 
-Am
+Am                              D
 Everybody here is out of sight, they don't bark and they don't bite
-D
+G                      D
 They keep things loose, they keep things light
-G             D
-everybody was dancing
 Em7
-in the moonlight
+everybody was dancing in the moonlight
 
 Am
 Dancing in the moonlight
@@ -1249,14 +1244,12 @@ It's such a fine and natural sight,
 Em7
 everybody's dancing in the moonlight
 
-Am
+Am                                  D
 We like our fun and we never fight, you can't dance and stay uptight
-D
+G                   D
 It's a supernatural delight
-G             D
-everybody was dancing
 Em7
-in the moonlight
+everybody was dancing in the moonlight
 
 （副歌 ×2 → Break → 主歌 1（单下扫版）→ 副歌 ×2，最后一句重复收尾）`},
 { id:"free-fallin", lang:"en", level:2, title:"Free Fallin'", artist:"Tom Petty",
@@ -1375,98 +1368,100 @@ Oh oh, now I've found a real love you'll never fool me again
 C                                          Am
 A face on a lover with a fire in his heart a man under cover but you tore me apart
 Dm     G7                                          C
-Oh oh, I'll give it to someone, give it to someone special`},
+Oh, I'll give it to someone, give it to someone special`},
 { id:"feliz-navidad", lang:"en", level:1, tag:"holiday", title:"Feliz Navidad", artist:"José Feliciano",
   key:"C", meter:"4/4", rhythm:"4/4 拍。只有 F、G7、C 三个和弦，每个和弦弹 1 遍小岛扫弦（= 1 小节）：西班牙段每行 F、G7、C、C 各 1 小节，英文段同样。结尾最后一句 C 扫一下停住、再补三下 ///（cha-cha-cha 收尾）。时长按 Cynthia Lin 官方谱（Holiday Songbook，谱上注 TIMING: 1 strum per chord），视频里她也确认三和弦 + 小岛扫弦。", chords:["F", "G7", "C"], strum:"D - DU - UDU", strumNote:"视频里 Cynthia Lin 亲口确认：只有 F、G7、C 三个和弦，用小岛扫弦（island strum，d-du-udu），每个和弦扫 1 遍。她的 Holiday Songbook 同样注明 TIMING: 1 strum per chord，前奏是 C 弹一小节 + 一下停顿。结尾按她谱上的玩法：最后一句唱完 C 扫一下、再快速补三下（cha-cha-cha）。歌词与结构（西班牙段 ×2 轮 → 英文段 ×2 轮 → 结尾段）按官方谱核对。",
   yt:"https://www.youtube.com/watch?v=oH6X4cfqk2s", ytTitle:"Feliz Navidad Ukulele Tutorial // Cynthia Lin", ytChannel:"Cynthia Lin Music",
   sheet:`
 （前奏：C 弹 1 小节，停一下）
 
-F              G7
+F              G7    C     C
 Feliz Navidad, Feliz Navidad
-C              C
+F                       G7    C         C
 Feliz Navidad, Prospero año y felicidad
-F              G7
+F              G7    C     C
 Feliz Navidad, Feliz Navidad
-C              C
+F                       G7    C         C
 Feliz Navidad, Prospero año y felicidad
 
-F                  G7               C                  C
+                   F                G7                 C              C
 I wanna wish you a Merry Christmas, I wanna wish you a Merry Christmas
-F                  G7              C                     C
+                   F                         G7           C     C
 I wanna wish you a Merry Christmas from the bottom of my heart
-F                  G7               C                  C
+                   F                G7                 C              C
 I wanna wish you a Merry Christmas, I wanna wish you a Merry Christmas
-F                  G7              C                     C
+                   F                         G7           C     C
 I wanna wish you a Merry Christmas from the bottom of my heart
 
-F                  G7              C
+                   F                         G7           C
 I wanna wish you a Merry Christmas from the bottom of my heart（结尾 C 一下 + 三下快扫）`},
 { id:"jingle-bells", lang:"en", level:1, tag:"holiday", title:"Jingle Bells", artist:"传统圣诞歌 · J.S. Pierpont 作曲",
-  key:"C", meter:"4/4", rhythm:"4/4 拍。反拍扫弦每小节一遍、每个和弦 1 小节：主歌每行约两个和弦轮换（C 占大半行、F 在行尾），副歌第三句的 D 只占 1 小节、G7 是两下收尾重扫。时长按 Cynthia Lin 官方谱（Holiday Songbook，谱上注 TIMING: 1 strum per chord）。", chords:["C", "F", "G7", "D"], strum:"d D d D（反拍）", strumNote:"Cynthia Lin 官方 Holiday Songbook 给的是反拍扫弦（backbeat strum）：一小节四下 d D d D，第 2、4 下是重音下扫（像拍手打反拍），每个和弦扫 1 遍。核实说明：这支视频（Cynthia Lin × Ukulenny）只有西班牙语自动字幕、内容基本是现场杂音不可用，所以本站谱面按她官方 Holiday Songbook 的和弦与段落 + 视频画面歌词核对，扫弦与时长都以官方谱为准。歌词是 Pierpont 公共领域原词。",
+  key:"C", meter:"4/4", rhythm:"4/4 拍。反拍扫弦每小节一遍、每个和弦 1 小节：主歌每行 4 个和弦（多为 C、C、C、F 或 F、G7、G7、C），行尾 “- oh!” 处有 C/ G7/ 两下；副歌 “Oh, what fun…” 行的 D 在 “one” 处占 1 小节、G7 在 “sleigh” 与结尾各一下；全曲最后有一行结尾行（F C G7 G7 C F C C/ 依次单扫）。时长按 Cynthia Lin 官方谱（Holiday Songbook，谱上注 TIMING: 1 strum per chord），已按该歌本逐行复核修正。", chords:["C", "F", "G7", "D"], strum:"d D d D（反拍）", strumNote:"Cynthia Lin 官方 Holiday Songbook 给的是反拍扫弦（backbeat strum）：一小节四下 d D d D，第 2、4 下是重音下扫（像拍手打反拍），每个和弦扫 1 遍。核实说明：这支视频（Cynthia Lin × Ukulenny）只有西班牙语自动字幕、内容基本是现场杂音不可用，所以本站谱面按她官方 Holiday Songbook 的和弦与段落 + 视频画面歌词核对，扫弦与时长都以官方谱为准。歌词是 Pierpont 公共领域原词。",
   yt:"https://www.youtube.com/watch?v=sFD-CqfPrDo", ytTitle:"Jingle Bells Ukulele Play-along // Cynthia Lin x Ukulenny", ytChannel:"Cynthia Lin Music",
   sheet:`
 （前奏：C 1 小节）
 
-C                                            F
+C                    C    C                  F
 Dashing through the snow in a one-horse open sleigh
-F                      G7               C
+F                  G7   G7              C
 O'er the fields we go, laughing all the way
-C                       F
+C                 C    C              F
 Bells on bob-tail ring, making spirits bright
-F                                 G7                C
-What fun it is to ride and sing a sleighing song to-night
+F                 G7              G7             C          G7
+What fun it is to ride and sing a sleighing song to-night - oh!
 
-C
+C             C             C          C
 Jingle bells, jingle bells, jingle all the way
-F                     C                        D       G7
+F                    C          D              G7     G7
 Oh, what fun it is to ride in a one-horse open sleigh, hey!
-C
+C             C             C          C
 Jingle bells, jingle bells, jingle all the way
-F                     C                        G7
+F                    C     G7                  C       C
 Oh, what fun it is to ride in a one-horse open sleigh
 
-C                        F
+C                 C      C                  F
 Now the ground is white, go it while you're young
-F                      G7                      C
+F              G7          G7                 C
 Take the girls tonight and sing this sleighing song
-C                          F
+C                     C    C                F
 Just get a bob-tailed bay, two forty as his speed
-F                               G7                     C
-Hitch him to an open sleigh and crack! you'll take the lead
-（副歌重复，结尾：F C G7 C 收）`},
+F                    G7     G7                         C      G7
+Hitch him to an open sleigh and crack! you'll take the lead - oh!
+（副歌重复一次，最后加结尾行：）
+F            C        G7   G7   C         F    C      C
+Oh, what fun it is to ride in a one-horse open sleigh`},
 { id:"dont-stop-believin", lang:"en", level:2, title:"Don't Stop Believin'", artist:"Journey",
-  key:"C", meter:"4/4", rhythm:"4/4 拍。主歌每行 C、G、Am、F 各 1 小节；Pre-Chorus 是 F、F、C、C 的两小节一句（每和弦 1 小节，最后一句有 G/ C/ 的一下停顿扫）；副歌每行四个和弦各 1 小节，第二、四行的第三个和弦换成 Em。和弦时长按 Cynthia Lin 官方谱（Crowd Favorites Songbook）的扫弦版结构（时长按谱面结构，视频未逐拍核实）。", chords:["C", "G", "Am", "F", "Em"], strum:"D Xu - U Xu（切音小岛）", strumNote:"Cynthia Lin 官方谱给两个右手版本：指弹版 [ (134)-2-(34)-2… ] 每和弦一组，和切音小岛扫弦 chucking island strum [D- Xu -u Xu] 每和弦 1 遍。本站用扫弦版（跟弹视频也是以扫弦合唱为主）。注意：本站链接的视频是 Ukulenny 频道的户外合弹版（Cynthia Lin 合弹），不是她个人频道的教学版；本站谱面按她 Crowd Favorites 官方谱的扫弦版，与视频唱段顺序（主歌→Pre-Chorus→主歌 2→Pre-Chorus→副歌）核对一致。Em 句（'share the night' / 'movie never ends'）她谱上标 hits：轻扫起、渐强收。",
+  key:"C", meter:"4/4", rhythm:"4/4 拍。主歌每行 C、G、Am、F 各 1 小节；Pre-Chorus 每行 F、F、C、C 各 1 小节，最后一行结尾是 G/ C/ G/ C/ F/ 的单下扫 hits；副歌每行四个和弦各 1 小节，第二、四行的第三个和弦换成 Em。和弦时长按 Cynthia Lin 官方谱（Crowd Favorites Songbook）的扫弦版结构（时长按谱面结构，视频未逐拍核实）。", chords:["C", "G", "Am", "F", "Em"], strum:"D Xu - U Xu（切音小岛）", strumNote:"Cynthia Lin 官方谱给两个右手版本：指弹版 [ (134)-2-(34)-2… ] 每和弦一组，和切音小岛扫弦 chucking island strum [D- Xu -u Xu] 每和弦 1 遍。本站用扫弦版（跟弹视频也是以扫弦合唱为主）。注意：本站链接的视频是 Ukulenny 频道的户外合弹版（Cynthia Lin 合弹），不是她个人频道的教学版；本站谱面按她 Crowd Favorites 官方谱的扫弦版，与视频唱段顺序（主歌→Pre-Chorus→主歌 2→Pre-Chorus→副歌）核对一致。Em 句（'share the night' / 'movie never ends'）她谱上标 hits：轻扫起、渐强收。",
   yt:"https://www.youtube.com/watch?v=D_ZcX4xTc_A", ytTitle:"Don't Stop Believin' Ukulele Play-along // Cynthia Lin x Ukulenny", ytChannel:"Ukulenny",
   sheet:`
-C                      G
+C      G           Am          F
 Just a small town girl living in a lonely world
-C                           G        Am   F
+C            G              Am    F
 She took the midnight train going anywhere
-C               G
+C      G                 Am        F
 Just a city boy born and raised in south Detroit
-C                          G        Am   F
+C           G              Am    F
 He took the midnight train going anywhere
 
-C                        G
+C             G              Am                F
 A singer in a smoky room the smell of wine and cheap perfume
 C                                             G                    Em F
 For a smile they can share the night, it goes on and on and on and on
 
-F         F       C
+F         F       C              C
 Strangers waiting up and down the boulevard
-F             F         C
+F     F       C                C
 Their shadows searching in the night
-F             F      C
+F            F      C                   C
 Streetlights, people living just to find emotion
-F      F                C
+F      F         G/ C/ G/ C/ F/
 Hiding somewhere in the night
 
-C                           G
+C                      G              Am      F
 Working hard to get my fill everybody wants a thrill
-C                                G
+C                  G                  Am       F
 Paying anything to roll the dice just one more time
-C                             G
+C              G              Am                     F
 Some will win, some will lose some were born to sing the blues
 C                                 G                    Em F
 Oh, the movie never ends, it goes on and on and on and on
@@ -1478,48 +1473,48 @@ C            G     Em F
 Streetlights people   
 C             G       Am             F
 Don't stop be-lievin' hold on to the feeling
-C            G
+C            G     Em F
 Streetlights people
 （结尾：C 两下重扫，唱 Don't stop）`},
 { id:"proud-mary", lang:"en", level:2, title:"Proud Mary", artist:"Creedence Clearwater Revival",
-  key:"D", meter:"4/4", rhythm:"4/4 拍。主歌全程 D：每句歌词 4 小节、每个短语 1 小节。副歌 A、A、Bm、G 各 1 小节，接 D 每句 1 小节。前奏/间奏的 riff 是 [C 两下 A 一下] ×2 + [C 两下 A 一下 G 一下] + F 连扫 + D 两小节。和弦时长按 Cynthia Lin 官方谱（Crowd Favorites Songbook）。", chords:["C", "A", "G", "F", "D", "Bm"], strum:"DU XU - DU XU", strumNote:"Cynthia Lin 官方谱给的切音扫弦 chucking strum：[du Xu du Xu] 每和弦一遍，X 是切音重音；前奏和间奏改用下扫 + 在尤克里里琴身上敲一下（谱上标 *knock）。核实说明：这支视频只有荷兰语自动字幕且基本是杂音，无法用字幕核对——本站歌词、和弦与结构全部按她 Crowd Favorites 官方谱核对（谱上有完整歌词与和弦），视频只用于确认曲目与演奏形式。",
+  key:"D", meter:"4/4", rhythm:"4/4 拍。主歌全程 D：每个短语 1 小节，她谱上每两行歌词连成一段、共 4 个 D 小节（本站每行 2 个 D）。副歌 A、A、Bm、G 各 1 小节，接 D 每句 1 小节。前奏/间奏的 riff 是 [C 两下 A 一下] ×2 + [C 两下 A 一下 G 一下] + F 连扫 + D 两小节。和弦时长按 Cynthia Lin 官方谱（Crowd Favorites Songbook）。", chords:["C", "A", "G", "F", "D", "Bm"], strum:"du Xu du Xu（每和弦 1 遍）", strumNote:"Cynthia Lin 官方谱给的切音扫弦 chucking strum：[du Xu du Xu] 每和弦一遍，X 是切音重音；前奏和间奏改用下扫 + 在尤克里里琴身上敲一下（谱上标 *knock）。核实说明：这支视频只有荷兰语自动字幕且基本是杂音，无法用字幕核对——本站歌词、和弦与结构全部按她 Crowd Favorites 官方谱核对（谱上有完整歌词与和弦），视频只用于确认曲目与演奏形式。",
   yt:"https://www.youtube.com/watch?v=flKtJkBBsFc", ytTitle:"Proud Mary Ukulele Play-along // Cynthia Lin", ytChannel:"Cynthia Lin Music",
   sheet:`
-（前奏 riff：C C A | C C A | C C A G | F F F F | D D）
+（前奏 riff：C C A | C C A | C C A G | F 连扫 6 下 | D D）
 
-D
+D                      D
 Left a good job in the city
-D
+D                                   D
 Workin' for the man every night and day
-D
+D                              D
 And I never lost one minute of sleepin'
-D
+D                                        D
 Worryin' 'bout the way things might have been
 A                 A
 Big wheel keep on turnin' 
 Bm                 G
 Proud Mary keep on burnin'
-D       D       D
+D       D       D       D
 Rollin' rollin' rollin' on the river
 
-D
+D                          D
 Cleaned a lot of plates in Memphis
-D
+D                                D
 Pumped a lot of pain down in New Orleans
-D
+D                                    D
 But I never saw the good side of the city
-D
+D                                     D
 Till I hitched a ride on a river boat queen
 （副歌重复）
 （间奏 riff 同前奏）
 
-D
+D                       D
 If you come down to the river
-D
+D                                     D
 Bet you're gonna find some people who live
-D
+D                                     D
 You don't have to worry if you got no money
-D
+D                                D
 People on the river are happy to give
 （副歌重复，最后 'Rollin' 段 ×2，riff 收尾停在 D）`},
 { id:"yellow", lang:"en", level:2, title:"Yellow", artist:"Coldplay",
@@ -1796,13 +1791,13 @@ Happy birthday dear ___
 F              C7 F
 Happy birthday to you`},
 { id:"creep", lang:"en", level:2, title:"Creep", artist:"Radiohead",
-  key:"G", meter:"4/4", rhythm:"4/4 拍。全曲 G、B、C、Cm 循环，每个和弦 1 小节；副歌 Cm 在 'here' 处多停半拍（她谱上标 hold on 3：Cm 按到第 3 拍再收）。和弦时长按 Cynthia Lin 官方谱（Crowd Favorites Songbook）。", chords:["G", "B", "C", "Cm"], strum:"D d D d（每和弦 4 下）", strumNote:"按 Cynthia Lin 的初学者弹唱版：她谱上给的下扫型 [d d D d]，每个和弦扫 4 下（一小节），第三下重。她的教学视频主推指弹版（指弹型 [1 - 2 - (34) - 2]，1=拇指、2=食指、(34)=中指无名指同拨），主歌指弹、第二段主歌起转扫弦——本站谱面用她的初学者扫弦版全曲统一，指弹版请看视频。B 是半横按和弦（食指同时压下面两弦 2 品），她视频里专门教了 G→B 的‘swivel’换法：手腕下转、食指躺平、再阶梯式放中指无名指。歌词与结构按官方谱 + 视频讲解核对。",
+  key:"G", meter:"4/4", rhythm:"4/4 拍。全曲 G、B、C、Cm 循环，每个和弦 1 小节；副歌 Cm 在 'here' 处多停半拍（她谱上标 hold on 3：Cm 按到第 3 拍再收）。和弦时长按 Cynthia Lin 官方谱（Crowd Favorites Songbook）。", chords:["G", "B", "C", "Cm"], strum:"d d D d（每和弦 4 下）", strumNote:"按 Cynthia Lin 的初学者弹唱版：她谱上给的下扫型 [d d D d]，每个和弦扫 4 下（一小节），第三下重。她的教学视频主推指弹版（指弹型 [1 - 2 - (34) - 2]，1=拇指、2=食指、(34)=中指无名指同拨），主歌指弹、第二段主歌起转扫弦——本站谱面用她的初学者扫弦版全曲统一，指弹版请看视频。B 是半横按和弦（食指同时压下面两弦 2 品），她视频里专门教了 G→B 的‘swivel’换法：手腕下转、食指躺平、再阶梯式放中指无名指。歌词与结构按官方谱 + 视频讲解核对。",
   yt:"https://www.youtube.com/watch?v=PycQDrIRLSU", ytTitle:"Creep Ukulele Tutorial // Cynthia Lin", ytChannel:"Cynthia Lin Music",
   sheet:`
 G                         B
 When you were here before couldn't look you in the eye
-C                         Cm
-You're just like an angel your skin makes me cry
+C                      Cm
+You look like an angel your skin makes me cry
 G                        B
 You float like a feather in a beautiful world
 C                    Cm
@@ -1823,10 +1818,10 @@ C                      Cm
 You're so very special I wish I was special
 （副歌重复）
 
-G             B          C             Cm
-She's running out again, she's running out
-G         B     C     Cm
-She runs, runs, runs, runs
+G                        B                 C   Cm
+She's running out again, she's running out, she runs runs runs
+G        B    C        Cm
+ruuuuuuu-uns, Ruuuuuuu-un
 
 G                        B
 Whatever makes you happy whatever you want
@@ -1914,9 +1909,11 @@ Gm   Eb               D7
 Ooh, ooh-ooh-ooh-ooh, ooh, and then I had to tell him
 Gm    Eb     D7
 I had to go, oh na-na-na-na-na
-（副歌重复，结尾停在 Gm）`},
+（副歌重复一遍，最后一次副歌的结尾行改唱：）
+Gm       Eb             D7             Gm
+Ha-vana, my heart is in Havana, Havana ooh na na`},
 { id:"cant-take-my-eyes", lang:"en", level:3, title:"Can't Take My Eyes Off You", artist:"Frankie Valli",
-  key:"C", meter:"4/4", rhythm:"4/4 拍。主歌每行两个和弦各 1 小节（最后一行 D7、Fm 各半小节凑一小节 + C 一小节）；副歌 Dm、G7、Cmaj7、Am 各 1 小节。和弦时长按 Cynthia Lin 官方谱（Crowd Favorites Songbook）。", chords:["C", "Cmaj7", "C7", "F", "Fm", "D7", "Dm", "G7", "Am"], strum:"D d D du - D d D du", strumNote:"Cynthia Lin 官方谱给三档右手：初学者 basic rock strum [D d D du - D d D du] 每和弦一遍（本站用这档）；进阶 extended rock strum；高级在第 2 拍加 pump-mute。9 个和弦但进行很顺：主歌是 C→Cmaj7→C7→F 的下行‘自豪’进行，Fm 是唯一的横按难点（食指压 G 弦 1 品）。歌词与结构（主歌 1→主歌 2→副歌→主歌 1→副歌尾段）按官方谱核对，跟弹视频唱段与谱一致（视频唱段字幕为节选）。",
+  key:"C", meter:"4/4", rhythm:"4/4 拍。主歌每行两个和弦各 1 小节（最后一行 D7、Fm 各半小节凑一小节 + C 两小节）；副歌 Dm、G7、Cmaj7、Am 各 1 小节。和弦时长按 Cynthia Lin 官方谱（Crowd Favorites Songbook）。", chords:["C", "Cmaj7", "C7", "F", "Fm", "D7", "Dm", "G7", "Am"], strum:"D d D du - D d D du", strumNote:"Cynthia Lin 官方谱给三档右手：初学者 basic rock strum [D d D du - D d D du] 每和弦一遍（本站用这档）；进阶 extended rock strum；高级在第 2 拍加 pump-mute。9 个和弦但进行很顺：主歌是 C→Cmaj7→C7→F 的下行‘自豪’进行，Fm 是唯一的横按难点（食指压 G 弦 1 品）。歌词与结构（主歌 1→主歌 2→副歌→主歌 1→副歌尾段）按官方谱核对，跟弹视频唱段与谱一致（视频唱段字幕为节选）。",
   yt:"https://www.youtube.com/watch?v=fH4ZvU97NLE", ytTitle:"Can't Take My Eyes Off You Ukulele Play-along // Cynthia Lin", ytChannel:"Cynthia Lin Music",
   sheet:`
 C                                Cmaj7
@@ -1934,8 +1931,8 @@ C7                               F
 The sight of you leaves me weak, there are no words left to speak
 Fm                           C
 But if you feel like I feel, please let me know that it's real
-D7              Fm               C
-You're just too good to be true, can't take my eyes off of you
+D7             Fm               C                              C
+You're just too good to be true, can't take my eyes off of you, I love you
 
 Dm                    G7
 I love you, baby, and if it's quite alright
@@ -1947,11 +1944,11 @@ Dm                    G7
 Oh pretty baby, don't bring me down, I pray
 Cmaj7                         Am
 Oh pretty baby, now that I've found you, stay
-Dm                   G7           Cmaj7
-And let me love you, baby, let me love you
-（重复主歌 1 → 副歌，尾段 Dm 连扫接 G7 两下，停在 Cmaj7）`},
+Dm                   G7               Cmaj7  Am
+And let me love you, let me love you, oh baby
+（重复主歌 1 → 副歌；她谱上另有一段可选 Horn Break（Dm G7 Cmaj7 Am ×2）本站未收；尾段 Dm 连扫接 G7 两下，停在 Cmaj7）`},
 { id:"hey-jude", lang:"en", level:3, title:"Hey Jude", artist:"The Beatles",
-  key:"G", meter:"4/4", rhythm:"4/4 拍。摇滚扫弦每和弦扫 2 遍（= 每和弦 1 小节）。主歌每行 G、D、D7、G 各 1 小节，转接行 C、G、D 各 1 小节 + G 收尾；Bridge 是分小节：[C–G]、[Am–Am7] 各凑一小节。和弦时长按 Cynthia Lin 官方谱（Crowd Favorites Songbook，谱上注 rock strum, 2 per chord）。", chords:["G", "D", "D7", "C", "Gmaj7", "G7", "Am", "Am7", "D6", "F"], strum:"D (d) D du | D (d) D du（每和弦 2 遍）", strumNote:"Cynthia Lin 官方谱给的 rock strum：每小节 D (d) D du 两组、每个和弦扫 2 遍；进阶版 extended rock strum 是 D (d) D dU | ud dudu。本站谱面用她的完整版和弦（10 个，含 Bridge 的 Gmaj7、Am7 和 riff 里的 D6）；只想先弹主歌+副歌的话，主歌四和弦 G、D、D7、C 就能唱全。歌词与结构（四段主歌各带不同转接：V1→V2、V2→Bridge 1、V3→Bridge 2、V4→Coda→Outro）按官方谱完整收录。",
+  key:"G", meter:"4/4", rhythm:"4/4 拍。摇滚扫弦每和弦扫 2 遍（= 每和弦 1 小节）。主歌每行 G、D、D7、G 各 1 小节，转接行 C、G、D 各 1 小节 + G 收尾；Bridge 第 1 行：G7 1 小节、[C–G] 分小节、[Am–Am7] 分小节、D 1 小节、[G–Gmaj7] 分小节收尾；第 2 行 D、G 之后接 [G7–D] 与收尾 riff（D D6 D7 D7）。和弦时长按 Cynthia Lin 官方谱（Crowd Favorites Songbook，谱上注 rock strum, 2 per chord）。", chords:["G", "D", "D7", "C", "Gmaj7", "G7", "Am", "Am7", "D6", "F"], strum:"D (d) D du | D (d) D du（每和弦 2 遍）", strumNote:"Cynthia Lin 官方谱给的 rock strum：每小节 D (d) D du 两组、每个和弦扫 2 遍；进阶版 extended rock strum 是 D (d) D dU | ud dudu。本站谱面用她的完整版和弦（10 个，含 Bridge 的 Gmaj7、Am7 和 riff 里的 D6）；只想先弹主歌+副歌的话，主歌四和弦 G、D、D7、C 就能唱全。歌词与结构（四段主歌各带不同转接：V1→V2、V2→Bridge 1、V3→Bridge 2、V4→Coda→Outro）按官方谱完整收录。",
   yt:"https://www.youtube.com/watch?v=hKpLOiqu2sc", ytTitle:"Hey Jude Ukulele Play-along // Cynthia Lin", ytChannel:"Cynthia Lin Music",
   sheet:`
 G               D            D7                  G
@@ -1964,32 +1961,30 @@ Hey Jude, don't be afraid, you were made to go out and get her
 C                      G                D          G
 The minute you let her under your skin, then you begin to make it better
 
-G7                       C     G           Am     Am7
-And anytime you feel the pain, hey Jude, refrain, 
-D               G
-don't carry the world upon your shoulders
+G7                       C     G         Am       Am7             D     G         Gmaj7
+And anytime you feel the pain, hey Jude, refrain, don't carry the world upon your shoulders
 G7                            C    G            Am   Am7
 For well you know that it's a fool who plays it cool 
-D             G
+          D           G
 by making his world a little colder
-G        D         D
+G7       D         D
 Da da da da da da, da da da
+（riff：D D6 D7 D7 各单扫一下）
 
 G               D            D7                  G
 Hey Jude, don't let me down, you have found her, now go and get her
 C                     G              D            G
 Remember to let her into your heart, then you can start to make it better
 
-G7                       C   G           Am   Am7
-So let it out and let it in, hey Jude, begin, 
-D                  G
-you're waiting for someone to perform with
+G7                      C    G         Am     Am7                           D       G    Gmaj7
+So let it out and let it in, hey Jude, begin, you're waiting for someone to perform with
 G7                                C    G                Am  Am7
 And don't you know that it's just you, hey Jude, you'll do, 
-D                G
+                 D       G
 the movement you need is on your shoulders
-G        D         D
+G7       D         D
 Da da da da da da, da da da
+（riff：D D6 D7 D7 各单扫一下）
 
 G               D            D7                  G
 Hey Jude, don't make it bad, take a sad song and make it better
