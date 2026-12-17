@@ -102,7 +102,7 @@ function renderList(){
   if(filter==='hawaii'){
     const songs=SONGS.filter(s=>s.tag==='hawaii').filter(matchQ).sort((a,b)=>(a.rank||99)-(b.rank||99));
     if(songs.length){
-      const h=document.createElement('h2'); h.className='group'; h.textContent='🌺 夏威夷 · Maui 之行 — 按好上手 + 浪漫排序'; list.appendChild(h);
+      const h=document.createElement('h2'); h.className='group'; h.textContent='🌺 夏威夷经典 — 按好上手 + 好听排序'; list.appendChild(h);
       songs.forEach(songCard);
     }
     if(!shown) list.innerHTML='<p style="color:var(--muted);padding:20px 0">没找到，换个关键词试试。</p>';

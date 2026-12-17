@@ -669,7 +669,7 @@ Hey, soul sister, I don't want to miss a single thing you do
 F                  G
 Tonight` },
 
-{ id:"lava", lang:"en", level:1, tag:"hawaii", rank:1, note:"本组第 1 首：3 个和弦的火山情歌，唱到 'I lava you' 就是告白 — 日落海边唱给她听", title:"Lava（I Lava You）", artist:"Kuana Torres Kahele · 皮克斯短片《Lava》主题曲",
+{ id:"lava", lang:"en", level:1, tag:"hawaii", rank:1, note:"本组第 1 首：3 个和弦的火山情歌，旋律简单、副歌抓耳，海边弹唱的经典入门曲", title:"Lava（I Lava You）", artist:"Kuana Torres Kahele · 皮克斯短片《Lava》主题曲",
   key:"C", meter:"4/4", rhythm:"4/4 拍。每个和弦弹 2 遍小岛扫弦（1 遍 = 1 小节 4 拍，所以一个和弦 = 2 小节）。例外只有三处短和弦，只弹 1 遍：主歌 'middle of the' 上的 C、'had someone' 上的 C，以及副歌最后一行 'Will send me someone to lava' 的 F 和 G7（最后一个 C 恢复 2 遍）。结尾收尾：'We thank the earth…' 一行后，'I lava you' 连唱三遍，每遍的 F、G7、C 各只弹 1 遍小岛扫弦。", chords:["C","G7","F"], strum:"D - DU - UDU", strumNote:"视频里老师（Cynthia Lin）用的是小岛扫弦（island strum），一小节 4 拍这样落：第 1 拍 D、第 2 拍 D、2 的后半拍 U、3 的后半拍 U、第 4 拍 D、4 的后半拍 U——口头就是 down, down-up, up-down-up，手腕全程不停摆动，空拍摆过去不碰弦。她原话：每个和弦弹 2 遍小岛扫弦，只有谱里带括号的和弦弹 1 遍（谱面已把换和弦的位置对齐到歌词正上方，看和弦落在哪个词上就在那里换）。练法：先不唱、只在一个和弦上把这个型扫顺，再加换和弦。歌词与和弦已按这支视频逐行核对（视频字幕 + 视频说明里她贴的完整歌词和弦表，两边一致，全曲核实）。",
   yt:"https://www.youtube.com/watch?v=GoblMNlyffs", ytTitle:"Lava Ukulele Play-along // Cynthia Lin (Chords + Lyrics)", ytChannel:"Cynthia Lin Music",
   sheet:`
@@ -840,7 +840,7 @@ C                              G7                      C
 From the mountain to the ocean, from the windward to the leeward side
 （结尾 Tag：C/ G7/ C/）`},
 
-{ id:"white-sandy-beach", lang:"en", level:2, tag:"hawaii", rank:4, note:"IZ 的梦境情歌 — '梦里牵手走在白色沙滩上'，就是为 Maui 的海边写的；指弹弹好了非常动人", title:"White Sandy Beach of Hawai'i", artist:"Israel Kamakawiwo'ole (IZ)",
+{ id:"white-sandy-beach", lang:"en", level:2, tag:"hawaii", rank:4, note:"IZ 的梦境情歌 — '梦里牵手走在白色沙滩上'，就是为夏威夷的海边写的；指弹弹好了非常动人", title:"White Sandy Beach of Hawai'i", artist:"Israel Kamakawiwo'ole (IZ)",
   key:"G", meter:"4/4", rhythm:"4/4 拍。视频的指弹是每个和弦连拨两轮 1-2-3-4（一轮 = 1 小节），所以每个和弦占 2 小节；用小岛扫弦替代时同样每个和弦扫 2 遍。例外：一行里挤了 3–4 个和弦的行（'On a white sandy beach of Hawai'i' 的 C、Cm、G、D7）每个和弦只拨一轮（1 小节）。", chords:["G","C","Cm","D7"], strum:"指弹 1-2-3-4 ×2（每和弦）；扫弦替代 D - DU - UDU", strumNote:"视频（Cynthia Lin 跟弹版）教的不是扫弦、是指弹：每个和弦按 1-2-3-4 的次序逐根拨弦、连拨两轮（[1-2-3-4]×2），慢速抒情地弹。她这个 G 调版是给初学者移调过的（IZ 原唱是 F 调、有 Bb/Bbm 横按，这版避开了），新和弦只有 Cm（0333）。跟不上指弹时，可以用小岛扫弦 D-DU-UDU 扫全曲——那是本站的简化替代，不是视频教的。歌词全英文、已按视频跟弹逐行核对（这首歌本身没有夏威夷语段落）。",
   yt:"https://www.youtube.com/watch?v=1xF4hMu8dEA", ytTitle:"White Sandy Beach of Hawai'i (Bruddah Iz) Ukulele Fingerpicking // Cynthia Lin Play-Along", ytChannel:"Cynthia Lin Music",
   sheet:`
@@ -875,7 +875,7 @@ G
 On a white sandy beach of Hawai'i（反复，渐弱）
 （最后再唱一次收尾）`},
 
-{ id:"mele-kalikimaka", lang:"en", level:2, tag:"hawaii", rank:5, note:"圣诞正好在 Maui — 全组的气氛担当，欢快应景，适合两个人一起摇头晃脑地唱", title:"Mele Kalikimaka", artist:"Bing Crosby（夏威夷圣诞歌）",
+{ id:"mele-kalikimaka", lang:"en", level:2, tag:"hawaii", rank:5, note:"夏威夷圣诞的气氛担当 — 欢快应景，适合大家一起摇头晃脑地合唱", title:"Mele Kalikimaka", artist:"Bing Crosby（夏威夷圣诞歌）",
   key:"C", meter:"4/4", rhythm:"4/4 拍。基本每个和弦弹 1 小节（后拍扫弦扫满 4 拍）：主歌 C、G7 各 1 小节，'Here we know…' 行 C7、F 各 1 小节，'The sun will shine…' 行 A7、D、G7 各 1 小节，开头单独的 C 先弹 1 小节再进歌。例外在最后一行：前半 C、A7、D、G7 各 1 小节，后半 '…to say merry, very merry, merry Christmas to you' 的 D、G7、D、G7、C、G7、C 每个只占半小节（2 拍，只扫 d-D 两下就换）。", chords:["C","G7","C7","F","A7","D"], strum:"d - D - d - D（后拍扫弦）", strumNote:"视频（Cynthia Lin & Ben Ahn 跟弹）用后拍扫弦：一小节 4 拍、每拍一下下扫，但轻重交替——第 1、3 拍轻轻带过（小写 d），第 2、4 拍重扫（大写 D），重音落在后拍上，听起来一晃一晃的。谱面半小节就换和弦时，只扫 d-D 两下就换。视频还给了另一个选择：shuffle 小岛扫弦 ddu-udu（带摇摆感的小岛扫弦）。歌词已核对：视频说明里印了完整歌词，加上她免费《Beginner Holiday Songbook》里的同款带和弦歌词，两处一致。另一个教学版（One Music School）把谱里的 D 换成 Dm，其余相同。",
   yt:"https://www.youtube.com/watch?v=IR4PPfmHu3c", ytTitle:"Mele Kalikimaka - Fun, Easy Ukulele Play-Along! Cynthia Lin & Ben Ahn", ytChannel:"Cynthia Lin Music",
   sheet:`
@@ -953,7 +953,7 @@ Hawaiian roller coaster ride
 （重复）
 （重复 ×2，F 收尾）`},
 
-{ id:"blue-hawaii", lang:"en", level:3, tag:"hawaii", rank:7, note:"歌词最浪漫的一首 — 'dreams come true in blue Hawaii… with you'；9 个和弦，值得为她专门练", title:"Blue Hawai'i", artist:"Elvis Presley",
+{ id:"blue-hawaii", lang:"en", level:3, tag:"hawaii", rank:7, note:"歌词最浪漫的一首 — 'dreams come true in blue Hawaii… with you'；9 个和弦，值得专门练", title:"Blue Hawai'i", artist:"Elvis Presley",
   key:"G", meter:"4/4", rhythm:"4/4 拍，慢板。每行 2 小节：两个和弦的行各占 1 小节；三个和弦的行是第一个和弦占 1 小节、后两个各半小节（各 2 拍）——主歌 'Night and you…' 行 G 弹 1 小节、C 和 G 各 2 拍，'The night is heavenly…' 行 E7 弹 1 小节、A7 和 D7 各 2 拍。例外：桥段 'The night is young…' 行 A7 占 1 小节，D 占 2 拍，D7 和 D+ 各只占 1 拍（D+ 是经过和弦，扫一下带过）；纯和弦过门行（G Am D7 等）每个和弦 1 小节。（时长按标准版结构，视频未逐拍核实）", chords:["G","C","D","E7","A7","D7","Am","G7","F7","D+"], strum:"D - D - D - D（本站建议，见说明）", strumNote:"视频（Uke Mullum / Stukulele 的教学）讲了和弦与结构（G 调、慢速抒情），但没有教固定扫弦型。上面是本站建议：慢速下扫，每小节每拍一下 D、轻轻带过，配这首慢歌——这不是视频教的。歌词按老师自己网站上这支教学配套的 songsheet 核对（唱段字幕不完整，没法逐句对字幕）。难点：E7-A7-D7 的连续转位和弦、结尾 D+ 增和弦（3211）；老师开场用的高把位 G 不用学，谱面用的是他 songsheet 的开放把位版本，初学者照谱弹即可。",
   yt:"https://www.youtube.com/watch?v=QA58XJ4-Wcc", ytTitle:"Blue Hawaii // Ukulele Tutorial", ytChannel:"Uke Mullum",
   sheet:`
