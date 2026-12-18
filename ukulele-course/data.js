@@ -554,7 +554,7 @@ C
 You can count on me 'cause I can count on you` },
 
 { id:"cant-help-falling", lang:"en", level:3, title:"Can't Help Falling In Love", artist:"Elvis Presley",
-  key:"C", meter:"6/8", rhythm:"6/8 拍（每小节 6 拍）。每个和弦占 1 小节：主歌每行 8 个和弦 = 8 小节；Bridge 的 Em、B7 以及后半的 Em、A7、Dm、G7 也各 1 小节，全曲没有半小节的快速换和弦。时长按 Cynthia Lin 官方歌本（Ukulele 101 Beginner Songbook，谱上注 timing: 6/8 time, 6 beats per measure）。", chords:["C","Em","Am","F","G","G7","B7","A7","Dm"], strum:"指弹 [1 - 2 - 3 - 4 - 3 - 2]（每和弦 1 遍）；扫弦 [D - d - d - D - d - d]", strumNote:"本站谱按 Cynthia Lin 官方歌本（Ukulele 101 Beginner Songbook）核对：这首是 6/8 拍，主歌用指弹 [1 - 2 - 3 - 4 - 3 - 2]（数字是拨弦次序，每和弦弹 1 遍 = 1 小节），Bridge 转扫弦 [D - d - d - D - d - d]（第 1、4 下重扫）。链接视频（Consordini）只作跟弹参考，拍子与扫弦以歌本为准。B7 是全曲唯一要横按的和弦（2 品横按），先单独练熟 Em→B7 的转换；想先上手可以只弹 Verse，熟了再加 Bridge。（旧版曾误作 3/4 拍、Bridge 误用 Em7/Dm7，已按歌本改正。）",
+  key:"C", meter:"6/8", rhythm:"6/8 拍（每小节 6 拍）。每个和弦占 1 小节：主歌每行 8 个和弦 = 8 小节；Bridge 的 Em、B7 以及后半的 Em7、A7、Dm7、G7 也各 1 小节，全曲没有半小节的快速换和弦。时长与拍号按 Cynthia Lin 官方歌本（Ukulele 101 Beginner Songbook，谱上注 timing: 6/8 time, 6 beats per measure）；Bridge 后半的 Em7、Dm7 按链接视频（Consordini）的和弦表（歌本此处作 Em、Dm，本站跟视频版）。", chords:["C","Em","Am","F","G","G7","B7","Em7","A7","Dm7"], strum:"指弹 [1 - 2 - 3 - 4 - 3 - 2]（每和弦 1 遍）；扫弦 [D - d - d - D - d - d]", strumNote:"和弦以链接视频（Consordini）为准：他视频说明里列的和弦表是 C、G、Am、F、Em、E7、A7、B7、Dm7、Em7、G7，Bridge 第二行因此用 Em7、A7、Dm7、G7——Cynthia Lin 歌本版此处作 Em、Dm，本站跟视频版（他列的 E7 本站谱面未用）。视频没有文字说明拍号，拍子（6/8）和右手型采用 Cynthia Lin 官方歌本（Ukulele 101 Beginner Songbook）：主歌指弹 [1 - 2 - 3 - 4 - 3 - 2]（数字是拨弦次序，每和弦弹 1 遍 = 1 小节），Bridge 转扫弦 [D - d - d - D - d - d]（第 1、4 下重扫）。B7 是全曲唯一要横按的和弦（2 品横按），先单独练熟 Em→B7 的转换；想先上手可以只弹 Verse，熟了再加 Bridge。",
   yt:"https://www.youtube.com/watch?v=qnbfYtYeHyI", ytTitle:"How to play CAN'T HELP FALLING IN LOVE by Elvis Presley on UKULELE?", ytChannel:"Consordini",
   sheet:`【Verse 1】
 C    Em  Am  Am   F     C    G   G
@@ -569,7 +569,7 @@ If I can't help falling in love with you
 【Bridge】
 Em          B7          Em          B7
 Like a river flows surely to the sea
-Em       B7          Em   A7         Dm       G7
+Em       B7          Em7  A7         Dm7      G7
 Darling, so it goes, some things are meant to be
 【Verse 3】
 C    Em Am    Am   F  C     G    G
