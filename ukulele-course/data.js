@@ -741,11 +741,6 @@ I have a dream, I hope will come true
 G7                            C
 That you'll grow old with me, and I'll grow old with you
 F                                  C
-I wish that the earth, sea and the sky up above-a
-F    G7                 C
-Will send me someone to lava
-
-F                   C
 We thank the earth, sea and the sky we thank too
 
 F G7   C
