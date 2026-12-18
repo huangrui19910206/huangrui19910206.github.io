@@ -152,7 +152,7 @@ I love you when you're singing that song and
 Am             G                C
 I got a lump in my throat 'cause
 Am             G                C
-You're gonna sing the words wrong` },
+You're gonna sing the words incorrectly` },
 
 { id:"gaobai-qiqiu", lang:"zh", level:1, title:"告白气球", artist:"周杰伦",
   key:"C", meter:"4/4", rhythm:"4/4 拍。副歌四行每行 2 小节：C、Am、F、G 每个和弦弹 1 小节（小岛扫弦 1 遍），四和弦循环进行。（时长按标准版结构，视频未逐拍核实）", chords:["C","Am","F","G"], strum:"D - DU - UDU（通用建议，见说明）", strumNote:"【未核实】所链视频字幕已关闭，视频里老师怎么扫没法核对，本站这份谱也没有对照该视频核实过。下面是通用建议：用小岛扫弦 D-DU-UDU（第 1 拍 D、第 2 拍 D、2 的后半拍 U、3 的后半拍 U、第 4 拍 D、4 的后半拍 U），每个和弦弹 1 遍、C-Am-F-G 循环，慢速先练换和弦。谱面是移调到 C 调的副歌节选版，歌词按正式发表版本填。",
