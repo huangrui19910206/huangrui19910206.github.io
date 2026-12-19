@@ -43,6 +43,14 @@
   .sheet{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;overflow-x:auto}
   .sheet pre{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14px;line-height:1.9;white-space:pre}
   .sheet .ch{color:var(--accent);font-weight:700}
+  /* Chinese sheets: position chords by character (em), not by monospace
+     columns — on Apple devices an ASCII column is ~0.6em while a hanzi is
+     1em, so column-counted alignment drifts right of the target character. */
+  .sheet.zh{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:15px;line-height:1.9}
+  .sheet .zhrow{position:relative;white-space:nowrap;min-height:1.9em}
+  .sheet .zhrow .ch{position:absolute;top:0}
+  .sheet .zhlyr span{display:inline-block;width:1em}
+  .sheet .zhlyr span.half{width:.5em}
   .video{margin-top:16px}
   .video iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:12px}
   .video a.btn{display:inline-block;background:#c4302b;color:#fff;padding:10px 18px;border-radius:10px;text-decoration:none;font-weight:600}
@@ -126,6 +134,22 @@ function renderSheet(text){
     return isChord? `<span class="ch">${esc(line)}</span>` : esc(line);
   }).join('\n');
 }
+const CHORD_LINE=/^\s*(?:[A-G][#b]?(?:m|maj|dim|aug|sus|add|\+)?[0-9]?\s+)*[A-G][#b]?(?:m|maj|dim|aug|sus|add|\+)?[0-9]?\s*$/;
+function renderSheetZh(text){
+  // Data columns count a hanzi as 2 units and a space/ASCII char as 1.
+  // Render 1 unit = 0.5em so a chord's left edge lands exactly on its
+  // character regardless of the device's monospace/CJK font metrics.
+  return text.split('\n').map(line=>{
+    if(CHORD_LINE.test(line) && /[A-G]/.test(line)){
+      const toks=[...line.matchAll(/\S+/g)].map(m=>
+        `<span class="ch" style="left:${m.index*0.5}em">${esc(m[0])}</span>`).join('');
+      return `<div class="zhrow">${toks}&nbsp;</div>`;
+    }
+    const chars=[...line].map(c=>
+      `<span${c.charCodeAt(0)<128?' class="half"':''}>${c===' '?'&nbsp;':esc(c)}</span>`).join('');
+    return `<div class="zhrow zhlyr">${chars||'&nbsp;'}</div>`;
+  }).join('');
+}
 function showDetail(id){
   const s=SONGS.find(x=>x.id===id); if(!s) return showList();
   document.getElementById('listHead').style.display='none';
@@ -150,7 +174,9 @@ function showDetail(id){
     <div class="strum"><code>${esc(s.strum)}</code><br><span style="color:var(--muted);font-size:13px">读法：D = 食指向下扫弦，U = 拇指/食指向上扫，- = 空拍（手继续摆动但不碰弦），x = 切音（扫下去立刻用手掌闷住）。一串符号 = 一小节，从左往右按顺序扫；先慢速把顺序练顺，再跟着节拍唱。${s.strumNote?'<br>'+esc(s.strumNote):''}</span></div>
     <h3 class="sec">弹唱谱（歌词节选）</h3>
     <p class="note" style="margin:0 0 8px">怎么看谱：和弦写在哪个词（字）的正上方，就在唱到那个词时换和弦；换了之后一直弹这个和弦，直到下一个和弦出现为止。每个和弦具体弹几拍、几小节，看上面「🎵 每个和弦弹多久」那一行；扫弦型就按「扫弦节奏」里的一小节一遍循环。</p>
-    <div class="sheet"><pre>${renderSheet(s.sheet)}</pre></div>
+    ${s.lang==='zh'
+      ? `<div class="sheet zh">${renderSheetZh(s.sheet)}</div>`
+      : `<div class="sheet"><pre>${renderSheet(s.sheet)}</pre></div>`}
     ${video}
     <p class="note">简化版谱面供入门练习，歌词只取主歌/副歌节选。</p>
   </div>`;

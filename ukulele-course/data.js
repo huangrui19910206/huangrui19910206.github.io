@@ -12,17 +12,17 @@ const SONGS = [
 { id:"xiaoxingxing", lang:"zh", level:1, title:"小星星", artist:"传统儿歌（Twinkle Twinkle Little Star）",
   key:"C", meter:"4/4", rhythm:"4/4 拍。每行 = 2 小节，行里靠后的和弦都是半小节（2 拍）一换：第 1、5 行 C 先弹满 1 小节，接着 F、C 各 2 拍；第 2、6 行 F、C、G7、C 各 2 拍；第 3、4 行 C、F、C、G7 各 2 拍。下扫数着 1、2、3、4，看到和弦变了就在那一拍换。", chords:["C","F","G7"], strum:"D - D - D - D", strumNote:"视频里老师教的就是最基础的弹法：每拍一下向下扫，一小节 4 拍扫 4 下（心里数 1、2、3、4），和弦照谱面歌词上方标的位置换。先用拇指或食指慢慢扫匀，熟练后再加速；视频结尾老师加了一点扫弦变化“调味”，但没有口头拆解，不用管它，先把每拍一下练稳。注意：视频教的是同旋律的英文版 Twinkle Twinkle，谱面用的是中文歌词。",
   yt:"https://www.youtube.com/watch?v=_0Llo_UltUE", ytTitle:"EASY Twinkle Twinkle Little Star for Ukulele (Tutorial)", ytChannel:"Bernadette Teaches Music",
-  sheet:`C        F        C
+  sheet:`C       F   C
 一闪一闪亮晶晶
-F        C        G7       C
+F   C   G7  C
 满天都是小星星
-C        F        C        G7
+C   F   C   G7
 挂在天空放光明
-C        F        C        G7
+C   F   C   G7
 好像许多小眼睛
-C        F        C
+C       F   C
 一闪一闪亮晶晶
-F        C        G7       C
+F   C   G7  C
 满天都是小星星` },
 
 { id:"sunshine", lang:"en", level:1, title:"You Are My Sunshine", artist:"Traditional（传统民谣）",
@@ -157,47 +157,83 @@ You're gonna sing the words incorrectly` },
 { id:"gaobai-qiqiu", lang:"zh", level:1, title:"告白气球", artist:"周杰伦",
   key:"C", meter:"4/4", rhythm:"4/4 拍。副歌四行每行 2 小节：C、Am、F、G 每个和弦弹 1 小节（小岛扫弦 1 遍），四和弦循环进行。（时长按标准版结构，视频未逐拍核实）", chords:["C","Am","F","G"], strum:"D - DU - UDU（通用建议，见说明）", strumNote:"【未核实】所链视频字幕已关闭，视频里老师怎么扫没法核对，本站这份谱也没有对照该视频核实过。下面是通用建议：用小岛扫弦 D-DU-UDU（第 1 拍 D、第 2 拍 D、2 的后半拍 U、3 的后半拍 U、第 4 拍 D、4 的后半拍 U），每个和弦弹 1 遍、C-Am-F-G 循环，慢速先练换和弦。谱面是移调到 C 调的副歌节选版，歌词按正式发表版本填。",
   yt:"https://www.youtube.com/watch?v=ZOPKyOHtWC8", ytTitle:"Love Confession (告白氣球) - Jay Chou | Easy Ukulele Tabs Lesson - Strumming Uke", ytChannel:"",
-  sheet:`C                  Am
+  sheet:`C             Am
 亲爱的 爱上你 从那天起
-F               G
+F     G
 甜蜜的很轻易
-C                  Am
+C             Am
 亲爱的 别任性 你的眼睛
-F            G
+F     G
 在说我愿意` },
 
 { id:"yueliang", lang:"zh", level:2, title:"月亮代表我的心", artist:"邓丽君",
-  key:"C", meter:"4/4", rhythm:"4/4 拍。每行 2 小节：第 1、3 行 C、Em 各 1 小节，第 2 行 F、G7 各 1 小节；最后一行 F 占 1 小节，G7 和 C 各半小节（各 2 拍）。（时长按标准版结构，视频未逐拍核实）", chords:["C","Em","F","G7"], strum:"D - D - D - D（弹唱版建议，见说明）", strumNote:"【改编说明】视频是 Ken Phang（Rainy Day Studio）编曲的指弹 TAB 独奏版：全程纯器乐、无演唱、不教和弦与扫弦，所以不存在“视频教的扫型”。下面这份是另行改编的 C 调弹唱简化版（调也与视频的 F 调不同）：伴唱用最慢的下扫即可，每小节 4 拍、每拍一下 D，心里默数 1、2、3、4；想柔和一点就用拇指指肚扫。TAB 谱在 Musicnotes（视频简介有链接）。",
+  key:"C", meter:"4/4", rhythm:"4/4 拍。全曲四段，每段四行、每行 2 小节：第 1、3 行 C、Em 各 1 小节，第 2 行 F、G7 各 1 小节；每段最后一行 F 占 1 小节，G7 和 C 各半小节（各 2 拍）。（时长按标准版结构，视频未逐拍核实）", chords:["C","Em","F","G7"], strum:"D - D - D - D（弹唱版建议，见说明）", strumNote:"【改编说明】视频是 Ken Phang（Rainy Day Studio）编曲的指弹 TAB 独奏版：全程纯器乐、无演唱、不教和弦与扫弦，所以不存在“视频教的扫型”。下面这份是另行改编的 C 调弹唱简化版（全曲四段完整收录；调与视频的 F 调不同）：伴唱用最慢的下扫即可，每小节 4 拍、每拍一下 D，心里默数 1、2、3、4；想柔和一点就用拇指指肚扫。TAB 谱在 Musicnotes（视频简介有链接）。",
   yt:"https://www.youtube.com/watch?v=PTImU6ucLN0", ytTitle:"月亮代表我的心 / 鄧麗君 The Moon Represents My Heart (Ukulele) [TAB]", ytChannel:"Rainy Day Studio",
-  sheet:`C               Em
+  sheet:`C             Em
 你问我爱你有多深
-F               G7
+F         G7
 我爱你有几分
-C               Em
+C                  Em
 我的情也真 我的爱也真
-F          G7         C
+F       G7  C
+月亮代表我的心
+C             Em
+你问我爱你有多深
+F         G7
+我爱你有几分
+C                  Em
+我的情不移 我的爱不变
+F       G7  C
+月亮代表我的心
+C         Em
+轻轻的一个吻
+F           G7
+已经打动我的心
+C         Em
+深深的一段情
+F       G7  C
+叫我思念到如今
+C             Em
+你问我爱你有多深
+F         G7
+我爱你有几分
+C                  Em
+你去想一想 你去看一看
+F       G7  C
 月亮代表我的心` },
 
 { id:"tianmimi", lang:"zh", level:2, title:"甜蜜蜜", artist:"邓丽君",
-  key:"D", meter:"4/4", rhythm:"4/4 拍。每行 2 小节：第 1、3 行整行一个 D，占满 2 小节；第 2 行 Em、A 各 1 小节；最后一行 Em 占 1 小节，A 和结尾的 D 各半小节（各 2 拍）。（时长按标准版结构，视频未逐拍核实）", chords:["D","Em","A"], strum:"D - DU - DU（通用建议，见说明）", strumNote:"【改编说明，与所链视频不一致】所链视频是 Daniel Purnomo 的课程片段合集，不是《甜蜜蜜》的分步教程，里面没有教扫弦。下面这份是通行的 D 调弹唱版（D/Em/A），扫型给一个通用建议：D-DU-DU——第 1 拍下扫，第 2 拍下扫+后半拍上扫，第 3 拍下扫+后半拍上扫，慢速轻扫，配这首慢歌正好；每个和弦弹 1–2 遍、按谱面换。歌词按正式发表的第一段填。",
+  key:"D", meter:"4/4", rhythm:"4/4 拍。每行 2 小节：单 D 的行整行一个 D，占满 2 小节；Em、A 对开的行两和弦各 1 小节；带结尾 D 的行 Em 占 1 小节，A 和结尾的 D 各半小节（各 2 拍）。全曲三段同此格局。（时长按标准版结构，视频未逐拍核实）", chords:["D","Em","A"], strum:"D - DU - DU（通用建议，见说明）", strumNote:"【改编说明，与所链视频不一致】所链视频是 Daniel Purnomo 的课程片段合集，不是《甜蜜蜜》的分步教程，里面没有教扫弦。下面这份是通行的 D 调弹唱版（D/Em/A），扫型给一个通用建议：D-DU-DU——第 1 拍下扫，第 2 拍下扫+后半拍上扫，第 3 拍下扫+后半拍上扫，慢速轻扫，配这首慢歌正好；每个和弦弹 1–2 遍、按谱面换。歌词按正式发表版本完整收录（三段）。",
   yt:"https://www.youtube.com/watch?v=fYHqgpWDfbc", ytTitle:"Tian Mi Mi 甜蜜蜜 (Dayung Sampan) - Solo Duo Guitar Daniel Purnomo, Online Ukulele Course Snippets", ytChannel:"Daniel Purnomo",
   sheet:`D
 甜蜜蜜 你笑得甜蜜蜜
-Em                     A
+Em                 A
 好像花儿开在春风里 开在春风里
 D
 在哪里 在哪里见过你
-Em                    A          D
-你的笑容这样熟悉 我一时想不起` },
+Em               A         D
+你的笑容这样熟悉 我一时想不起
+D
+啊 在梦里
+Em             A
+梦里梦里见过你 甜蜜笑得多甜蜜
+Em        A         D
+是你 是你 梦见的就是你
+D
+在哪里 在哪里见过你
+Em               A         D
+你的笑容这样熟悉 我一时想不起
+D
+啊 在梦里` },
 
 { id:"xiaoxingyun", lang:"zh", level:2, title:"小幸运", artist:"田馥甄（Hebe）",
   key:"C", meter:"4/4", rhythm:"4/4 拍。全曲规整：C、G、Am、F 每个和弦弹 1 小节（小岛扫弦 1 遍），四和弦循环，每行两个和弦 = 2 小节。（无视频教程，时长按通行简化版结构）", chords:["C","G","Am","F"], strum:"D - DU - UDU（通用建议，见说明）", strumNote:"无视频教程（暂未找到核实过的 YouTube 尤克里里教程），扫型是通用建议：小岛扫弦 D-DU-UDU，一小节一遍——第 1 拍 D、第 2 拍 D、2 的后半拍 U、3 的后半拍 U、第 4 拍 D、4 的后半拍 U。简化版只用 C-G-Am-F 循环，每个和弦弹 1 遍这个型就换；先慢速把 C→G→Am→F 的转换练顺，再开口唱。",
   yt:"", ytTitle:"", ytChannel:"",
   sheet:`C                     G
 原来你是我最想留住的幸运
-Am                    F
+Am                        F
 原来我们和爱情曾经靠得那么近
-C                     G
+C                 G
 那为我对抗世界的决定
 Am                     F
 那陪我淋的雨 一幕幕都是你` },
@@ -205,31 +241,31 @@ Am                     F
 { id:"tonghua", lang:"zh", level:2, title:"童话", artist:"光良",
   key:"C", meter:"4/4", rhythm:"4/4 拍。每行 2 小节：C、Am、F、G 每个和弦弹 1 小节（每拍一下下扫，数满 4 拍就换）；最后一行 F、G 各 1 小节，结尾的 C 占 2 小节收尾。（无视频教程，时长按通行简化版结构）", chords:["C","Am","F","G"], strum:"D - D - D - D（通用建议，见说明）", strumNote:"无视频教程（暂未找到核实过的 YouTube 尤克里里教程），扫型是通用建议：慢速下扫，每小节 4 拍、每拍一下 D，数 1、2、3、4 换和弦——这首是慢歌，不用赶。想换个味道可以用 4-3-2-1 分解和弦（从 G 弦往 A 弦逐根拨）代替扫弦，同样一小节一轮。谱面是移调到 C 调的简化版。",
   yt:"", ytTitle:"", ytChannel:"",
-  sheet:`C                    Am
+  sheet:`C              Am
 我愿变成童话里 你爱的那个天使
-F                     G
+F        G
 张开双手 变成翅膀守护你
-C                    Am
+C        Am
 你要相信 相信我们会像童话故事里
-F               G           C
+F     G     C
 幸福和快乐是结局` },
 
 { id:"molihua", lang:"zh", level:2, title:"茉莉花", artist:"中国传统民歌",
   key:"C", meter:"4/4", rhythm:"4/4 拍。弹唱版每行 2 小节：行里两个和弦各占 1 小节；第 4、7 行（'又香又白人人夸'、'茉莉花呀 茉莉花'）是 Am 占 1 小节，G 和 C 各半小节（各 2 拍）。（时长按标准版结构，视频未逐拍核实）", chords:["C","F","G","Am"], strum:"D - D - D - D（弹唱建议，见说明）", strumNote:"视频是高音 G（high G）独奏指弹版，不教扫弦：老师用三指法——拇指管 G、C 两根弦，食指管 E 弦，中指管 A 弦，逐根拨；第 1、3 拍弹双音（double stop，两根弦同时拨）代替整和弦来突出旋律，全曲 16 小节（旋律 A 1–8 小节 + 旋律 B 9–16 小节）。想照本站谱弹唱的话，用慢速下扫伴唱即可：每小节每拍一下 D、轻轻扫。注意指弹版和弹唱版是两种弹法，别混。",
   yt:"https://www.youtube.com/watch?v=TQcZq071poQ", ytTitle:"Learn a Beautiful Chinese Folk Song on Ukulele || 'Jasmine Flower'", ytChannel:"Rock Class 101",
-  sheet:`C                 F
+  sheet:`C     F
 好一朵美丽的茉莉花
-C                 G
+C               G
 好一朵美丽的茉莉花
-F                 C
+F           C
 芬芳美丽满枝桠
-Am                G          C
+Am      G   C
 又香又白人人夸
-C                 G
+C   G
 让我来将你摘下
-F                 C
+F       C
 送给别人家
-Am                G          C
+Am       G   C
 茉莉花呀 茉莉花` },
 
 { id:"im-yours", lang:"en", level:2, title:"I'm Yours", artist:"Jason Mraz",
@@ -828,7 +864,7 @@ From the mountain to the ocean, from the windward to the leeward side
 （结尾 Tag：C/ G7/ C/）`},
 
 { id:"white-sandy-beach", lang:"en", level:2, tag:"hawaii", rank:4, note:"IZ 的梦境情歌 — '梦里牵手走在白色沙滩上'，就是为夏威夷的海边写的；指弹弹好了非常动人", title:"White Sandy Beach of Hawai'i", artist:"Israel Kamakawiwo'ole (IZ)",
-  key:"G", meter:"4/4", rhythm:"4/4 拍。她官方歌本（Ukulele 101 Beginner Songbook）注：指弹 [1-2-3-4] 每和弦连拨两轮（= 2 小节）；若用小岛扫弦替代，每和弦只扫 1 遍（= 1 小节）——视频教的是指弹版。Bridge 每行是 D7、D7、C、D7 四个和弦；结尾段最后一行是 C、Cm、Cm、Cm、G、G 逐个换。", chords:["G","C","Cm","D7"], strum:"指弹 1-2-3-4 ×2（每和弦）；扫弦替代 D - DU - UDU（每和弦 1 遍）", strumNote:"视频（Cynthia Lin 跟弹版）教的不是扫弦、是指弹：每个和弦按 1-2-3-4 的次序逐根拨弦、连拨两轮（[1-2-3-4]×2），慢速抒情地弹。她这个 G 调版是给初学者移调过的（IZ 原唱是 F 调、有 Bb/Bbm 横按，这版避开了），新和弦只有 Cm（0333）。跟不上指弹时，可以用小岛扫弦 D-DU-UDU 扫全曲——那是本站的简化替代，不是视频教的。歌词全英文、已按视频跟弹逐行核对，并与她官方歌本（Ukulele 101 Beginner Songbook）对照核对（Bridge 和弦与结尾段以歌本为准修正）。（这首歌本身没有夏威夷语段落）",
+  key:"G", meter:"4/4", rhythm:"4/4 拍。她官方歌本（Ukulele 101 Beginner Songbook）注：指弹 [1-2-3-4] 每和弦连拨两轮（= 2 小节）；若用小岛扫弦替代，每和弦只扫 1 遍（= 1 小节）——视频教的是指弹版。Bridge 每行是 D7、D7、C、D7 四个和弦；结尾段最后一行是 C、Cm、Cm、Cm、G、G 逐个换。", chords:["G","C","Cm","D7"], strum:"指弹 1-2-3-4 ×2（每和弦）；扫弦替代 D - DU - UDU（每和弦 1 遍）", strumNote:"视频（Cynthia Lin 跟弹版）教的不是扫弦、是指弹：每个和弦按 1-2-3-4 的次序逐根拨弦、连拨两轮（[1-2-3-4]×2），慢速抒情地弹。她这个 G 调版是给初学者移调过的（IZ 原唱是 F 调、有 Bb/Bbm 横按，这版避开了），新和弦只有 Cm（0333）。跟不上指弹时，可以用小岛扫弦 D-DU-UDU 扫全曲——这不是本站乱配的：她歌本（Ukulele 101 Beginner Songbook）本身就给了这个替代选项——island strum 每和弦扫 1 遍；视频教的是指弹版。歌词全英文、已按视频跟弹逐行核对，并与她官方歌本（Ukulele 101 Beginner Songbook）对照核对（Bridge 和弦与结尾段以歌本为准修正）。（这首歌本身没有夏威夷语段落）",
   yt:"https://www.youtube.com/watch?v=1xF4hMu8dEA", ytTitle:"White Sandy Beach of Hawai'i (Bruddah Iz) Ukulele Fingerpicking // Cynthia Lin Play-Along", ytChannel:"Cynthia Lin Music",
   sheet:`
 G
@@ -1109,7 +1145,7 @@ A-weee-e-e-e-ee-um-o-weh
 C                   F                       C              G7          C
 Dee-dee-dee-dee-dee Dee-dee-dee-dee-dee the lion sleeps to-night`},
 { id:"brown-eyed-girl", lang:"en", level:1, title:"Brown Eyed Girl", artist:"Van Morrison",
-  key:"C", meter:"4/4", rhythm:"4/4 拍。主歌每行四个和弦 C、F、C、G7 各 1 小节；副歌 F、G7、C 各 1 小节，Am 是句尾一小节过门；Bridge 只有一句，G7 连占 3 小节（最后一个 G7 只扫两下停住）；Break 是 2 行 Sha la la，第 2 行结尾的 C 按住（HOLD C）。和弦时长按 Cynthia Lin 官方谱（Crowd Favorites Songbook）的段落结构（时长按谱面结构，视频未逐拍核实）。", chords:["C", "F", "G7", "Am"], strum:"D - DU - UDU", strumNote:"跟弹视频里没有口头讲解扫弦，谱面与结构按 Cynthia Lin 的 Crowd Favorites 官方谱。本站给的扫法是小岛扫弦 D - DU - UDU（她大多数 C 调跟弹歌的默认型，标注为本站建议，不是视频原教）。每个和弦扫 1 遍；前奏她谱上有 TAB 旋律（C–F–C–G7 各一小节），先练弹唱版即可。歌词与和弦按官方谱核对（与原曲一致）。",
+  key:"C", meter:"4/4", rhythm:"4/4 拍。主歌每行四个和弦 C、F、C、G7 各 1 小节；副歌 F、G7、C 各 1 小节，Am 是句尾一小节过门；Bridge 只有一句，G7 连占 3 小节（最后一个 G7 只扫两下停住）；Break 是 2 行 Sha la la，第 2 行结尾的 C 按住（HOLD C）。和弦时长按 Cynthia Lin 官方谱（Crowd Favorites Songbook）的段落结构（时长按谱面结构，视频未逐拍核实）。", chords:["C", "F", "G7", "Am"], strum:"D - DU - UDU（通用建议，见说明）", strumNote:"跟弹视频里没有口头讲解扫弦，谱面与结构按 Cynthia Lin 的 Crowd Favorites 官方谱。本站给的扫法是小岛扫弦 D - DU - UDU（她大多数 C 调跟弹歌的默认型，标注为通用建议，不是视频原教）。每个和弦扫 1 遍；前奏她谱上有 TAB 旋律（C–F–C–G7 各一小节），先练弹唱版即可。歌词与和弦按官方谱核对（与原曲一致）。",
   yt:"https://www.youtube.com/watch?v=nuMiguF7gdw", ytTitle:"Brown Eyed Girl Ukulele Play-along // Cynthia Lin", ytChannel:"Cynthia Lin Music",
   sheet:`
 （前奏：C F C G7 各 1 小节 ×2）
@@ -1283,7 +1319,7 @@ F                Bb          C
 Gonna leave this world for a while
 （副歌 ×2 收尾）`},
 { id:"hold-your-hand", lang:"en", level:2, title:"I Want to Hold Your Hand", artist:"The Beatles",
-  key:"G", meter:"4/4", rhythm:"4/4 拍。主歌每行 G、D、Em、B7 各 1 小节；副歌 C、D、G、Em 与 C、D、G 各 1 小节；Bridge Dm、G、C、Am 各 1 小节。（时长按标准版结构，视频未逐拍核实）", chords:["G", "D", "Em", "B7", "C", "Dm", "Am"], strum:"D - DU - UDU", strumNote:"这是跟弹版视频：全程跟唱 + 中段有一段 riff 讲解——riff 在 C 弦 1、2、3 品上用食指逐个滑过，数 1 2 3 and 4 落到 Em（视频里可确认的信息）。扫弦视频未讲解，本站给小岛扫弦 D - DU - UDU 作为通用建议。和弦按原曲 G 调结构编配（主歌 G–D–Em–B7 是这首歌的标准进行），未与她的免费谱（Gumroad）逐行核对——标注为改编/未核实，歌词按跟弹视频唱段核对。",
+  key:"G", meter:"4/4", rhythm:"4/4 拍。主歌每行 G、D、Em、B7 各 1 小节；副歌 C、D、G、Em 与 C、D、G 各 1 小节；Bridge Dm、G、C、Am 各 1 小节。（时长按标准版结构，视频未逐拍核实）", chords:["G", "D", "Em", "B7", "C", "Dm", "Am"], strum:"D - DU - UDU（通用建议，见说明）", strumNote:"这是跟弹版视频：全程跟唱 + 中段有一段 riff 讲解——riff 在 C 弦 1、2、3 品上用食指逐个滑过，数 1 2 3 and 4 落到 Em（视频里可确认的信息）。扫弦视频未讲解，本站给小岛扫弦 D - DU - UDU 作为通用建议。和弦按原曲 G 调结构编配（主歌 G–D–Em–B7 是这首歌的标准进行），未与她的免费谱（Gumroad）逐行核对——标注为改编/未核实，歌词按跟弹视频唱段核对。",
   yt:"https://www.youtube.com/watch?v=RrehKQUhvhw", ytTitle:"I Want to Hold Your Hand Ukulele Play-along // Cynthia Lin", ytChannel:"Cynthia Lin Music",
   sheet:`
 G                      D         Em             B7
@@ -1504,7 +1540,7 @@ D                                D
 People on the river are happy to give
 （副歌重复，最后 'Rollin' 段 ×2，riff 收尾停在 D）`},
 { id:"yellow", lang:"en", level:2, title:"Yellow", artist:"Coldplay",
-  key:"C", meter:"4/4", rhythm:"4/4 拍。主歌每行：C 占 2 小节、G 1 小节、F 1 小节、回到 C 1 小节收尾；桥段 F、Am、G 每和弦 1 小节循环。和弦位置按视频内嵌和弦字幕（手动字幕带 [C] [G] 等标记）逐行核对；时长按字幕位置推定（时长按标准版结构，视频未逐拍核实）。", chords:["C", "G", "F", "Am", "Gm7"], strum:"D - DU - UDU", strumNote:"这支跟弹视频的手动字幕里内嵌了和弦标记（[C]、[G]、[F]…），本站和弦与换弦点按字幕逐行核对——这是视频本身给的谱面信息。扫弦字幕未讲解，本站给小岛扫弦 D - DU - UDU 作为通用建议（标注：非视频原教）。桥段 'Your skin and bones' 的 F–Am–G 循环和结尾 'look how they shine' 的反复都按字幕核对，结尾有一处 Gm7（字幕标在最后一个 shine 句）。",
+  key:"C", meter:"4/4", rhythm:"4/4 拍。主歌每行：C 占 2 小节、G 1 小节、F 1 小节、回到 C 1 小节收尾；桥段 F、Am、G 每和弦 1 小节循环。和弦位置按视频内嵌和弦字幕（手动字幕带 [C] [G] 等标记）逐行核对；时长按字幕位置推定（时长按标准版结构，视频未逐拍核实）。", chords:["C", "G", "F", "Am", "Gm7"], strum:"D - DU - UDU（通用建议，见说明）", strumNote:"这支跟弹视频的手动字幕里内嵌了和弦标记（[C]、[G]、[F]…），本站和弦与换弦点按字幕逐行核对——这是视频本身给的谱面信息。扫弦字幕未讲解，本站给小岛扫弦 D - DU - UDU 作为通用建议（标注：非视频原教）。桥段 'Your skin and bones' 的 F–Am–G 循环和结尾 'look how they shine' 的反复都按字幕核对，结尾有一处 Gm7（字幕标在最后一个 shine 句）。",
   yt:"https://www.youtube.com/watch?v=DCV6M-E481s", ytTitle:"Yellow Ukulele Play-along // Cynthia Lin", ytChannel:"Cynthia Lin Music",
   sheet:`
 C                                          G
@@ -1556,7 +1592,7 @@ Look how they shine for you, look how they shine
 Gm7                                                 F
 Look how they shine for you, and all the things you do`},
 { id:"your-song", lang:"en", level:2, title:"Your Song", artist:"Elton John",
-  key:"C", meter:"4/4", rhythm:"4/4 拍。主歌每行两个和弦各 1 小节；副歌 Am、Em、Am、Em、Am、Dm、G 依次各 1 小节，最后两行 C、G、F、C 各 1 小节。（时长按标准版结构，视频未逐拍核实）", chords:["C", "F", "G", "Em", "Am", "Dm"], strum:"D - DU - UDU", strumNote:"跟弹视频里 Cynthia Lin 的安排是：主歌用指弹（从简单指弹起步、逐渐加花），副歌转扫弦——视频唱段顺序（主歌 1→副歌→主歌 2→副歌）本站按字幕核对。扫弦段本站给小岛扫弦 D - DU - UDU 作为通用建议。和弦说明：她的免费谱（Gumroad）未能取得逐行内容，本站和弦是把原曲和声（Eb 调）整体移调到 C 调的通行编配（C–F–G–Em–Am–Dm），标注为改编/未核实；想弹她的原版谱可从视频说明的 Gumroad 链接下载。",
+  key:"C", meter:"4/4", rhythm:"4/4 拍。主歌每行两个和弦各 1 小节；副歌 Am、Em、Am、Em、Am、Dm、G 依次各 1 小节，最后两行 C、G、F、C 各 1 小节。（时长按标准版结构，视频未逐拍核实）", chords:["C", "F", "G", "Em", "Am", "Dm"], strum:"D - DU - UDU（通用建议，见说明）", strumNote:"跟弹视频里 Cynthia Lin 的安排是：主歌用指弹（从简单指弹起步、逐渐加花），副歌转扫弦——视频唱段顺序（主歌 1→副歌→主歌 2→副歌）本站按字幕核对。扫弦段本站给小岛扫弦 D - DU - UDU 作为通用建议。和弦说明：她的免费谱（Gumroad）未能取得逐行内容，本站和弦是把原曲和声（Eb 调）整体移调到 C 调的通行编配（C–F–G–Em–Am–Dm），标注为改编/未核实；想弹她的原版谱可从视频说明的 Gumroad 链接下载。",
   yt:"https://www.youtube.com/watch?v=l3e4xZRysZ4", ytTitle:"Your Song Ukulele Play-along // Cynthia Lin", ytChannel:"Cynthia Lin Music",
   sheet:`
 C                       F
@@ -1605,7 +1641,7 @@ C                           F         C
 Yours are the sweetest eyes I've ever seen
 （副歌重复）`},
 { id:"dont-dream-its-over", lang:"en", level:2, title:"Don't Dream It's Over", artist:"Crowded House",
-  key:"C", meter:"4/4", rhythm:"4/4 拍。主歌每行两个和弦各 1 小节（C 与 Am 交替）；副歌 F、C 各 1 小节，最后 'they won't win' 前 Dm、G 各 1 小节。（时长按标准版结构，视频未逐拍核实）", chords:["C", "Am", "F", "G", "Dm"], strum:"D - DU - UDU", strumNote:"跟弹视频的字幕只有歌词、没有和弦信息，她的和弦谱是视频说明里链接的外部文件，未能逐行取得。本站和弦按通行 C 调编配（原曲 Eb 调移调：C–Am 主歌、F–C 副歌），标注为改编/未核实；歌词与段落顺序（主歌 1→副歌→主歌 2→副歌）按视频字幕核对。扫弦给小岛扫弦 D - DU - UDU 作为通用建议。",
+  key:"C", meter:"4/4", rhythm:"4/4 拍。主歌每行两个和弦各 1 小节（C 与 Am 交替）；副歌 F、C 各 1 小节，最后 'they won't win' 前 Dm、G 各 1 小节。（时长按标准版结构，视频未逐拍核实）", chords:["C", "Am", "F", "G", "Dm"], strum:"D - DU - UDU（通用建议，见说明）", strumNote:"跟弹视频的字幕只有歌词、没有和弦信息，她的和弦谱是视频说明里链接的外部文件，未能逐行取得。本站和弦按通行 C 调编配（原曲 Eb 调移调：C–Am 主歌、F–C 副歌），标注为改编/未核实；歌词与段落顺序（主歌 1→副歌→主歌 2→副歌）按视频字幕核对。扫弦给小岛扫弦 D - DU - UDU 作为通用建议。",
   yt:"https://www.youtube.com/watch?v=b1LlkFY6WBE", ytTitle:"Don't Dream It's Over Ukulele Play-along // Cynthia Lin", ytChannel:"Cynthia Lin Music",
   sheet:`
 C                        Am
@@ -1646,7 +1682,7 @@ F                          G
 Get to know the feeling of liberation and release
 （副歌重复 ×2）`},
 { id:"both-sides-now", lang:"en", level:3, title:"Both Sides Now", artist:"Joni Mitchell",
-  key:"G", meter:"4/4", rhythm:"4/4 拍。基本型是分小节：G 半小节 + Am 半小节凑一小节，接着 C 一小节——每句歌词就是 [G–Am] + C 两小节。副歌转接处 D 占 1 小节；'illusions I recall' 句是 C 半 + Bm 半、Am 半 + G 半。和弦位置按视频手动字幕内嵌的和弦标记逐行核对（字幕直接给出了她的谱面进行）。", chords:["G", "Am", "C", "D", "Bm", "Am7", "Dsus4"], strum:"D - DU - UDU", strumNote:"这支视频的手动字幕内嵌了她和弦谱的全部标记（[G - Am] 表示一小节里 G、Am 各半小节），本站和弦与换弦点按字幕逐行核对，是视频本身给的谱面。她的谱上副歌结尾标的是 D7sus4，本站用指法相近的 Dsus4（0230）替代并在此注明。扫弦字幕未讲解，给小岛扫弦 D - DU - UDU 作为通用建议；分小节处半小节只扫前半型 [d du]。三段歌词（clouds / love / life）+ 每段副歌都按字幕完整收录。",
+  key:"G", meter:"4/4", rhythm:"4/4 拍。基本型是分小节：G 半小节 + Am 半小节凑一小节，接着 C 一小节——每句歌词就是 [G–Am] + C 两小节。副歌转接处 D 占 1 小节；'illusions I recall' 句是 C 半 + Bm 半、Am 半 + G 半。和弦位置按视频手动字幕内嵌的和弦标记逐行核对（字幕直接给出了她的谱面进行）。", chords:["G", "Am", "C", "D", "Bm", "Am7", "Dsus4"], strum:"D - DU - UDU（通用建议，见说明）", strumNote:"这支视频的手动字幕内嵌了她和弦谱的全部标记（[G - Am] 表示一小节里 G、Am 各半小节），本站和弦与换弦点按字幕逐行核对，是视频本身给的谱面。她的谱上副歌结尾标的是 D7sus4，本站用指法相近的 Dsus4（0230）替代并在此注明。扫弦字幕未讲解，给小岛扫弦 D - DU - UDU 作为通用建议；分小节处半小节只扫前半型 [d du]。三段歌词（clouds / love / life）+ 每段副歌都按字幕完整收录。",
   yt:"https://www.youtube.com/watch?v=JP7_MRlnyUM", ytTitle:"Both Sides Now Ukulele Play-along // Cynthia Lin", ytChannel:"Cynthia Lin Music",
   sheet:`
 （前奏：G Am C）
@@ -1706,7 +1742,7 @@ It's life's illusions I recall
 Am                  Am7  Dsus4
 I really don't know life at all`},
 { id:"build-me-up-buttercup", lang:"en", level:2, title:"Build Me Up Buttercup", artist:"The Foundations",
-  key:"C", meter:"4/4", rhythm:"4/4 拍。副歌每行两个和弦各 1 小节（C 与 G 交替，'say you will' 句 F、G 各 1 小节）；主歌每行 C、F、G 轮换各 1 小节。（时长按标准版结构，视频未逐拍核实）", chords:["C", "G", "F", "Em", "G7"], strum:"D - DU - UDU", strumNote:"本站链接的是她的跟弹版（不是那支中级切音教学版）。跟弹视频的唱段顺序（副歌→主歌→副歌→副歌）按字幕核对；和弦她的免费谱（Gumroad）未能逐行取得，本站按通行 C 调编配（原曲 C 调：C–G 主副歌骨架、F 在 'say you will' 句），标注为改编/未核实。扫弦给小岛扫弦 D - DU - UDU 作为通用建议，这首速度快、保持手腕放松。",
+  key:"C", meter:"4/4", rhythm:"4/4 拍。副歌每行两个和弦各 1 小节（C 与 G 交替，'say you will' 句 F、G 各 1 小节）；主歌每行 C、F、G 轮换各 1 小节。（时长按标准版结构，视频未逐拍核实）", chords:["C", "G", "F", "Em", "G7"], strum:"D - DU - UDU（通用建议，见说明）", strumNote:"本站链接的是她的跟弹版（不是那支中级切音教学版）。跟弹视频的唱段顺序（副歌→主歌→副歌→副歌）按字幕核对；和弦她的免费谱（Gumroad）未能逐行取得，本站按通行 C 调编配（原曲 C 调：C–G 主副歌骨架、F 在 'say you will' 句），标注为改编/未核实。扫弦给小岛扫弦 D - DU - UDU 作为通用建议，这首速度快、保持手腕放松。",
   yt:"https://www.youtube.com/watch?v=AI6X1Onu5v4", ytTitle:"Build Me Up Buttercup Ukulele Play-along // Cynthia Lin", ytChannel:"Cynthia Lin Music",
   sheet:`
 C                       G
@@ -1815,7 +1851,7 @@ C                      Cm
 You're so very special I wish I was special
 （副歌重复，结尾 G 一下：I don't belong here）`},
 { id:"shallow", lang:"en", level:2, title:"Shallow", artist:"Lady Gaga & Bradley Cooper",
-  key:"G", meter:"4/4", rhythm:"4/4 拍。主歌每行两个和弦各 1 小节（Em–D 起句、G–C 收句）；副歌 Em、D、G、D 轮换各 1 小节；'In the shallow' 段 Am、D 各 1 小节、Em 收尾。（时长按标准版结构，视频未逐拍核实）", chords:["Em", "D", "G", "C", "Am"], strum:"D - DU - UDU", strumNote:"本站用的是课堂跟弹版（classroom play-along，非那支 5 分钟指弹短视频）。跟弹字幕只有歌词、没有和弦信息，本站和弦按通行 G 调编配（Em–D–G–C 主歌骨架，与原曲和声一致），标注为改编/未核实；歌词与段落（男声主歌→I'm falling→女声主歌→I'm falling→副歌→shallow 段）按视频字幕核对。扫弦给小岛扫弦 D - DU - UDU 作为通用建议。",
+  key:"G", meter:"4/4", rhythm:"4/4 拍。主歌每行两个和弦各 1 小节（Em–D 起句、G–C 收句）；副歌 Em、D、G、D 轮换各 1 小节；'In the shallow' 段 Am、D 各 1 小节、Em 收尾。（时长按标准版结构，视频未逐拍核实）", chords:["Em", "D", "G", "C", "Am"], strum:"D - DU - UDU（通用建议，见说明）", strumNote:"本站用的是课堂跟弹版（classroom play-along，非那支 5 分钟指弹短视频）。跟弹字幕只有歌词、没有和弦信息，本站和弦按通行 G 调编配（Em–D–G–C 主歌骨架，与原曲和声一致），标注为改编/未核实；歌词与段落（男声主歌→I'm falling→女声主歌→I'm falling→副歌→shallow 段）按视频字幕核对。扫弦给小岛扫弦 D - DU - UDU 作为通用建议。",
   yt:"https://www.youtube.com/watch?v=BUIjKH7cq5c", ytTitle:"Shallow Ukulele Classroom Play-along // Cynthia Lin", ytChannel:"Cynthia Lin Music",
   sheet:`
 Em                 D
